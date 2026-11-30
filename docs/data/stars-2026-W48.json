@@ -1,0 +1,467 @@
+{
+  "week": "2026-W48",
+  "asOf": "2026-11-30",
+  "timezone": "Asia/Shanghai",
+  "preview": 10,
+  "window": {
+    "label": "2026-W48 · 北京时间 11月23日 00:00 至 11月30日 00:00",
+    "start": "2026-11-23T00:00:00+08:00",
+    "end": "2026-11-30T00:00:00+08:00",
+    "display": "2026-W48 · 北京时间 11月23日 00:00 至 11月30日 00:00"
+  },
+  "note": "数据说明：目标窗口是北京时间 2026-11-23 00:00（含）至 2026-11-30 00:00（不含），即 UTC 2026-11-22T16:00:00Z 至 2026-11-29T16:00:00Z。本周新增星取自 GitHub 官方接口 GET /repos/{owner}/{repo}/stargazers/history 里「当天新创建的星」。返回记录的 week 是周日 00:00:00Z 的 Unix 时间，days[0] 到 days[6] 对应周日到周六。本榜把 UTC 日历日 2026-11-23、11-24、11-25、11-26、11-27、11-28、11-29 这七天相加。这七天等于北京时间 2026-11-23 08:00 至 2026-11-30 08:00，与规定窗口首尾各差 8 小时。接口没有小时桶；文档写明周界和日界不保证与 UTC 对齐，但本窗口拿到的 week 时间戳都落在周日 00:00:00Z，因此按 UTC 自然日解释，没有把边缘两天按比例拆开。规定窗口精确到小时的新增星记为未知。本周没有再请求列出 stargazers 并读取 starred_at 的接口。GitHub 文档写明，2026 年 7 月起该列表限制为仓库管理员和协作者。本周未下载 GH Archive 小时文件。候选来自 GitHub Trending 的 since=weekly 总榜及 Python、TypeScript、JavaScript、Rust、Go、C++、Java、Swift、Dart、Shell、CSS、HTML、C、Kotlin、PHP、Ruby、Vue、Zig、Jupyter Notebook 语言页，再加上上周榜单、GitHub 仓库搜索、本窗口新创建且星数较高的仓库搜索、MostStarred 周榜（仅作发现，其 7 日增量与本榜算法不同，未用来排序）、Hacker News Algolia 与 X 搜索/新闻。Trending 页面上的 “stars this week” 只用来发现仓库，没有拿来排序。总星、fork 和开放 issue 是北京时间 2026-11-30 10:05 至 10:08 的仓库接口快照。介绍根据同一次打开的 README、仓库描述、许可证字段和发布页写成。没读到的功能、数字和链接不写。",
+  "items": [
+    {
+      "id": "marvisak-victory",
+      "rank": 1,
+      "repo": "Marvisak/VIctory",
+      "url": "https://github.com/Marvisak/VIctory",
+      "weeklyStars": 14406,
+      "totalStars": 14406,
+      "language": "Rust",
+      "week": "2026-W48",
+      "windowLabel": "2026-W48 · 北京时间 11月23日 00:00 至 11月30日 00:00",
+      "summary": "VIctory 尝试在 Windows 上原生运行用户自己提供的 Xbox Series 版《GTA VI》：游戏的 x86-64 代码在本进程里执行，由它补齐主机平台并翻译着色器。README 在 2026-11-25 的状态里写明，世界场景大约只有 1 帧每秒，还不能当正式游玩。",
+      "intro": "VIctory 尝试在 Windows 上原生运行用户自己提供的 Xbox Series 版《GTA VI》：游戏的 x86-64 代码在本进程里执行，由它补齐主机平台并翻译着色器。README 在 2026-11-25 的状态里写明，世界场景大约只有 1 帧每秒，还不能当正式游玩。",
+      "detail": "## 它是什么\n\nGitHub 简介写的是：一次在 PC 上运行《GTA VI》的尝试。README 写得更具体：它在 Windows 上原生运行 Xbox Series X|S 版《Grand Theft Auto VI》，游戏文件由用户自己提供。标题的 x86-64 代码在 VIctory 进程里原样执行，由它补上主机没有的平台层，并尽量把数据和着色器提前转换。\n\n仓库主语言是 Rust，许可证字段是 GPL-3.0。仓库创建于 UTC 2026-11-23 21:47（北京时间 2026-11-24 05:47），落在本窗口内。发布页没有找到 latest release。本页不转写获取或处理游戏文件的步骤。\n\n## 它做什么\n\nREADME 在 2026-11-25 的状态栏写明：目前还不能当正式游玩，因为世界场景大约只有 1 帧每秒。除此之外，它写测试中已经能启动、菜单以 30 帧运行、载入世界、播放开场动画，并进入序章及之后的任务，画面能完整显示。测试环境写的是一台 Windows 11、AMD RX 6700 XT（12 GB）的机器。\n\n它同时写明：更早的构建在进入世界时曾让真实 GPU 挂起，并触发 Windows 重置显示驱动；最近几分钟的世界运行没有再出现，但并未排除，运行也可能以 GPU 故障结束并写入 crashes.log。网络被写成「故意离线，标题不能访问网络」。仓库不含游戏文件。\n\n## 适合谁\n\n适合已经合法持有该游戏副本、并关心主机游戏在 PC 上兼容层与运行进展的读者。它目前不能用来流畅游玩。\n\n## 这一周为什么上榜\n\n按 UTC 11 月 23 日至 29 日的新创建星排序，它是本榜第 1。仓库在本窗口内创建，七日增量大部分落在 11 月 23 日和 24 日。本窗口 Hacker News 上也有关于前作 Leonida 仓库被 GitHub 下架的讨论，那是另一条线索，不作为本仓库星数来源。星数只说明这一窗口的关注度，不说明游戏已经可玩。\n\n## 可以核对的事实\n\n语言 Rust，许可证 GPL-3.0。仓库创建于 UTC 2026-11-23 21:47。发布页没有 latest release。本介绍没有摘录获取游戏或密钥的方法。\n\n本窗口七日新增星是 14,406，总星快照 14,406，排第 1。七日每日数字依次为 11-23 日 5,859、11-24 日 5,624、11-25 日 1,102、11-26 日 778、11-27 日 444、11-28 日 371、11-29 日 228。",
+      "links": [
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/Marvisak/VIctory"
+        }
+      ]
+    },
+    {
+      "id": "stablyai-orca",
+      "rank": 2,
+      "repo": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "weeklyStars": 11998,
+      "totalStars": 145288,
+      "language": "TypeScript",
+      "week": "2026-W48",
+      "windowLabel": "2026-W48 · 北京时间 11月23日 00:00 至 11月30日 00:00",
+      "summary": "Orca 是开源的智能体 IDE：用你自己的 Claude Code、Codex 等订阅，在桌面、手机或远程机器上跑一组机器人，从 Slack 或手机下达任务，需要你时再回到同一个界面。",
+      "intro": "Orca 是开源的智能体 IDE：用你自己的 Claude Code、Codex 等订阅，在桌面、手机或远程机器上跑一组机器人，从 Slack 或手机下达任务，需要你时再回到同一个界面。",
+      "detail": "## 它是什么\n\nREADME 把自己写成「Bots inside your agent IDE」。它是开源软件，强调自带一切：你自己的 Claude Code 或 Codex、本地或远程机器、以及你的工具。主页是 https://orca.dev ，许可证 MIT，主语言 TypeScript。仓库创建于 2026-03-17。\n\n## 它做什么\n\n你可以在 Slack、Linear 或 GitHub 里向机器人下达修 bug 之类的任务，回来时看到一份经过测试的 Pull Request；工作仍跑在你自己的 Claude Code 或 Codex 上，并可在 Orca 里审查或接手。界面可以在聊天和原始终端之间切换而不丢上下文。它还能把大任务拆给多个工作区里的 worker 智能体，并在笔记本休眠后继续跑远程任务。也有 iOS / Android 应用、Git 集成、并行 worktree、设计模式和插件。\n\nREADME 写它适用于「任何能在终端里跑的 CLI 智能体」，并点名 Claude Code、Codex、Grok 等。安装可从 https://orca.dev/download 下载桌面版（macOS / Windows / Linux），也可用 Homebrew 等包管理器；README 提醒 Homebrew 必须用全名，单独的 orca cask 是另一个与 Plotly 相关的软件。\n\n## 适合谁\n\n适合已经订阅了 Claude Code、Codex 或其他终端智能体，并希望在桌面、手机和远程环境里统一编排它们的开发者。\n\n## 这一周为什么上榜\n\n按七日新创建星排第 2。发布页最新标签 v1.4.282 的发布时间是 UTC 2026-11-29 10:14（北京时间 18:14），落在本窗口。\n\n## 可以核对的事实\n\n语言 TypeScript，许可证 MIT，主页 https://orca.dev 。最新发布 v1.4.282 在 UTC 2026-11-29 10:14。\n\n本窗口七日新增星是 11,998，总星快照 145,288，排第 2。七日每日数字依次为 11-23 日 1,452、11-24 日 1,874、11-25 日 2,218、11-26 日 2,322、11-27 日 1,726、11-28 日 1,225、11-29 日 1,181。",
+      "links": [
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/stablyai/orca"
+        },
+        {
+          "label": "官网",
+          "url": "https://orca.dev"
+        }
+      ]
+    },
+    {
+      "id": "pingdotgg-t3code",
+      "rank": 3,
+      "repo": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "weeklyStars": 11704,
+      "totalStars": 83985,
+      "language": "TypeScript",
+      "week": "2026-W48",
+      "windowLabel": "2026-W48 · 北京时间 11月23日 00:00 至 11月30日 00:00",
+      "summary": "T3 Code 是开源的编程智能体控制面：智能体在你的电脑上运行，桌面、网页和手机共用同一组对话。它不转售 token，只用你已经登录的那些订阅。",
+      "intro": "T3 Code 是开源的编程智能体控制面：智能体在你的电脑上运行，桌面、网页和手机共用同一组对话。它不转售 token，只用你已经登录的那些订阅。",
+      "detail": "## 它是什么\n\nREADME 把它写成开源的编程智能体控制面。T3 Code 在你的机器上运行这些智能体，并给出一个界面：你可以在书桌前开启线程，再从手机批准下一步。主页 https://t3.codes ，许可证 MIT，主语言 TypeScript。仓库创建于 2026-02-08。\n\n## 它做什么\n\nREADME 写它能配合 Claude Code、Codex、Cursor、OpenCode、Grok Build、Antigravity、Kiro、Pi、Muse Code、fx，以及任何 ACP 智能体；只要智能体已经在这台电脑上配置好，T3 Code 就可以控制它。它强调：不转售 token，只驱动你已经登录的那些订阅；同一线程中途可以换模型，也可以让 Claude 把任务交给 Codex。桌面、网页和手机共用同一服务器上的线程，并有 iOS 和 Android 应用。远程可通过局域网、Tailscale 或文档中的 T3 Connect。每个线程可以在独立 worktree 里工作，审查 diff 后一键提交并开 Pull Request。\n\n桌面安装可从 https://t3.codes/download 获取，也可用 brew cask t3-code、winget / scoop、Arch 和 Nix 等。命令行可用官方安装脚本，或 npx t3@latest 试用。\n\n## 适合谁\n\n适合已经安装并登录了至少一种编程智能体、希望用同一个界面在电脑和手机上远程控制它们的人。\n\n## 这一周为什么上榜\n\n按七日新创建星排第 3。发布页最新标签 v0.1.13 的发布时间是 UTC 2026-11-26 19:32（北京时间 2026-11-27 03:32），落在本窗口。\n\n## 可以核对的事实\n\n语言 TypeScript，许可证 MIT，主页 https://t3.codes 。最新发布 T3 Code v0.1.13 在 UTC 2026-11-26 19:32。\n\n本窗口七日新增星是 11,704，总星快照 83,985，排第 3。七日每日数字依次为 11-23 日 2,949、11-24 日 2,648、11-25 日 1,794、11-26 日 1,512、11-27 日 1,144、11-28 日 856、11-29 日 801。",
+      "links": [
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/pingdotgg/t3code"
+        },
+        {
+          "label": "官网",
+          "url": "https://t3.codes"
+        }
+      ]
+    },
+    {
+      "id": "elementalsouls-claude-bughunter",
+      "rank": 4,
+      "repo": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "weeklyStars": 10310,
+      "totalStars": 28676,
+      "language": "Python",
+      "week": "2026-W48",
+      "windowLabel": "2026-W48 · 北京时间 11月23日 00:00 至 11月30日 00:00",
+      "summary": "Claude-BugHunter 是一套可安装的 skill 包：用 85 个技能和 16 条斜杠命令，把编程智能体配成面向授权目标的漏洞狩猎与外部红队助手。它只应用于你拥有或已获得书面授权的资产。",
+      "intro": "Claude-BugHunter 是一套可安装的 skill 包：用 85 个技能和 16 条斜杠命令，把编程智能体配成面向授权目标的漏洞狩猎与外部红队助手。它只应用于你拥有或已获得书面授权的资产。",
+      "detail": "## 它是什么\n\nREADME 把它写成一套自包含的 Claude skill 包，用于漏洞狩猎和外部红队工作。封面数字是 85 个 skill、16 条斜杠命令，以及 681 条已披露报告中的模式（其中 608 条已单独引用、可核对），覆盖 24 个核心漏洞类别，并包含企业身份与基础设施攻击矩阵。作者署名是 Sachin Sharma。许可证 MIT，主语言 Python，文档站是 https://elementalsouls.github.io/Claude-BugHunter/ 。仓库创建于 2026-05-05。\n\n## 它做什么\n\n安装推荐在 Claude Code 里用插件市场：先 marketplace add elementalsouls/Claude-BugHunter，再 install claude-bughunter@elementalsouls。85 个技能和 16 条命令会挂在 claude-bughunter: 命名空间下。HackerOne 账号是可选项，只用于读取你自己的私有项目和报告。\n\nREADME 把内容分成四层：思考方法（bb-methodology、redteam-mindset）、Web 应用狩猎（58 个 hunt-* 技能）、企业外围（M365/Entra、Okta、vCenter、SSL-VPN、SharePoint、云 IAM 等），以及报告与证据卫生。分类表还写了报告与验证 7 项、侦察与 OSINT 5 项、方法与心态 5 项。工作流是侦察、映射排序、狩猎、验证、报告，提交前有 7-Question Gate。\n\nREADME 的授权一节写明：这些技能只应用于你拥有、或已获得书面授权评估的资产。本页不转写攻击步骤或利用细节。\n\n## 适合谁\n\n适合已经具备授权、需要给编程智能体配备漏洞狩猎和外部红队流程的安全研究人员。它不是给未授权扫描用的。\n\n## 这一周为什么上榜\n\n按七日新创建星排第 4，同时也是本周 Skill 榜第 1。发布页最新标签 v2.1 的发布时间是 2026-06-05，不在本窗口。\n\n## 可以核对的事实\n\n语言 Python，许可证 MIT，文档站 https://elementalsouls.github.io/Claude-BugHunter/ 。最新发布 v2.1 在 2026-06-05。README 给出 85 个 skill、16 条命令。\n\n本窗口七日新增星是 10,310，总星快照 28,676，排第 4。七日每日数字依次为 11-23 日 1,842、11-24 日 1,660、11-25 日 1,521、11-26 日 1,649、11-27 日 1,407、11-28 日 1,197、11-29 日 1,034。",
+      "links": [
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter"
+        },
+        {
+          "label": "文档站",
+          "url": "https://elementalsouls.github.io/Claude-BugHunter/"
+        }
+      ]
+    },
+    {
+      "id": "trustno1-coder-victory-nvidia",
+      "rank": 5,
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "weeklyStars": 9512,
+      "totalStars": 9514,
+      "language": "Rust",
+      "week": "2026-W48",
+      "windowLabel": "2026-W48 · 北京时间 11月23日 00:00 至 11月30日 00:00",
+      "summary": "VIctory-NVIDIA 是 VIctory 兼容层面向 NVIDIA RTX 显卡的分支，把 Xbox Series 游戏的代码在 Windows 上原生运行，并接上 DLSS 或 FSR 3 等补帧。仓库声明不含游戏文件和 NVIDIA 文件。README 给出的测试数字是 Series X 在 2560×1440、RTX 5070 上大约 26–30 帧。",
+      "intro": "VIctory-NVIDIA 是 VIctory 兼容层面向 NVIDIA RTX 显卡的分支，把 Xbox Series 游戏的代码在 Windows 上原生运行，并接上 DLSS 或 FSR 3 等补帧。仓库声明不含游戏文件和 NVIDIA 文件。README 给出的测试数字是 Series X 在 2560×1440、RTX 5070 上大约 26–30 帧。",
+      "detail": "## 它是什么\n\nGitHub 简介把它写成 VIctory（Xbox Series 兼容层）面向 NVIDIA RTX 卡的调优分支。README 和简介都写：仓库由多个仓库合并而来，不含游戏文件，也不含 NVIDIA 文件。主语言 Rust，许可证 GPL-3.0。仓库创建于 UTC 2026-11-25 23:35（北京时间 2026-11-26 07:35），落在本窗口。\n\n简介还写了一组测试观察：Series X 在 2560×1440 分辨率、RTX 5070 上大约 26–30 帧，并提到 DLSS 补帧 2x–6x、F1 设置菜单和 F3 状态面板。这些是仓库自己给出的测试说明，不是本榜另行测量的结果。\n\n## 它做什么\n\n它在 Windows 上为 NVIDIA 显卡调优这条兼容层，并按显卡代数接 DLSS 补帧或 AMD FSR 3 补帧。README 用表格区分：RTX 40 / 50 可用 DLSS 补帧（40 系最多 2x，超过 2x 至 6x 需要 RTX 50）；RTX 20 / 30 则写 FSR 3 或第三方 MFG Unlocker 模组，并明确后者不是 NVIDIA 或本仓库制作或支持的。启动时会在画面顶部提示当前走的是哪一种。\n\nREADME 强调不要分享游戏文件。本页不转写获取游戏、密钥或把可执行文件放到游戏目录的步骤。\n\n## 适合谁\n\n适合已经合法持有相应游戏副本、并且使用 NVIDIA RTX 显卡、想查看这条兼容层进展的读者。本介绍不把它写成已经可随意游玩的发行版。\n\n## 这一周为什么上榜\n\n按七日新创建星排第 5。仓库在 11 月 25 日创建，增量主要落在 11 月 27 日至 29 日。发布页最新标签 v2026.11.29.05 的发布时间是 UTC 2026-11-29 22:54（北京时间 2026-11-30 06:54），晚于本窗口结束的北京时间 11 月 30 日 00:00，因此不记作窗口内发布。\n\n## 可以核对的事实\n\n语言 Rust，许可证 GPL-3.0。仓库创建于 UTC 2026-11-25 23:35。最新标签 v2026.11.29.05 发布于 UTC 2026-11-29 22:54，在窗口结束之后。本介绍没有摘录获取游戏或密钥的方法。\n\n本窗口七日新增星是 9,512，总星快照 9,514，排第 5。七日每日数字依次为 11-23 日 0、11-24 日 0、11-25 日 49、11-26 日 155、11-27 日 4,189、11-28 日 3,108、11-29 日 2,011。",
+      "links": [
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "baarai-artex",
+      "rank": 6,
+      "repo": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "weeklyStars": 9232,
+      "totalStars": 25832,
+      "language": "Go",
+      "week": "2026-W48",
+      "windowLabel": "2026-W48 · 北京时间 11月23日 00:00 至 11月30日 00:00",
+      "summary": "ARTEX 是可自托管的自主渗透测试系统：规划器探索、工作器跑真实工具，每条发现都要绑到资产和能证明它的 HTTP 流量。这是 Autumn-27/ARTEX 的社区延续版，许可证 AGPL-3.0。",
+      "intro": "ARTEX 是可自托管的自主渗透测试系统：规划器探索、工作器跑真实工具，每条发现都要绑到资产和能证明它的 HTTP 流量。这是 Autumn-27/ARTEX 的社区延续版，许可证 AGPL-3.0。",
+      "detail": "## 它是什么\n\nGitHub 简介写：持续维护的 ARTEX，是可自托管、与模型无关、发现需有证据支撑的 AI 自主渗透测试系统，社区延续 Autumn-27/ARTEX，许可证 AGPL-3.0。README 开头把它概括成「会留收据的自主渗透测试」：规划器探索，工作器跑真实工具，发现必须绑定到资产和证明它的 HTTP 流量。主语言 Go。仓库创建于 2026-10-08。\n\n## 它做什么\n\n架构被写成双图：共享的资产图记录域名、IP、服务和端点；每个任务另有探索图，用目标、事实、发现等节点把推理过程串起来，两者用锚点相连。证据来自录制 MITM 代理（:8788）和浏览器扩展捕获的登录后流量，而不是只靠对话日志。README 还写了安全与配置文档入口。本页不转写具体攻击步骤。\n\n## 适合谁\n\n适合需要在自己环境里跑自主渗透测试、并且要求每条发现都能对上流量证据的安全团队。它需要自行托管。\n\n## 这一周为什么上榜\n\n按七日新创建星排第 6，上周同一算法下它排第 2，本窗口仍维持高增量。发布页最新标签 v0.7.0 的发布时间是 UTC 2026-11-21 08:44（北京时间 16:44），在本窗口开始之前。\n\n## 可以核对的事实\n\n语言 Go，许可证 AGPL-3.0。最新发布 v0.7.0 在 UTC 2026-11-21 08:44。Discord 邀请写在 README 里。\n\n本窗口七日新增星是 9,232，总星快照 25,832，排第 6。七日每日数字依次为 11-23 日 1,521、11-24 日 1,477、11-25 日 1,574、11-26 日 1,433、11-27 日 1,252、11-28 日 1,077、11-29 日 898。",
+      "links": [
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/BaaRai/ARTEX"
+        }
+      ]
+    },
+    {
+      "id": "morluto-rea",
+      "rank": 7,
+      "repo": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "weeklyStars": 9230,
+      "totalStars": 483414,
+      "language": "TypeScript",
+      "week": "2026-W48",
+      "windowLabel": "2026-W48 · 北京时间 11月23日 00:00 至 11月30日 00:00",
+      "summary": "REA 用智能体做逆向工程：从应用行为一直分析到原生二进制。仓库提供网站、指南和 npm 包 rea-agents，许可证 MIT。",
+      "intro": "REA 用智能体做逆向工程：从应用行为一直分析到原生二进制。仓库提供网站、指南和 npm 包 rea-agents，许可证 MIT。",
+      "detail": "## 它是什么\n\nGitHub 简介写的是：用智能体逆向任何东西，从应用行为一直到原生二进制。README 把这句话写成「看见一个你喜欢的功能，就理解它如何工作，直到二进制层」。主页 https://rea.tools ，许可证 MIT，主语言 TypeScript。仓库创建于 2026-04-14。npm 包名在 README 里写成 rea-agents，skills.sh 上也有对应条目。\n\n## 它做什么\n\nREADME 导航指向快速开始、示例、工作原理、可分析的对象、构建强化学习环境、FAQ 和文档。本次打开的 README 以导航和多语言入口为主，具体分析流程写在文档站和 guides 里，本页不把没在此次 README 正文里展开的步骤补写进去。发布页最新标签是 rea-agents-6.10.1。\n\n## 适合谁\n\n适合需要用智能体辅助、从产品行为追溯到二进制实现的研究人员和工程师。\n\n## 这一周为什么上榜\n\n按七日新创建星排第 7，上周同一算法下它排第 3，本窗口仍有稳定的每日增量。发布页最新标签 rea-agents-6.10.1 的发布时间是 UTC 2026-11-20 05:30，在本窗口开始之前。\n\n## 可以核对的事实\n\n语言 TypeScript，许可证 MIT，主页 https://rea.tools 。最新发布 rea-agents v6.10.1 在 UTC 2026-11-20 05:30。\n\n本窗口七日新增星是 9,230，总星快照 483,414，排第 7。七日每日数字依次为 11-23 日 1,567、11-24 日 1,545、11-25 日 1,329、11-26 日 1,423、11-27 日 1,260、11-28 日 1,160、11-29 日 946。",
+      "links": [
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/morluto/rea"
+        },
+        {
+          "label": "官网",
+          "url": "https://rea.tools"
+        }
+      ]
+    },
+    {
+      "id": "xcl-dev-xcl",
+      "rank": 8,
+      "repo": "xcl-dev/xcl",
+      "url": "https://github.com/xcl-dev/xcl",
+      "weeklyStars": 8538,
+      "totalStars": 8877,
+      "language": "Rust",
+      "week": "2026-W48",
+      "windowLabel": "2026-W48 · 北京时间 11月23日 00:00 至 11月30日 00:00",
+      "summary": "XCL 是 Xbox Series（GDK）游戏在 Windows 上的兼容层：游戏的 x64 代码原生执行，由它独立实现主机系统库，并把 RDNA2 着色器重编译为 DXIL。它声明只处理你已拥有且已解包的游戏文件，不解密、不绕过 DRM，仓库不含游戏或 SDK。",
+      "intro": "XCL 是 Xbox Series（GDK）游戏在 Windows 上的兼容层：游戏的 x64 代码原生执行，由它独立实现主机系统库，并把 RDNA2 着色器重编译为 DXIL。它声明只处理你已拥有且已解包的游戏文件，不解密、不绕过 DRM，仓库不含游戏或 SDK。",
+      "detail": "## 它是什么\n\nREADME 把 XCL 写成兼容层，精神类似 Wine/Proton：在 Windows PC 上运行你已经拥有的 Xbox Series X|S（GDK）游戏。没有 CPU 模拟，游戏的 x64 代码原生运行；XCL 自己实现 PC 上没有的主机系统库（README 举例 kernelx.dll、XGameRuntime、d3d12_xs.dll 等），并把主机 GPU 的 RDNA2 机器码重编译成 PC 着色器（HLSL → DXIL）。主语言 Rust，许可证 GPL-3.0。仓库创建于 UTC 2026-11-20 20:03（北京时间 2026-11-21 04:03），在本窗口开始之前。仓库主页字段是 Discord 邀请 https://discord.gg/xcl 。\n\nREADME 用重要提示写明：它只在你已经拥有、并且已经解包的游戏文件上工作；不下载、不解密、不解包游戏包（XVC / MSIXVC），也不包含用于绕过 DRM 的内容。仓库不含主机 SDK 的代码、头文件或二进制，不含密钥，不含游戏数据。本页不转写获取或解包游戏的步骤。\n\n## 它做什么\n\nREADME 用表格列出若干标题的状态。本次读到的表里，Minecraft Preview 1.18.3064.0 和 Unicorn Overlord 1.0.0.6 被标为可玩；Fortnite 写为在没有其在线服务的前提下，就游戏本身允许的范围而言可以完整工作，并注明该作本身是在线多人。还有 XDefiant 等条目。这些状态是 README 自己给出的，不是本榜实测。发布页没有找到 latest release。\n\n## 适合谁\n\n适合已经合法持有相应 Xbox Series 游戏、并关心在 Windows 上用兼容层运行它们的进展的读者。\n\n## 这一周为什么上榜\n\n按七日新创建星排第 8。七日增量大部分落在 11 月 23 日和 24 日，之后明显回落。这与本窗口内多条 Xbox 转 PC 兼容层仓库同时受到关注是同一背景，但星数只说明本仓库自己的新增星。\n\n## 可以核对的事实\n\n语言 Rust，许可证 GPL-3.0。仓库创建于 UTC 2026-11-20 20:03。Discord 写在仓库主页字段。发布页没有 latest release。本介绍没有摘录获取游戏或密钥的方法。\n\n本窗口七日新增星是 8,538，总星快照 8,877，排第 8。七日每日数字依次为 11-23 日 4,533、11-24 日 2,970、11-25 日 432、11-26 日 300、11-27 日 156、11-28 日 73、11-29 日 74。",
+      "links": [
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/xcl-dev/xcl"
+        }
+      ]
+    },
+    {
+      "id": "ebony-vinyl-dsh-our-free-model",
+      "rank": 9,
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "weeklyStars": 6939,
+      "totalStars": 90699,
+      "language": "JavaScript",
+      "week": "2026-W48",
+      "windowLabel": "2026-W48 · 北京时间 11月23日 00:00 至 11月30日 00:00",
+      "summary": "这是 dsh 的插件：装上以后不用登录、注册或填写 API Key，就可以使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的模型。README 写明完全免费、不限量，可用性取决于你自己机器的网络出口。",
+      "intro": "这是 dsh 的插件：装上以后不用登录、注册或填写 API Key，就可以使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的模型。README 写明完全免费、不限量，可用性取决于你自己机器的网络出口。",
+      "detail": "## 它是什么\n\n仓库简介和 README 都把项目写成 dsh 插件：安装后无需登录、注册或填写 API Key，即可使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型，并写明完全免费、不限量。主语言 JavaScript。许可证字段是 Other，没有 SPDX 简称。仓库创建于 2026-09-24。\n\n## 它做什么\n\nREADME 强调纯插件挂载：不改内核、无构建步骤、零依赖。模型清单跟随上游刷新，可用性由「你自己这台机器的网络出口」实测得出；思考强度下发的是真实预算而不是提示词，并附一个 OpenAI 兼容的本地转发端口。本次介绍以 README 这些陈述为准，不把未在此次页面展开的模型配额或线路细节补写进去。\n\n## 适合谁\n\n适合已经在用 dsh、希望在不单独申请各家 API Key 的情况下试用仓库列出的模型的开发者。能否连通取决于本机网络。\n\n## 这一周为什么上榜\n\n按七日新创建星排第 9，上周同一算法下它排第 5，本窗口每日仍有数百到一千以上的新星。发布页最新标签 v2.9.2 的发布时间是 UTC 2026-11-29 01:15（北京时间 09:15），落在本窗口，说明写的是修复 EAC GitHub 登录的浏览器证书报错。\n\n## 可以核对的事实\n\n语言 JavaScript，许可证字段为 Other。最新发布 v2.9.2 在 UTC 2026-11-29 01:15。\n\n本窗口七日新增星是 6,939，总星快照 90,699，排第 9。七日每日数字依次为 11-23 日 1,077、11-24 日 1,150、11-25 日 1,079、11-26 日 1,173、11-27 日 963、11-28 日 804、11-29 日 693。",
+      "links": [
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model"
+        }
+      ]
+    },
+    {
+      "id": "obra-superpowers",
+      "rank": 10,
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "weeklyStars": 5959,
+      "totalStars": 329931,
+      "language": "Shell",
+      "week": "2026-W48",
+      "windowLabel": "2026-W48 · 北京时间 11月23日 00:00 至 11月30日 00:00",
+      "summary": "Superpowers 是一套可组合的 agent skill 框架，外加一份强制智能体先用这些技能的开发方法论：先澄清目标、分段确认设计，再写出强调红绿 TDD、YAGNI 和 DRY 的实现计划。",
+      "intro": "Superpowers 是一套可组合的 agent skill 框架，外加一份强制智能体先用这些技能的开发方法论：先澄清目标、分段确认设计，再写出强调红绿 TDD、YAGNI 和 DRY 的实现计划。",
+      "detail": "## 它是什么\n\nREADME 把它写成完整的软件开发方法论，建立在一组可组合的 skill 和一些初始指令上，用来确保编程智能体真的使用这些技能。许可证 MIT，主语言 Shell。仓库创建于 2025-10-09。\n\n## 它做什么\n\n智能体一发现你在构建东西，不会立刻写代码，而是先问你真正要做什么；提炼出规格后分段给你确认；你签字后，再写出一份足够清楚的实现计划，并强调真正的红绿 TDD、YAGNI 和 DRY。README 的入门列表覆盖 Claude Code、Antigravity、Codex App / CLI、Cursor、Devin CLI、Factory Droid、Gemini CLI、GitHub Copilot CLI、Grok Build CLI、Kimi Code、OpenCode、Pi、Qwen Code、Hermes Agent、Muse 等。\n\n## 适合谁\n\n适合希望给编程智能体加上一套可重复的规划、设计和测试流程，而不是任由它直接写代码的开发者。\n\n## 这一周为什么上榜\n\n按七日新创建星排第 10，同时也是本周 Skill 榜第 2。发布页最新标签 v7.0.2 的发布时间是 UTC 2026-11-03 22:17，不在本窗口。\n\n## 可以核对的事实\n\n语言 Shell，许可证 MIT。最新发布 v7.0.2 在 UTC 2026-11-03 22:17。\n\n本窗口七日新增星是 5,959，总星快照 329,931，排第 10。七日每日数字依次为 11-23 日 985、11-24 日 920、11-25 日 844、11-26 日 907、11-27 日 850、11-28 日 828、11-29 日 625。",
+      "links": [
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
+    },
+    {
+      "id": "firecrawl-firecrawl",
+      "rank": 11,
+      "repo": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "weeklyStars": 5888,
+      "totalStars": 213010,
+      "language": "TypeScript",
+      "week": "2026-W48",
+      "windowLabel": "2026-W48 · 北京时间 11月23日 00:00 至 11月30日 00:00",
+      "summary": "Firecrawl 是给智能体用的知识基础设施：用一套 API 做网页抓取、搜索，并接入 550 多个数据源。本仓库包含本地单二进制、自托管服务，以及与三种用法通用的 SDK。",
+      "intro": "Firecrawl 是给智能体用的知识基础设施：用一套 API 做网页抓取、搜索，并接入 550 多个数据源。本仓库包含本地单二进制、自托管服务，以及与三种用法通用的 SDK。",
+      "detail": "## 它是什么\n\n简介写的是：让智能体更聪明的知识基础设施，通过一套 API 搜索、抓取并访问 550 多个数据源。README 说 Firecrawl 有三种用法，本仓库存放 Firecrawl Local、自托管服务，以及三种用法通用的 SDK。主页 https://firecrawl.dev ，许可证 AGPL-3.0，主语言 TypeScript。仓库创建于 2024-04-15。\n\n## 它做什么\n\nFirecrawl Local 在本机以单一二进制运行，把网站转成干净的 Markdown，并以 MCP 服务器接入智能体，同时在 localhost 提供 Firecrawl API。Cloud 则是托管服务。README 列出的能力包括 Search、Scrape、页面 Interact、Agent、Crawl、Map、Batch Scrape，以及名为 Alexandria 的部分。另有 Python 和 Node.js 等 SDK。上次本榜读到的最新发布仍是 v2.11.0（2026-06-19），本次发布页同样指向这一标签，不在本窗口。\n\n## 适合谁\n\n适合要给编程智能体提供网页抓取、站点地图或托管搜索的开发者。Local 和自托管把数据留在你这边；Cloud 则会走到托管服务。\n\n## 这一周为什么上榜\n\n按七日新创建星排第 11，上周同一算法下它排第 20，本窗口每日仍有稳定新增。最新标签 v2.11.0 发布时间不在本窗口。\n\n## 可以核对的事实\n\n语言 TypeScript，许可证 AGPL-3.0，主页 https://firecrawl.dev 。最新发布 v2.11.0 在 2026-06-19。\n\n本窗口七日新增星是 5,888，总星快照 213,010，排第 11。七日每日数字依次为 11-23 日 951、11-24 日 1,050、11-25 日 1,118、11-26 日 857、11-27 日 707、11-28 日 659、11-29 日 546。",
+      "links": [
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/firecrawl/firecrawl"
+        },
+        {
+          "label": "官网",
+          "url": "https://firecrawl.dev"
+        }
+      ]
+    },
+    {
+      "id": "xiaoyouchr-ghost-downloader-3",
+      "rank": 12,
+      "repo": "XiaoYouChR/Ghost-Downloader-3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "weeklyStars": 5568,
+      "totalStars": 21179,
+      "language": "Python",
+      "week": "2026-W48",
+      "windowLabel": "2026-W48 · 北京时间 11月23日 00:00 至 11月30日 00:00",
+      "summary": "Ghost Downloader 3 是跨平台下载器，把 HTTP、磁力/BT、FTP、M3U8、MPEG-DASH、eD2k 以及 YouTube、B 站等常见需求放进同一个应用。主页 https://gd.xychr.com/ ，许可证 GPL-3.0。",
+      "intro": "Ghost Downloader 3 是跨平台下载器，把 HTTP、磁力/BT、FTP、M3U8、MPEG-DASH、eD2k 以及 YouTube、B 站等常见需求放进同一个应用。主页 https://gd.xychr.com/ ，许可证 GPL-3.0。",
+      "detail": "## 它是什么\n\n简介把它写成「你只需要的那一个下载器」。README 有中英文入口，文档站是 https://gd.xychr.com/ 。主语言 Python，许可证 GPL-3.0。仓库创建于 2023-08-16。\n\n## 它做什么\n\n功能列表强调在差网络下的智能分块、自动探测带宽，以及模拟真实浏览器 TLS 指纹。协议覆盖 HTTP、Magnet/BT、FTP、M3U8、MPEG-DASH、eD2k；对 YouTube 和 Bilibili 写了可选片段、清晰度和字幕。浏览器扩展可以在页面上列出媒体并一键下载。也提供命令行，例如查看种子内文件、只下载其中若干项。本次不把赞助商广告文案写进介绍。\n\n## 适合谁\n\n适合想在一个应用里处理多种协议和常见视频网站下载的桌面用户。\n\n## 这一周为什么上榜\n\n按七日新创建星排第 12。发布页最新标签 v4.6.2 的发布时间是 UTC 2026-11-29 16:05（北京时间 2026-11-30 00:05），比本窗口结束的北京时间 11 月 30 日 00:00 晚了约 5 分钟，因此不记作窗口内发布。\n\n## 可以核对的事实\n\n语言 Python，许可证 GPL-3.0，主页 https://gd.xychr.com/ 。最新发布 v4.6.2 在 UTC 2026-11-29 16:05。\n\n本窗口七日新增星是 5,568，总星快照 21,179，排第 12。七日每日数字依次为 11-23 日 1,078、11-24 日 976、11-25 日 892、11-26 日 856、11-27 日 664、11-28 日 614、11-29 日 488。",
+      "links": [
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
+        },
+        {
+          "label": "文档",
+          "url": "https://gd.xychr.com/"
+        }
+      ]
+    },
+    {
+      "id": "hkuds-cli-anything",
+      "rank": 13,
+      "repo": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "weeklyStars": 5252,
+      "totalStars": 68227,
+      "language": "Python",
+      "week": "2026-W48",
+      "windowLabel": "2026-W48 · 北京时间 11月23日 00:00 至 11月30日 00:00",
+      "summary": "CLI-Anything 要把现有软件变成智能体可调用的命令行：自动生成 CLI 和 SKILL.md，经 CLI-Hub 安装，并可作为 Claude Code 等平台的插件使用。口号是：今天的软件服务人，明天的用户将是智能体。",
+      "intro": "CLI-Anything 要把现有软件变成智能体可调用的命令行：自动生成 CLI 和 SKILL.md，经 CLI-Hub 安装，并可作为 Claude Code 等平台的插件使用。口号是：今天的软件服务人，明天的用户将是智能体。",
+      "detail": "## 它是什么\n\n简介和 README 都把项目写成「让全部软件对智能体原生可用」。口号是：今天的软件服务人，明天的用户将是智能体。主页 https://clianything.cc/ ，许可证 Apache-2.0，主语言 Python。仓库创建于 2026-03-08。它包含生成器、CLI-Hub 包管理器，以及可安装的插件和 skill。\n\n## 它做什么\n\nREADME 写了一条全自动 7 阶段流水线，用来给已有软件生成 CLI，并生成 SKILL.md。示例覆盖 FreeCAD、Blender、Draw.io、游戏自动化、字幕和 ArcGIS Pro 的 MCP 桥等。CLI-Hub 可用 pip install cli-anything-hub，再 cli-hub install 安装社区 CLI。Claude Code 可通过 marketplace 安装 cli-anything 插件；也支持把 skill 装到全局或按应用拆分（例如 cli-anything-blender）。新闻区写到 2026-04-18 起 SKILL.md 被统一到顶层 skills/ 目录，可用 npx skills add HKUDS/CLI-Anything 安装。文档另有中文、日文、德文入口。\n\n## 适合谁\n\n适合希望让编程智能体操作桌面软件、专业工具或已有 GUI 工作流，并需要可安装 CLI 与 skill 的开发者。\n\n## 这一周为什么上榜\n\n按七日新创建星排第 13，同时也是本周 Skill 榜第 3。发布页最新标签 v0.4.0 的发布时间是 2026-06-25，不在本窗口。本次 README 新闻条目的日期停在 5 月，没有看到落在本窗口内的新发布。\n\n## 可以核对的事实\n\n语言 Python，许可证 Apache-2.0，主页 https://clianything.cc/ 。最新发布 v0.4.0 在 2026-06-25。\n\n本窗口七日新增星是 5,252，总星快照 68,227，排第 13。七日每日数字依次为 11-23 日 1,017、11-24 日 1,097、11-25 日 785、11-26 日 682、11-27 日 562、11-28 日 600、11-29 日 509。",
+      "links": [
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/HKUDS/CLI-Anything"
+        },
+        {
+          "label": "CLI-Hub",
+          "url": "https://clianything.cc/"
+        }
+      ]
+    },
+    {
+      "id": "cathrynlavery-diagram-design",
+      "rank": 14,
+      "repo": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "weeklyStars": 5090,
+      "totalStars": 75535,
+      "language": "HTML",
+      "week": "2026-W48",
+      "windowLabel": "2026-W48 · 北京时间 11月23日 00:00 至 11月30日 00:00",
+      "summary": "diagram-design 是给编程智能体用的图表 skill：按你的品牌画出 52 种图，导出为自包含的 HTML 和 SVG，不要阴影，也不走 Mermaid 的默认样子。可用 npx skills add 安装。",
+      "intro": "diagram-design 是给编程智能体用的图表 skill：按你的品牌画出 52 种图，导出为自包含的 HTML 和 SVG，不要阴影，也不走 Mermaid 的默认样子。可用 npx skills add 安装。",
+      "detail": "## 它是什么\n\n简介写：面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑向图表设计，52 种图类型，自包含 HTML + SVG，没有阴影，也没有 Mermaid slop。README 把它称为 agent skill。主页 https://diagramdesign.dev ，还有画廊 https://cathrynlavery.github.io/diagram-design/ 。许可证 MIT，主语言 HTML。仓库创建于 2026-04-16。\n\n## 它做什么\n\n安装命令在 README 里是 npx skills add cathrynlavery/diagram-design。它按品牌生成图表，可从 draw.io、Mermaid、Excalidraw 或 PlantUML 导入，并导出 PNG / SVG。还写了自动对比度检查、默认可访问、离线字体，以及首次运行门槛。README 也有「什么时候不要用这个 skill」一节。发布页没有找到 latest release。\n\n## 适合谁\n\n适合需要让编程智能体画出可交付、带品牌规范的示意图，而不想直接用 Mermaid 默认样式的人。\n\n## 这一周为什么上榜\n\n按七日新创建星排第 14，同时也是本周 Skill 榜第 4。本窗口没有找到 latest release。\n\n## 可以核对的事实\n\n语言 HTML，许可证 MIT，主页 https://diagramdesign.dev ，画廊 https://cathrynlavery.github.io/diagram-design/ 。README 写明 52 种图类型。发布页没有 latest release。\n\n本窗口七日新增星是 5,090，总星快照 75,535，排第 14。七日每日数字依次为 11-23 日 729、11-24 日 1,161、11-25 日 959、11-26 日 767、11-27 日 506、11-28 日 525、11-29 日 443。",
+      "links": [
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/cathrynlavery/diagram-design"
+        },
+        {
+          "label": "官网",
+          "url": "https://diagramdesign.dev"
+        },
+        {
+          "label": "画廊",
+          "url": "https://cathrynlavery.github.io/diagram-design/"
+        }
+      ]
+    },
+    {
+      "id": "mattpocock-skills",
+      "rank": 15,
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "weeklyStars": 5070,
+      "totalStars": 335631,
+      "language": "Shell",
+      "week": "2026-W48",
+      "windowLabel": "2026-W48 · 北京时间 11月23日 00:00 至 11月30日 00:00",
+      "summary": "mattpocock/skills 是作者从自己的 .agents 目录公开的 skill 合集，定位是写给「真正做工程的人」用的技能。主页 https://aihero.dev/skills ，许可证 MIT。",
+      "intro": "mattpocock/skills 是作者从自己的 .agents 目录公开的 skill 合集，定位是写给「真正做工程的人」用的技能。主页 https://aihero.dev/skills ，许可证 MIT。",
+      "detail": "## 它是什么\n\n简介写的是：Skills for Real Engineers，直接来自作者的 .agents 目录。主页 https://aihero.dev/skills ，许可证 MIT，主语言 Shell。仓库创建于 2026-02-03。它是可安装的 skill 合集，而不是一个单独的应用。\n\n## 它做什么\n\n本次打开的 README 把它定位成给编程智能体用的工程技能包，并指向主页。本页只根据此次读到的简介、README 定位和发布记录来写，不把没在这些页面列出的技能名字补进去。发布页最新标签是 v1.3.2。\n\n## 适合谁\n\n适合使用 Claude Code、Cursor、Codex 等编程智能体，并想引入一套来自实际工程目录的 skill 的开发者。\n\n## 这一周为什么上榜\n\n按七日新创建星排第 15，同时也是本周 Skill 榜第 5。发布页最新标签 v1.3.2 的发布时间是 UTC 2026-10-29 10:27，不在本窗口。\n\n## 可以核对的事实\n\n语言 Shell，许可证 MIT，主页 https://aihero.dev/skills 。最新发布 v1.3.2 在 UTC 2026-10-29 10:27。\n\n本窗口七日新增星是 5,070，总星快照 335,631，排第 15。七日每日数字依次为 11-23 日 904、11-24 日 803、11-25 日 698、11-26 日 755、11-27 日 636、11-28 日 630、11-29 日 644。",
+      "links": [
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/mattpocock/skills"
+        },
+        {
+          "label": "主页",
+          "url": "https://aihero.dev/skills"
+        }
+      ]
+    },
+    {
+      "id": "zhouxiaoka-autoclip",
+      "rank": 16,
+      "repo": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "weeklyStars": 4888,
+      "totalStars": 18702,
+      "language": "Python",
+      "week": "2026-W48",
+      "windowLabel": "2026-W48 · 北京时间 11月23日 00:00 至 11月30日 00:00",
+      "summary": "AutoClip 是开源的 OpusClip 替代：本地优先的 AI 剪辑桌面工具，把播客、访谈、课程等长视频自动切成短视频，并生成字幕、封面和发布文案，同时提供 MCP 服务器，无需订阅。",
+      "intro": "AutoClip 是开源的 OpusClip 替代：本地优先的 AI 剪辑桌面工具，把播客、访谈、课程等长视频自动切成短视频，并生成字幕、封面和发布文案，同时提供 MCP 服务器，无需订阅。",
+      "detail": "## 它是什么\n\n简介把它写成开源的 OpusClip 替代：本地优先的 AI 剪辑和 MCP 服务器，零订阅。中文说明是把一个链接变成成片，自动把长视频切成短视频，并生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。主页 https://zhouxiaoka.github.io/autoclip_intro/ ，许可证 MIT，主语言 Python。仓库创建于 2025-07-08。\n\n## 它做什么\n\n它是桌面应用，也作为 MCP 服务器给编程智能体调用。主题标签包括 whisper、字幕、内容再分发和本地优先。发布页最新标签是 AutoClip Desktop v1.6.4。本次按 README 和简介来写，不把未打开的功能说明书里的参数补进去。\n\n## 适合谁\n\n适合需要把长视频做成平台短视频、又希望流程留在本地、不想买剪辑订阅的创作者和开发者。\n\n## 这一周为什么上榜\n\n按七日新创建星排第 16。发布页最新标签 v1.6.4 的发布时间是 UTC 2026-11-29 14:39（北京时间 22:39），落在本窗口。\n\n## 可以核对的事实\n\n语言 Python，许可证 MIT，主页 https://zhouxiaoka.github.io/autoclip_intro/ 。最新发布 AutoClip Desktop v1.6.4 在 UTC 2026-11-29 14:39。\n\n本窗口七日新增星是 4,888，总星快照 18,702，排第 16。七日每日数字依次为 11-23 日 964、11-24 日 918、11-25 日 772、11-26 日 741、11-27 日 530、11-28 日 562、11-29 日 401。",
+      "links": [
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/zhouxiaoka/autoclip"
+        },
+        {
+          "label": "介绍页",
+          "url": "https://zhouxiaoka.github.io/autoclip_intro/"
+        }
+      ]
+    },
+    {
+      "id": "mvanhorn-last30days-skill",
+      "rank": 17,
+      "repo": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "weeklyStars": 4623,
+      "totalStars": 77528,
+      "language": "Python",
+      "week": "2026-W48",
+      "windowLabel": "2026-W48 · 北京时间 11月23日 00:00 至 11月30日 00:00",
+      "summary": "last30days-skill 是给 AI 智能体用的调研技能：围绕一个主题检索 Reddit、X、YouTube、Hacker News、Polymarket 和网页，再写成有依据的摘要。",
+      "intro": "last30days-skill 是给 AI 智能体用的调研技能：围绕一个主题检索 Reddit、X、YouTube、Hacker News、Polymarket 和网页，再写成有依据的摘要。",
+      "detail": "## 它是什么\n\n简介写的是：AI agent skill，能就任意主题检索 Reddit、X、YouTube、HN、Polymarket 和网页，再综合成有依据的摘要。许可证 MIT，主语言 Python。仓库创建于 2026-01-23。主题标签包括 agent-skills 和 dsh-plugin。\n\n## 它做什么\n\n它让智能体按主题做近一段时间的多源检索，并输出可回溯的综述，而不是只凭模型记忆。发布页最新标签是 v4.8.1。本次按简介和 README 定位来写，不把未在此次摘录中展开的各源接口细节补进去。\n\n## 适合谁\n\n适合需要让编程或调研智能体先查近期公开讨论和网页、再给结论的人。\n\n## 这一周为什么上榜\n\n按七日新创建星排第 17，同时也是本周 Skill 榜第 6。发布页最新标签 v4.8.1 的发布时间是 UTC 2026-11-28 07:33（北京时间 15:33），落在本窗口。\n\n## 可以核对的事实\n\n语言 Python，许可证 MIT。最新发布 v4.8.1 在 UTC 2026-11-28 07:33。\n\n本窗口七日新增星是 4,623，总星快照 77,528，排第 17。七日每日数字依次为 11-23 日 697、11-24 日 887、11-25 日 793、11-26 日 657、11-27 日 530、11-28 日 535、11-29 日 524。",
+      "links": [
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        }
+      ]
+    },
+    {
+      "id": "dietrichgebert-ponytail",
+      "rank": 18,
+      "repo": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "weeklyStars": 4604,
+      "totalStars": 201501,
+      "language": "JavaScript",
+      "week": "2026-W48",
+      "windowLabel": "2026-W48 · 北京时间 11月23日 00:00 至 11月30日 00:00",
+      "summary": "ponytail 让编程智能体像「房间里最懒的资深工程师」那样思考：最好的代码是你没写出来的那部分。它是面向 Claude Code 等工具的 agent skill，主页 https://ponytail.dev 。",
+      "intro": "ponytail 让编程智能体像「房间里最懒的资深工程师」那样思考：最好的代码是你没写出来的那部分。它是面向 Claude Code 等工具的 agent skill，主页 https://ponytail.dev 。",
+      "detail": "## 它是什么\n\n简介写：让你的 AI 智能体像房间里最懒的那位资深开发一样思考——最好的代码是你从未写过的代码。主页 https://ponytail.dev ，许可证 MIT，主语言 JavaScript。仓库创建于 2026-06-12。主题包括 agent-skills、claude-code-plugin、cursor-rules 和 YAGNI。\n\n## 它做什么\n\n它把 YAGNI 和克制实现的原则做成可安装的 skill / 插件，用来约束智能体少写不必要的代码。发布页最新标签是 v5.3.3。本次按简介、主题和 README 定位来写，不把未列出的命令清单补进去。\n\n## 适合谁\n\n适合觉得智能体容易写得太多、希望用一套 skill 把实现压回最小必要范围的开发者。\n\n## 这一周为什么上榜\n\n按七日新创建星排第 18，同时也是本周 Skill 榜第 7。发布页最新标签 v5.3.3 的发布时间是 UTC 2026-10-29 03:11，不在本窗口。\n\n## 可以核对的事实\n\n语言 JavaScript，许可证 MIT，主页 https://ponytail.dev 。最新发布 v5.3.3 在 UTC 2026-10-29 03:11。\n\n本窗口七日新增星是 4,604，总星快照 201,501，排第 18。七日每日数字依次为 11-23 日 636、11-24 日 621、11-25 日 649、11-26 日 667、11-27 日 800、11-28 日 700、11-29 日 531。",
+      "links": [
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/DietrichGebert/ponytail"
+        },
+        {
+          "label": "官网",
+          "url": "https://ponytail.dev"
+        }
+      ]
+    },
+    {
+      "id": "afk-surf-xnulinux",
+      "rank": 19,
+      "repo": "AFK-surf/xnulinux",
+      "url": "https://github.com/AFK-surf/xnulinux",
+      "weeklyStars": 4354,
+      "totalStars": 4766,
+      "language": "C",
+      "week": "2026-W48",
+      "windowLabel": "2026-W48 · 北京时间 11月23日 00:00 至 11月30日 00:00",
+      "summary": "xnulinux 把 XNU 做成 Linux 上的可加载内核模块，给 arm64 Linux 提供 macOS 个性。许可证字段是 Other，没有 SPDX 简称。仓库在窗口开始前几天创建，本周新增星集中在前两天。",
+      "intro": "xnulinux 把 XNU 做成 Linux 上的可加载内核模块，给 arm64 Linux 提供 macOS 个性。许可证字段是 Other，没有 SPDX 简称。仓库在窗口开始前几天创建，本周新增星集中在前两天。",
+      "detail": "## 它是什么\n\n简介写的是：把 XNU 作为 Linux 里的可加载内核模块（给 arm64 Linux 的 macOS personality）。主语言 C。许可证字段是 Other，没有 SPDX 简称。仓库创建于 UTC 2026-11-20 10:18（北京时间 18:18），在本窗口开始之前。发布页没有找到 latest release。\n\n## 它做什么\n\n它把 XNU 内核以模块形式载入 Linux，用来在 arm64 Linux 上提供 macOS 个性相关的能力。本次按仓库简介和 README 定位来写，不把未在此次摘录中展开的构建或启动步骤补进去。\n\n## 适合谁\n\n适合关心 Darwin/XNU 与 Linux 内核接口、并有 arm64 Linux 环境的系统程序员。这不是给普通桌面用户直接当系统用的发行版说明。\n\n## 这一周为什么上榜\n\n按七日新创建星排第 19。仓库很新，七日增量大部分落在 11 月 23 日和 24 日。发布页没有 latest release。\n\n## 可以核对的事实\n\n语言 C，许可证字段为 Other。仓库创建于 UTC 2026-11-20 10:18。发布页没有 latest release。\n\n本窗口七日新增星是 4,354，总星快照 4,766，排第 19。七日每日数字依次为 11-23 日 2,148、11-24 日 1,023、11-25 日 454、11-26 日 248、11-27 日 104、11-28 日 298、11-29 日 79。",
+      "links": [
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/AFK-surf/xnulinux"
+        }
+      ]
+    },
+    {
+      "id": "heygen-com-hyperframes",
+      "rank": 20,
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "weeklyStars": 4327,
+      "totalStars": 92758,
+      "language": "TypeScript",
+      "week": "2026-W48",
+      "windowLabel": "2026-W48 · 北京时间 11月23日 00:00 至 11月30日 00:00",
+      "summary": "Hyperframes 是 HeyGen 开源的 AI 视频编辑器：你可以剪自己的素材，或用 Claude Code、Codex 和免费 Studio 应用写 HTML 再渲染成 MP4。主页 https://hyperframes.studio ，许可证 Apache-2.0。",
+      "intro": "Hyperframes 是 HeyGen 开源的 AI 视频编辑器：你可以剪自己的素材，或用 Claude Code、Codex 和免费 Studio 应用写 HTML 再渲染成 MP4。主页 https://hyperframes.studio ，许可证 Apache-2.0。",
+      "detail": "## 它是什么\n\n简介写的是开源 AI 视频编辑器：编辑你自己的素材，或用 Claude Code、Codex 或免费 Studio 应用创建和重制视频；写 HTML，渲染 MP4，由 HeyGen 推出。主页 https://hyperframes.studio ，许可证 Apache-2.0，主语言 TypeScript。仓库创建于 2026-03-10。主题包括 agent-skills、MCP 和 remotion-alternative。\n\n## 它做什么\n\n它把视频编辑做成可用编程智能体驱动的工作流：用 HTML、动画和渲染管线生成 MP4，也可在 Studio 应用里操作。主题里出现 ffmpeg、GSAP、Puppeteer。发布页最新标签是 v0.9.107，发布时间是 UTC 2026-11-29 18:53（北京时间 2026-11-30 02:53），晚于本窗口结束时间，不记作窗口内发布。\n\n## 适合谁\n\n适合想用代码或编程智能体做动态视频、又希望流程可本地或开源复用的创作者和开发者。\n\n## 这一周为什么上榜\n\n按七日新创建星排第 20，刚好进入本周前 20。每日增量比较均匀。最新标签 v0.9.107 发布在窗口结束之后。\n\n## 可以核对的事实\n\n语言 TypeScript，许可证 Apache-2.0，主页 https://hyperframes.studio 。最新发布 v0.9.107 在 UTC 2026-11-29 18:53。\n\n本窗口七日新增星是 4,327，总星快照 92,758，排第 20。七日每日数字依次为 11-23 日 657、11-24 日 620、11-25 日 614、11-26 日 725、11-27 日 611、11-28 日 600、11-29 日 500。",
+      "links": [
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/heygen-com/hyperframes"
+        },
+        {
+          "label": "官网",
+          "url": "https://hyperframes.studio"
+        }
+      ]
+    }
+  ]
+}
