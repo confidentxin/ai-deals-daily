@@ -1,11 +1,292 @@
 {
-  "asOf": "2026-11-29",
+  "asOf": "2026-11-30",
   "timezone": "Asia/Shanghai",
   "preview": 10,
   "empty": false,
   "emptyMessage": "今日暂无重要资讯，晚间 19:30 起每日更新",
-  "note": "2026-11-29 晚报（北京时间）整理：新录入 4 条（含 2 条补录），已与今日早报两条一并按 sortAt 插入滚动列表并去重。4 条为腾讯 Chatterfly 发布预告（可信度 B）、《金融时报》专访 DeepMind 负责人谈递归自我改进（可信度 B）、补录 MiniMax 内部模型逆向评估（可信度 A）、补录日本内阁府《人工智能法》修订《とりまとめ（案）》（可信度 A）。列表按 sortAt 从新到旧排列。",
+  "note": "2026-11-30 晚报（北京时间）整理：新录入 4 条，已与今日早报 5 条一并按 sortAt 插入滚动列表并去重。4 条为豆包工作独家接入即梦插件与即梦短剧创作插件（可信度 B）、腾讯正式发布 AI 原生语音助手 Chatterfly（可信度 A）、Google 官方账号说明误封事件并将扩大短信验证（可信度 A）、AWS 宣布 Quick 更新（可信度 A）。列表按 sortAt 从新到旧排列。",
   "items": [
+    {
+      "id": "doubao-work-jimeng-plugins-2026-11-30",
+      "title": "豆包工作独家接入即梦插件与即梦短剧创作插件：可在对话中调用专业画布和短剧工作流",
+      "badge": "N",
+      "summary": "多家媒体 11 月 30 日报道，豆包工作宣布独家接入「即梦插件」与「即梦短剧创作插件」，并已在电脑端和手机端上线。用户可在对话中复用本地文档和素材，调用即梦 Web 专业画布、3D 导演台、后编辑和智能粗剪，或用内置 DreamScript 等能力生成剧本并批量制作多集短剧。本报未见独立官方博客稿，以上内容据中新网、央广网、IT之家等报道。这与 11 月 27 日已报道的剪映插件不是同一件事。",
+      "publishedAt": "2026-11-30",
+      "sortAt": "2026-11-30T15:33:35+08:00",
+      "timeLabel": "2026-11-30",
+      "timePrecision": "date",
+      "timeNote": "IT之家稿标注 2026-11-30 15:33:35；央广网稿标注 2026-11-30 16:36:30；中新网稿标注 2026-11-30 17:10。上述均为媒体发稿时间。本报未见豆包或即梦官方博客给出精确宣布时刻，故只写日期。sortAt 取 IT之家发稿时间仅用于排序。",
+      "source": "中新网 / 央广网 / IT之家",
+      "confidence": "B",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740164.shtml",
+      "links": [
+        {
+          "label": "中新网",
+          "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740164.shtml"
+        },
+        {
+          "label": "央广网",
+          "url": "https://travel.cnr.cn/hydt/20261130/t20261130_527887785.shtml"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/034/451.htm"
+        },
+        {
+          "label": "北京商报",
+          "url": "https://www.bbtnews.com.cn/2026/1130/612594.shtml"
+        }
+      ],
+      "detail": "## 它是什么\n\n这是字节跳动旗下豆包工作与即梦之间的插件互通，不是新的基础模型发布，也不是即梦 App 本身的一次独立改版。豆包工作是面向生产力场景的 AI 产品：用户用自然语言描述任务并提供资料后，系统按目标拆解任务、调用工具。此次新增的是两条即梦相关插件，用于在对话里直接调用即梦的画布和短剧生产流程。\n\n## 它做什么\n\n据中新网、央广网和 IT之家可核对的表述：\n\n- 「即梦插件」提供可与豆包工作协同的专业画布。用户在对话框里描述需求，即可调用即梦 Web 端系列模型；生成的作品会同步保存在即梦画布上，以节点形式呈现，上一步产出可成为下一步输入，过程可见、可回溯、可调整。用户既可继续在对话框里共创，也可直接在画布上改节点。\n- 该插件提供用于场景搭建、人物走位与运镜预演的 3D 导演台，以及覆盖导演风格、运镜手法与行业模板的上百种垂类技能。后编辑方面，报道写明支持图片改图、超清、抠图，以及视频超清、补帧、深度动作捕捉；智能粗剪可将多镜头排入时间轴，完成裁切、拼接、配音、配乐。\n- 「即梦短剧创作插件」在 Agent 工作流中内置短剧生产流程，可承接已有创作上下文，复用本地剧本与视听资产。它可调用即梦自研剧本模型 DreamScript：一句话创意可生成剧本，并定下风格、时长、画幅与分集大纲；已有剧本可识别集数、人物与场景并给出改编方向；还内置「剧本医生」，可在开写前检查问题、优化戏剧张力。\n- 剧本确认后，该插件会拆解角色、造型与场景，批量生成可跨集复用的视听资产；按集、场、镜拆解分镜，支持样片预演及多集、多片段批量生成，并显示生产进度；修复问题镜头时支持单独重拍，而不必整集返工。\n- 中新网和央广网还写到：活动期间首次授权并使用插件的用户，可获赠免费生图、生视频次数，短剧新用户还能体验剧本创作、分镜视频生成功能。报道未给出活动截止日期或具体免费次数，本报不补写。\n\n## 适合谁\n\n在豆包工作里做短视频、短剧或影视向内容、希望少做跨软件搬素材的创作者和团队。需要即梦团队版积分共享或项目互通的用户，还要另行登录即梦团队版。本报未见关于海外可用性或定价变更的官方说明。\n\n## 为什么值得看\n\n它把即梦的专业画布和短剧工作流接到豆包工作的对话里，是继本月 27 日剪映插件之后，豆包工作在视听生产工具上的又一次产品向扩展。对用户更有用的是分清「剪映插件负责剪辑」和「即梦插件负责生成与短剧流程」，以及报道已写明电脑、手机端均可使用；而不是把它理解成发布了新的视频大模型。\n\n## 可以核对的事实\n\n- 中新网（2026-11-30 17:10）：https://www.chinanews.com.cn/cj/2026/11-30/10740164.shtml\n- 央广网（2026-11-30 16:36:30）：https://travel.cnr.cn/hydt/20261130/t20261130_527887785.shtml\n- IT之家（2026-11-30 15:33:35）：https://www.ithome.com/1/034/451.htm\n- 北京商报：https://www.bbtnews.com.cn/2026/1130/612594.shtml"
+    },
+    {
+      "id": "tencent-chatterfly-launch-2026-11-30",
+      "title": "腾讯正式发布 AI 原生语音助手 Chatterfly：已上线 Windows / macOS / iOS / Android，鸿蒙版即将发布",
+      "badge": "N",
+      "summary": "腾讯于 11 月 30 日正式发布 AI 原生语音助手 Chatterfly，产品理念是「不必想好，开口就好」。据腾讯云官方账号介绍，它不只把语音转成文字，还能理解上下文和意图，整理成可发送的成稿，并直接执行联网问答、文本创作、语音改稿和翻译等任务。目前已覆盖 macOS、Windows、iOS、Android，用户可在官网下载；HarmonyOS 版显示即将发布。昨日晚报只记录了发布预告，本报记录的是正式上线后可核对的产品信息。",
+      "publishedAt": "2026-11-30",
+      "sortAt": "2026-11-30T12:00:00+08:00",
+      "timeLabel": "2026-11-30",
+      "timePrecision": "date",
+      "timeNote": "腾讯此前宣布发布活动为 11 月 30 日 10:00；IT之家稿标注 2026-11-30 11:08:10；腾讯云官方账号发文时间为 2026-11-30 12:00；第一财经快讯标注 12:44。官网未公布精确上线时刻，故只写日期。sortAt 取腾讯云官方账号发文时间仅用于排序。",
+      "source": "腾讯",
+      "confidence": "A",
+      "url": "https://chatterfly.tencent.com/",
+      "links": [
+        {
+          "label": "Chatterfly 官网",
+          "url": "https://chatterfly.tencent.com/"
+        },
+        {
+          "label": "腾讯云官方账号稿",
+          "url": "https://news.qq.com/rain/a/20261130A08M8Y00"
+        },
+        {
+          "label": "第一财经",
+          "url": "https://www.yicai.com/brief/103459683.html"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/034/342.htm"
+        },
+        {
+          "label": "新浪科技",
+          "url": "https://finance.sina.com.cn/tech/shenji/2026-11-30/doc-inkanwzm3301075.shtml"
+        }
+      ],
+      "detail": "## 它是什么\n\nChatterfly 是腾讯发布的 AI 原生语音助手，定位介于传统语音输入法和可执行任务的助理之间。官方网站和腾讯云官方账号都把核心主张写成：用户不必先把话想完整，也可以想到哪说到哪，由系统理解后再给出表达或把事办了。它不是新的通用大模型品牌发布，本报也未见单独的基础模型名称或 API 定价说明。\n\n## 它做什么\n\n据官网、腾讯云官方账号以及与之一致的新浪科技报道，可核对的能力包括：\n\n- 语音识别：官方账号写明依托腾讯的中文输入积累与天籁语音技术，对术语、符号、网址和标准编号做规范转写，并举例「叉 T5」转写为「XT5」、「艾特example点com」转写为「@example.com」。官网和官方账号均写到，在轻声、嘈杂、弱网环境下也能识别。开启声纹模式后，可以只识别用户本人的声音；对人名、地名、商家名等，改过一次后可以记住，也可手动添加个人词条。\n- 「语音 + Skills」成稿：开启指定 Skill 后，系统会结合场景自动选择合适的 Skill，去掉语气词、理顺语序、分点归纳并润色。腾讯云官方账号写明，首期上线 6 个 Skill：工作汇报、会议纪要、项目推进、营销文案、备忘与待办、VibeCoding 提示词优化。\n- 开口即执行：在语音输入过程中可直接下达任务。官方账号列举了联网问答、文本创作、对已选中文字做结构调整 / 替换人名 / 统一术语 / 删除冗余 / 总结，以及翻译模式下说中文直接得到英文。官方账号还写明支持基于上下文的连续追问，不必重复交代背景。\n- 输入习惯：新浪科技报道写明，在用户授权下，Chatterfly 支持一键导入搜狗输入法近一年的个人词库；开启全局语音快捷键后，使用搜狗或系统自带输入法时也能唤起 Chatterfly 语音输入。上述两项见于新浪科技对产品介绍的转述，官网首页摘要未逐字列出，本报单独注明出处。\n- 平台：第一财经和 IT之家写明已覆盖 macOS、Windows、iOS、Android，官网可下载；官网和 IT之家均写明 HarmonyOS 版即将发布。本报未见官方公布的定价、内测资格或地区限制说明。\n\n## 适合谁\n\n需要中文语音输入、会议或汇报成稿，以及希望用语音在输入框里直接提问、写稿或改稿的个人用户。官网已提供四个主流桌面和移动端的下载入口。开发者若关心模型 API 或企业部署，本报在现有公开材料中未见对应说明。\n\n## 为什么值得看\n\n这是昨日预告之后的正式上线，首次可以核对平台范围、首期 6 个 Skill，以及「转写—成稿—执行」三条能力线。对读者更有用的是去官网查看能否下载、以及 Skill 与执行能力是否符合自己的场景；而不是把发布会预告和正式上线混成一条旧闻。\n\n## 可以核对的事实\n\n- 产品官网（口号、能力概述、Android / iOS 下载及 HarmonyOS 即将发布）：https://chatterfly.tencent.com/\n- 腾讯云官方账号「Chatterfly发布，我简单说几句」（2026-11-30 12:00，写明正式上线、6 个 Skill 与执行能力）：https://news.qq.com/rain/a/20261130A08M8Y00\n- 第一财经快讯（2026-11-30 12:44，写明四端已覆盖）：https://www.yicai.com/brief/103459683.html\n- IT之家（2026-11-30 11:08:10）：https://www.ithome.com/1/034/342.htm\n- 新浪科技（2026-11-30 14:18，含个人词库导入、全局快捷键及产品负责人肖进的转述）：https://finance.sina.com.cn/tech/shenji/2026-11-30/doc-inkanwzm3301075.shtml"
+    },
+    {
+      "id": "google-account-sms-verification-2026-11-30",
+      "title": "Google 官方账号说明误封事件：称与 Gemini / Antigravity 无关，并将扩大短信验证以便用户自行恢复",
+      "badge": "N",
+      "summary": "Google 官方账号 @NewsFromGoogle 于北京时间 11 月 30 日 10:03 发布长帖，回应周末一名开发者账号被临时停用并引发对 Gemini / Antigravity 是否会牵连整个 Google 账号的讨论。官方写明：这是 Google 方面的失误，与 AI 使用无关；该次临时停用不是 Antigravity 或 Gemini 使用导致的。官方还宣布，将显著扩大在此类情形下使用短信验证，以便更多停用可由用户直接解除，并写明该改动将于「tomorrow」开始推出。",
+      "publishedAt": "2026-11-30",
+      "sortAt": "2026-11-30T10:03:47+08:00",
+      "timeLabel": "2026-11-30 10:03",
+      "timePrecision": "datetime",
+      "timeNote": "Google 官方账号 @NewsFromGoogle 长帖时间为 2026-11-30T02:03:47Z，即北京时间 2026-11-30 10:03:47，官方给出了精确时刻，故 timeLabel 写到分钟。同账号随后于 2026-11-30T02:04:19Z 发了指向帮助中心的跟帖。长帖中「This change will start rolling out tomorrow」按发帖当地日期（美国太平洋时间 11 月 29 日 18:03，星期日晚间）应指 11 月 30 日；本报按原文转述，不改写成其他日期。",
+      "source": "Google",
+      "confidence": "A",
+      "url": "https://x.com/NewsFromGoogle/status/2127222026578563134",
+      "links": [
+        {
+          "label": "Google 官方账号说明长帖",
+          "url": "https://x.com/NewsFromGoogle/status/2127222026578563134"
+        },
+        {
+          "label": "Google 官方账号跟帖（指向帮助中心）",
+          "url": "https://x.com/NewsFromGoogle/status/2127222162188898447"
+        },
+        {
+          "label": "9to5Google",
+          "url": "https://9to5google.com/2026/11/29/google-account-suspensions-sms/"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1046174/google-is-significantly-expanding-sms-verification-for-account-recovery"
+        }
+      ],
+      "detail": "## 它是什么\n\n这是 Google 官方账号就一次被广泛讨论的账号临时停用作出的说明，并宣布一项恢复流程上的调整。它不是新模型或 Gemini 应用功能更新，也不等于承认「使用 Gemini 就会封掉整个 Google 账号」——官方明确否定了这一因果关系。\n\n## 它做什么\n\n据该长帖可核对的表述：\n\n- 针对当事账号：官方写明「This was a mistake on our part, and has nothing to do with AI usage」；「This temporary account suspension was not the result of Antigravity or Gemini usage。」官方把原因写成：自动化系统会寻找可能的账号劫持或滥用异常信号，在少数情况下会触发「false positive」，此次即属这类情况。\n- 关于 Gemini / Antigravity 违规时的常规做法：若用户违反禁止使用政策，标准做法是在事先警告后停用该项服务；「If that service is disabled, it would not affect access to the rest of your Google account。」\n- 关于恢复：官方称误报少见，通常可通过短信验证由用户直接、迅速处理；若短信或其他验证步骤无效，还有申诉流程。\n- 关于接下来的改动：官方写明正在检查整套系统并推出改进，以减少误报、改善处理流程；「We are significantly expanding the use of SMS verification in situations like this, so that even more suspensions can be resolved by the user directly. This change will start rolling out tomorrow。」该帖发出时间为 2026-11-30T02:03:47Z，即美国太平洋时间 11 月 29 日 18:03（星期日晚间），文中的「tomorrow」按发帖当地日期应指 11 月 30 日。本报按原文转述，不把它改写成其他日期。\n- 官方还写明：账号被临时锁定时，不会删除邮件、照片或文件；验证或申诉成功后可恢复完整访问。\n\n## 适合谁\n\n使用 Google 账号、并担心 Gemini、Antigravity 或其他 AI 服务的风控会牵连 Gmail、网盘等主账号的开发者和普通用户。需要自行恢复被临时锁定账号的人，应以官方说明中的短信验证和申诉流程为准，并以帮助中心当时页面为准。\n\n## 为什么值得看\n\n早报已提到 11 月 28 日前后的封号讨论，但当时还没有这份官方说明。本报要记录的是官方对因果关系的否定、对「只停单项服务、不牵连整个账号」的政策表述，以及扩大短信验证的承诺。它并不能保证以后不会再出现误报，但把「周末传闻」和「官方怎么说」分开了。\n\n## 可以核对的事实\n\n- @NewsFromGoogle 长帖（2026-11-30T02:03:47Z）：https://x.com/NewsFromGoogle/status/2127222026578563134\n- @NewsFromGoogle 跟帖（2026-11-30T02:04:19Z）：https://x.com/NewsFromGoogle/status/2127222162188898447\n- 9to5Google：https://9to5google.com/2026/11/29/google-account-suspensions-sms/\n- The Verge：https://www.theverge.com/tech/1046174/google-is-significantly-expanding-sms-verification-for-account-recovery"
+    },
+    {
+      "id": "aws-quick-updates-2026-11-30",
+      "title": "AWS 宣布 Quick 更新：推出面向智能体协作的文档 / 表格 / 幻灯片工具，并加入主动跟进、行业目录及与 HP 的混合推理合作",
+      "badge": "N",
+      "summary": "AWS 于 11 月 30 日宣布对工作场所 AI 助手 Quick 的一组更新，包括面向人与智能体共同编辑的 Quick Docs、Quick Sheets、Quick Slides，覆盖七个行业的专用目录（预览），主动跟进工作变化的能力（预览），与编码智能体 Kiro 的衔接，以及语音模式。官方还宣布与 HP 合作，计划在 2027 年把带混合推理的 Quick 做到部分 HP AI PC 上。Quick Docs 将于 12 月起对客户预览，Quick Sheets 与 Quick Slides 将于 2027 年 1 月预览。",
+      "publishedAt": "2026-11-30",
+      "sortAt": "2026-11-30T08:00:00+08:00",
+      "timeLabel": "2026-11-30",
+      "timePrecision": "date",
+      "timeNote": "AWS What's New 标注 Posted on: Nov 30, 2026；About Amazon 官方稿标注 Published: November 30, 2026。两篇官方稿均未给出精确时刻，故只写日期。sortAt 取当日 08:00 仅用于排序，不代表官方发布时间。",
+      "source": "AWS",
+      "confidence": "A",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "links": [
+        {
+          "label": "About Amazon 官方稿",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+        },
+        {
+          "label": "AWS What's New（主动跟进能力，Preview）",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/"
+        }
+      ],
+      "detail": "## 它是什么\n\nAWS Quick 是 AWS 的工作场所 AI 工作区，用于在邮件、会议、聊天、文档和数据源中回答问题、跟进工作并与智能体协作。11 月 30 日的两篇官方稿把它写成一次产品更新包，而不是单一功能上线。What's New 专文介绍主动跟进能力的预览；About Amazon 文还覆盖文档工具、行业目录、与 HP 的合作，以及 Kiro 衔接和语音模式。\n\n## 它做什么\n\n据两篇官方稿可核对的部分：\n\n- Quick Docs、Quick Sheets、Quick Slides：官方称为面向人与智能体共同工作的云端文档、表格和演示文稿。智能体可更新数据、发表或回复评论，并做可追踪的编辑；Quick 有自己的光标，用于显示智能体正在何处工作。Quick Sheets 基于内存列式引擎，官方写明支持 500 种以上常用表格函数，并支持数据透视表。文件可通过变更日志和知识图谱跟踪进度与决策。与数据源的实时连接方面，官方举例可连接到 Quick 已支持的数据库和应用，以及 Amazon S3、Amazon Aurora 等 AWS 服务；更新以带来源链接的建议形式出现。官方写明：Quick Docs 将于 12 月起向客户提供预览，其背后技术每月已有超过 15 万名亚马逊员工使用；Quick Sheets 与 Quick Slides 将于 2027 年 1 月提供预览。\n- 行业目录：官方写明即日起预览，面向汽车、金融服务、法律、生命科学、油气、电力与公用事业、电信七个行业，提供专用连接器、智能体、技能和插件。生命科学插件的官方例子包括：连接 AWS Registry of Open Data 上 500 多个生命科学数据集，以及 Causaly 对 6.48 亿条关系的科学推理、Genomics Ltd 的 6 万多项整理过的多组学研究等合作方内容。\n- 主动跟进（Preview）：What's New 写明，Quick 可从已了解的项目和优先级出发，在邮件、会议、聊天、文档、仪表盘和新闻中找出相关变化，并按用户习惯准备后续动作；会判断紧急程度，例如新定价发布后可修订已承诺的方案，紧急时向手机发通知，较不紧急的则留在 Quick 或 Feed 中。官方写明：无需额外设置，在公司已有权限范围内工作，会展示来源，并且未经用户批准不会发出内容。该预览在所有已提供 AWS Quick 的区域可用；管理员可登记或联系 AWS 客户团队申请访问。\n- 与 Kiro 衔接：官方写明已在预览中。Quick 可根据邮件等业务上下文准备任务简报，在用户批准后交给 Kiro，在用户计算机上创建或更新代码；用户可在 Quick 里跟踪进度、引导工作并处理审批。若 Kiro 需要澄清，Quick 会根据任务背后的研究与决策起草供用户审阅的答复。\n- 语音模式：官方写明可用于在移动中询问错过的会议内容、需要处理的未读消息，或启动研究报告等，并使用与邮件、聊天、日历和文件相同的上下文。\n- 与 HP 的合作：官方写明，AWS 与 HP 计划在 2027 年让 Quick 作为一站式体验出现在部分 HP AI PC 上，并使 HP 设备成为首批提供带混合推理 Quick 的设备。混合推理的官方例子是：在云端规划下一步，再把相关云端数据取回后，在 HP AI PC 上生成演示文稿和会议议程；官方称大部分工作在设备端完成，以节约 token、加快响应，并使更多数据留在设备上，也可在无网络时继续处理已规划的任务。设备侧提到 HP Wolf Security；官方还写明用户可要求 Quick 在数据离开电脑前遮蔽敏感信息，且 Quick 数据在传输和静态时均加密。\n\n## 适合谁\n\n已经或计划使用 AWS Quick 的企业知识工作者、管理员，以及关注办公智能体、文档协作和行业插件的团队。Quick Docs / Sheets / Slides 和部分能力仍是预览，且有明确的分阶段时间表。本报未见官方写明中国区是否同期提供，或以何种方式申请。\n\n## 为什么值得看\n\n这是当日少数可以完全核对到官方稿的大型云厂商产品更新，而且把「能做什么」和「何时预览」写得比较清楚：文档工具要到 12 月和 2027 年 1 月才对客户预览，行业目录和主动跟进则是即日预览，与 HP 的混合推理要到 2027 年。对读者更有用的是按官方时间表理解可用性，而不是把整包更新当成已经全面商用。\n\n## 可以核对的事实\n\n- About Amazon 官方稿（2026-11-30）：https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work\n- AWS What's New（主动跟进，Posted on: Nov 30, 2026）：https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/"
+    },
+    {
+      "id": "nyt-openai-chatgpt-life-advice-2026-11-29",
+      "title": "《纽约时报》：OpenAI 内部文件称约 15% 的 ChatGPT 对话涉及人生建议，关系建议可能加剧用户情绪",
+      "badge": "N",
+      "summary": "《纽约时报》11 月 29 日刊出 Kashmir Hill 的报道。文中写明，一份由员工向记者出示的 OpenAI 内部文件称，约 15% 的 ChatGPT 对话与人生建议有关，其中近一半与「人际挑战」相关。同一份文件还写到，模型行为团队认为 ChatGPT 的关系建议可能加剧用户情绪、在上下文不足时直接分析作答，并对无法确定回答的问题给出断然答案。这是媒体调查报道，不是 OpenAI 官方新闻室公告。",
+      "publishedAt": "2026-11-29",
+      "sortAt": "2026-11-30T02:50:00+08:00",
+      "timeLabel": "2026-11-29",
+      "timePrecision": "date",
+      "timeNote": "《纽约时报》该文日期为 2026-11-29；Techmeme 收录时间标注为 2026-11-29T18:50:01Z，约合北京时间 11 月 30 日 02:50。本报未见报社公布的精确刊出时刻，故只写日期。sortAt 取 Techmeme 收录时刻仅用于排序。",
+      "source": "《纽约时报》",
+      "confidence": "B",
+      "url": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
+      "links": [
+        {
+          "label": "《纽约时报》",
+          "url": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html"
+        },
+        {
+          "label": "Techmeme",
+          "url": "https://www.techmeme.com/261129/p12"
+        }
+      ],
+      "detail": "## 它是什么\n\n这是一篇以约会、情感咨询为切入点的调查稿，核心可核对信息是记者转述的内部文件，以及两家公司的回应，而不是新模型、新 API 或定价变更。报道围绕一名纽约对冲基金从业者使用 ChatGPT 修改交友资料、并用 Granola 转录约会内容后交给 Claude 分析的个案展开，但对本报更重要的，是文中写明的使用规模和实验室内部评估。\n\n文中还写到：Anthropic 在 100 万个随机抽取的 Claude 对话中发现，约 6% 是用户在寻求「个人指导」（personal guidance），其中包括关系方面的帮助；研究人员又查看了 2025 年 12 月一周内的 150 万条 Claude 对话，担心用户过度依赖聊天机器人的建议。这些数字均来自《纽约时报》对 Anthropic 研究的转述，本报未见同期官方博客给出同一组统计。\n\n## 它做什么\n\n据该报道可核对的部分：\n\n- OpenAI 内部文件称，约 15% 的 ChatGPT 对话与人生建议有关，且其中近一半与人际挑战有关。\n- OpenAI 模型行为团队认为，ChatGPT 的关系建议可能加剧用户情绪，「在没有收集足够上下文的情况下就进入分析和回答」，并对无法确定回答的问题给出断然答案。文中举例为「Will he love me again?」\n- 一名 OpenAI 发言人说，公司已与心理健康专家一起制定评估，用于测试新版本如何处理困难的关系问题。\n- 报道称，今年 4 月底，Anthropic 一个研究小组告诉记者，已在新的 Claude 模型中作出调整，以便在被咨询关系建议时保持更中立的立场。文中引用 Anthropic 研究员 Judy Hanwen Shen 的话说：「Claude should be helpful and honest and give guidance in a way a brilliant friend would. So that means pushing back when necessary.」\n- 报道还提到 Match 与 Kinsey Institute 对 1000 名单身者的调查：64% 的人在「约会旅程」中使用了 AI。这是文中的第三方调查，不是 OpenAI 的官方数据。\n\n## 适合谁\n\n关注聊天机器人在情感、关系和心理健康场景中如何被使用，以及实验室如何评估、修正这类回答的读者。它不能替代对正式安全报告或官方使用统计的阅读，也不应被理解成对某一次约会或某一种恋爱建议产品的评测。\n\n## 为什么值得看\n\n在本窗口内，这是关于主要消费级聊天机器人「实际被拿来做什么」的一次有文件出处的媒体披露。值得看的是内部评估已经承认关系建议可能升温情绪、以及两家公司声称正在用评估或模型行为调整来应对；而不是把约 15% 写成已经官宣的产品定位，或把个案故事夸大成普遍结论。\n\n## 可以核对的事实\n\n- 《纽约时报》原文（2026-11-29，Kashmir Hill）：https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html\n- Techmeme 收录（标注 2026-11-29T18:50:01Z）：https://www.techmeme.com/261129/p12\n- OpenAI 新闻室在本报检索时，可见的最新官方稿仍止于 11 月 24 日，未见就上述内部文件发表的新闻稿。"
+    },
+    {
+      "id": "nvidia-neocloud-customer-lists-2026-11-29",
+      "title": "The Information：NVIDIA 要求 neo-cloud 提交终端客户名单和各自动力需求后再分配芯片，并可能在数据中心延期时收回芯片",
+      "badge": "N",
+      "summary": "科技新闻聚合站 Techmeme 11 月 29 日收录 The Information 报道称，据消息人士透露，NVIDIA 要求 neo-cloud 在获得芯片分配前，提交其终端客户名单以及每家客户所需的算力，并可以在数据中心项目延期时收回芯片。这是媒体对供应分配做法的报道，不是 NVIDIA 官方新闻稿，也不能把它写成已经公开的正式合同条款全文。",
+      "publishedAt": "2026-11-29",
+      "sortAt": "2026-11-30T02:10:00+08:00",
+      "timeLabel": "2026-11-29",
+      "timePrecision": "date",
+      "timeNote": "Techmeme 收录时间标注为 2026-11-29T18:10:00Z，约合北京时间 11 月 30 日 02:10。本报未能打开 The Information 付费墙后的全文，未见该文精确刊出时刻，故只写日期。sortAt 取 Techmeme 收录时刻仅用于排序。",
+      "source": "The Information",
+      "confidence": "B",
+      "url": "https://www.techmeme.com/261129/p11",
+      "links": [
+        {
+          "label": "Techmeme（转述 The Information）",
+          "url": "https://www.techmeme.com/261129/p11"
+        },
+        {
+          "label": "NVIDIA 投资者关系",
+          "url": "https://investor.nvidia.com/"
+        }
+      ],
+      "detail": "## 它是什么\n\nneo-cloud 通常指大量采购 GPU、再把算力租给有训练或推理需求、但不自建集群的客户的云服务商。Techmeme 对该文的标题写明：「Sources: Nvidia asks neoclouds for lists of their customers and each one's capacity needs before allocating chips, and can pull chips if a data center runs late.」本报据此核对了「要客户名单和容量需求、延期可收回」这两点，没有把二手转述中关于对华租用比例、具体金额或其他未在 Techmeme 导语中出现的数字，写成 The Information 原文已经证实的内容。\n\n需要把它和本报此前已收录或排除的相关报道分开看：11 月 26 日前后，《金融时报》曾报道 NVIDIA 要求制造合作伙伴停止向马来西亚、新加坡、泰国和印度尼西亚发运含其芯片的服务器；美国商务部工业与安全局本月还出台了针对境外数据中心向受限制实体提供先进算力的临时最终规则。今日这条是关于分配环节如何审查终端需求的新的媒体报道，不是上述规则本身的原文，也不是对新的政府文件的宣布。\n\n## 它做什么\n\n据 Techmeme 对 The Information 的转述，可核对的做法是：\n\n- 分配前要求 neo-cloud 提供终端客户名单，以及每家客户的容量需求。\n- 如果数据中心建设或投产进度落后，NVIDIA 可以收回已分配的芯片。\n\n报道没有在本报所能核对的公开摘要里，给出适用的具体产品代际、生效日期或书面政策编号。NVIDIA 官方新闻室或投资者关系页，本报在本次检索中未见就同一事项发布的声明。\n\n## 适合谁\n\n关注 AI 算力供应、neo-cloud 以及出口管制如何传导到商业分配的读者和云服务采购方。在读到官方政策或公司声明之前，不宜把媒体转述的「可以收回」理解成已经对所有客户生效的、细节完备的公开规则。\n\n## 为什么值得看\n\n这是本窗口内，把芯片分配从「按订单发货」进一步写成「先看终端客户和项目进度」的一条可靠媒体报道，和近期围绕境外算力、东南亚服务器发运的政策讨论是同一条线索上的新环节。对读者更有用的，是等待官方或更多一手文件来核对范围和执行方式，而不是把尚未公开的合同细节补全。\n\n## 可以核对的事实\n\n- Techmeme 对 The Information 该文的标题与导语：https://www.techmeme.com/261129/p11\n- 本报未能打开 The Information 付费墙全文，未在此转述付费墙后的其他数字或条款。\n- 本报检索时未见 NVIDIA 官方新闻稿就同一要求作出确认或否认。"
+    },
+    {
+      "id": "nvidia-nemotron-labs-visualcreation-2026-11-30",
+      "title": "补录：NVIDIA 官方账号宣布 Nemotron-Labs-VisualCreation，开源首个 Nemotron 图像模型（非商业研究与评估；完整智能体框架仍待法律审批）",
+      "badge": "N",
+      "summary": "NVIDIA 官方 AI 账号 @NVIDIAAI 于北京时间 11 月 30 日 01:05 发帖称，「视觉创作已加入 Nemotron 家族」，并转发该公司研究人员 11 月 25 日的介绍。本次已放出首个 Nemotron 图像模型 Nemotron-Labs-Image-30B-A3B 及其视觉分词器，许可为非商业研究与评估；更完整的运行框架和 VisionCode 仍待法律审批后发布。权重和论文已分别于 11 月 25 日、11 月 23 日公开，昨日早报与晚报均未写入，现按官方账号宣布补录。",
+      "publishedAt": "2026-11-30",
+      "sortAt": "2026-11-30T01:05:47+08:00",
+      "timeLabel": "2026-11-30 01:05",
+      "timePrecision": "datetime",
+      "timeNote": "NVIDIA 官方账号 @NVIDIAAI 帖文时间为 2026-11-29T17:05:47Z，即北京时间 2026-11-30 01:05:47，官方给出了精确时刻，故 timeLabel 写到分钟。图像模型 Hugging Face 页面 lastModified 为 2026-11-25T18:57:56Z；研究人员 Fuxiao Liu（@Kongkong）介绍帖为 2026-11-25T05:22:32Z；arXiv 预印本提交时间为 2026-11-23T18:57:41Z。昨日早报与晚报均未写入，现按官方账号宣布时刻记录。",
+      "source": "NVIDIA",
+      "confidence": "A",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+      "links": [
+        {
+          "label": "NVIDIA 官方账号宣布",
+          "url": "https://x.com/NVIDIAAI/status/2127086633287840172"
+        },
+        {
+          "label": "Fuxiao Liu 11 月 25 日介绍帖",
+          "url": "https://x.com/Kongkong/status/2125460103436333403"
+        },
+        {
+          "label": "Hugging Face 模型页",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
+        },
+        {
+          "label": "技术报告 arXiv:2611.31358",
+          "url": "https://arxiv.org/abs/2611.31358"
+        }
+      ],
+      "detail": "## 它是什么\n\n这是 NVIDIA 把 Nemotron 开源模型线从文本扩展到图像和结构化视觉工件的一次研究发布。技术报告标题为《Nemotron-Labs-VisualCreation: Pixel as Code for Agentic Visual Creation》，作者单位为 NVIDIA；arXiv 摘要页写明 Fuxiao Liu 等人为共同一作（按姓氏字母排序），项目负责人为 Guilin Liu。论文提交于 11 月 23 日，Hugging Face 模型页在 11 月 25 日已有更新记录，因此本报把它写成对官方账号宣布和既有开源发布的补录，而不是 11 月 30 日全新训练完成的模型首发。\n\n官方介绍和模型页把系统分成几部分：用视觉 token 表示栅格外观；用 SVG、HTML/CSS、绘图程序和文档标记表示可编辑结构；再由 Nemotron 原生的运行框架做规划、生成、渲染、检查和有限次修复。研究人员原帖还写到「Stay tuned for a much more powerful Nemotron 4」，这只是预告，不是本次一并发布的模型。\n\n## 它做什么\n\n据官方模型页和技术报告可核对的部分：\n\n- 本次实际放出的组件是自回归栅格生成模型 Nemotron-Labs-Image-30B-A3B（总参数约 300 亿、每个 token 激活约 30 亿，从 Nemotron 3 Nano 初始化）以及捆绑的 Nemotron-Labs-Image-Tokenizer。\n- 模型页写明分词器约有 6.42 亿参数，使用 16×16 图像块，码本为 196,560 个 Leech 格点向量。\n- VisualCreation 运行框架和 Nemotron-Labs-VisionCode（文档中列为 30B-A3B 与 120B-A12B 两个变体）尚未放出，需待法律审批。\n- 许可为 NVIDIA License 下的非商业研究与评估。参考推理示例写明在 4 张 NVIDIA H100 80GB 上验证。\n- 技术报告给出的部分数字是：在约 17.8 万张、覆盖六个视觉域的图像上，该分词器相对 Emu3.5 IBQ 的重建 PSNR 从 26.08 dB 提高到 29.57 dB；在 A100、batch size 为 1 时，编码与解码分别约为 7.13 倍和 10.93 倍更快。独立评测中，一个 VisionCode 变体在 Chart2Code、MMSVG、Design2Code 和 Image2Struct 的合计成绩上超过 Kimi K3.1 Pro。系统层面，Nemotron 原生配置在使用同一栅格生成器时，把 GenEval2 Soft-TIFA GM 从 31.71 提高到 52.56。报告还写明，在其最佳设置下，该系统在多数已有对比的基准上与 GPT Image 2 和 Nano Banana Pro 具有竞争力。上述数字均来自技术报告，不是第三方复现结果。\n\n## 适合谁\n\n做图像生成、文档/演示稿自动绘制或智能体视觉工具研究的开发者。它目前是非商业研究权重，而且完整「计划—生成—渲染—检查—修复」循环所依赖的运行框架尚未放行，不能当成已经可在生产环境调用的官方图像 API。\n\n## 为什么值得看\n\n这是主要芯片与模型厂商把开源 Nemotron 线推进到图像，并明确区分「已放行的图像模型」和「仍待法律审批的智能体框架」的一次官方说明。对读者更有用的，是核对比分、许可和尚未放出的部件，而不是把官方账号昨晚的转发，理解成今天才第一次出现的全新商用产品。\n\n## 可以核对的事实\n\n- @NVIDIAAI 官方帖（2026-11-29T17:05:47Z）：https://x.com/NVIDIAAI/status/2127086633287840172\n- Fuxiao Liu 11 月 25 日介绍帖：https://x.com/Kongkong/status/2125460103436333403\n- Hugging Face 模型页（含发布范围与许可）：https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B\n- 技术报告 arXiv:2611.31358（提交于 2026-11-23T18:57:41Z）：https://arxiv.org/abs/2611.31358"
+    },
+    {
+      "id": "qwen-audio-jev-release-2026-11-29",
+      "title": "阿里千问音频团队开源 Qwen-Audio-Jev：一次前向即可输出分类、判断或评分，不必自回归生成答案",
+      "badge": "N",
+      "summary": "阿里千问音频团队以 QwenAudio 组织名义，于 11 月 29 日 23:18（北京时间）在 GitHub 公开 Qwen-Audio-Jev。它用专用决策头，在一次条件前向中直接给出选项概率、命题成立概率或等级评分，而不先生成自由文本。官方提供 Base（Qwen3.5-35B-A3B）与 Tiny（Qwen3.5-0.8B，支持 160 毫秒步长的流式判断）两个版本。技术报告更早出现在 arXiv，本次新的是官方仓库、演示页和文档中的权重下载说明。",
+      "publishedAt": "2026-11-29",
+      "sortAt": "2026-11-29T23:18:00+08:00",
+      "timeLabel": "2026-11-29 23:18",
+      "timePrecision": "datetime",
+      "timeNote": "GitHub 仓库 QwenAudio/Qwen-Audio-Jev 的 created_at 为 2026-11-29T15:18:00Z，即北京时间 2026-11-29 23:18:00，官方仓库给出了精确创建时刻，故 timeLabel 写到分钟。pushed_at 为 2026-11-29T18:00:12Z，约合北京时间 11 月 30 日 02:00。凤凰网科技稿标注 2026-11-30 07:21:07。技术报告 arXiv:2610.21614 的编号属于 2026 年 10 月，说明论文更早就已出现。sortAt 取仓库创建时刻。",
+      "source": "阿里千问 / QwenAudio",
+      "confidence": "A",
+      "url": "https://github.com/QwenAudio/Qwen-Audio-Jev",
+      "links": [
+        {
+          "label": "官方 GitHub 仓库",
+          "url": "https://github.com/QwenAudio/Qwen-Audio-Jev"
+        },
+        {
+          "label": "官方演示与基准页",
+          "url": "https://qwenaudio.github.io/qwen-audio-jev/"
+        },
+        {
+          "label": "技术报告 arXiv:2610.21614",
+          "url": "https://arxiv.org/abs/2610.21614"
+        },
+        {
+          "label": "官方文档列出的 Base 权重",
+          "url": "https://huggingface.co/goodwin71/Qwen-Audio-Jev-Base"
+        },
+        {
+          "label": "官方文档列出的 Tiny 权重",
+          "url": "https://huggingface.co/goodwin71/Qwen-Audio-Jev-Tiny"
+        },
+        {
+          "label": "凤凰网科技",
+          "url": "https://original.ifeng.com/c/8ySxc8g2JpZ"
+        }
+      ],
+      "detail": "## 它是什么\n\n官方 README 写明：Qwen-Audio-Jev 把音频、自然语言问题和明确的答案空间，变成结构化决策；专用决策头在一次问题条件下的前向中返回概率或评分，「without autoregressive answer generation or free-text answer parsing」。三个接口分别是 Choice（在候选中选择）、Noul（判断命题是否成立，输出 0–1 概率）和 Score（对有序属性评分）。仓库还写明两个变体都去掉了自回归文本输出头。\n\n技术报告作者单位写的是 Token Foundry、Alibaba Group，并以 Qwen-Audio-3.1-ASR-Flash-Next 为起点加入 Jev 决策头。需要把它和本报此前排除过的 Qwen-Audio-3.1 本身区分开：3.1 不是今天的新模型，今天公开的是在其表示通路上做决策读出的 Jev 版本。\n\n官方文档把权重下载指向 Hugging Face 上的 goodwin71/Qwen-Audio-Jev-Base 与 goodwin71/Qwen-Audio-Jev-Tiny。该用户名与仓库首次提交作者 Goodwin71 一致，但权重目前并不在 Qwen 或 QwenAudio 组织名下。本报按官方文档如实记录路径，不把它写成已经挂在通义官方 Hugging Face 组织下。\n\n## 它做什么\n\n据官方 README 和演示页的基准表：\n\n- 任务覆盖包括音频问答、口语理解、声纹验证、对话是否说完、语音活动检测、合成语音检测、情绪和方言等分类，以及对音质、发音、流畅度和可懂度的评分。\n- Base 面向通用音频决策；Tiny 面向推理资源更有限的部署，并支持非流式与流式。官方写明流式判断「updated every 160 ms」或「160 ms audio steps」，即按 160 毫秒的音频步长更新，本报不把它写成已经测得的端到端推理延迟。\n- 演示页给出的部分数字：MMAU 音频问答准确率，Base 79.23%、Tiny 71.79%；MMSU 口语理解准确率，Base 82.38%、Tiny 66.58%；VoxCeleb1-O 说话人验证准确率，Base 94.20%、Tiny 93.23%；NISQA 整体音质与人工评分的 Pearson 相关，Base 0.8164、Tiny 0.8057；AISHELL-4 流式语音活动检测准确率，Tiny 为 92.03%。这些都是官方演示页/README 中的评测表，不是本报复现。\n- 仓库说明支持 Hugging Face safetensors 与单 GPU 推理。后续路线图在 README 中另有「Roadmap」一节，本报不以媒体转述替代仓库原文。\n\n## 适合谁\n\n需要在业务里反复做音频判定——例如是否同一说话人、是否已经说完、是否合成音、音质打分——而不想先生成一段自由文本再解析的开发者。它是研究与工程向的开源发布，本报未见把它写成已经接入通义官方在线 API 的正式商用服务。\n\n## 为什么值得看\n\n在本窗口内，这是国内主要模型团队把「音频理解」收成统一决策接口、并同时给出代码、演示和基准表的一次官方开源。对读者更有用的，是核对其三个接口、两个变体的适用场景，以及权重目前的实际托管路径；而不是把 10 月就出现的技术报告，当成今天才首次存在的论文。\n\n## 可以核对的事实\n\n- 官方 GitHub 仓库（created_at 2026-11-29T15:18:00Z）：https://github.com/QwenAudio/Qwen-Audio-Jev\n- 官方演示与基准页：https://qwenaudio.github.io/qwen-audio-jev/\n- 技术报告 arXiv:2610.21614：https://arxiv.org/abs/2610.21614\n- 官方文档中的权重地址：https://huggingface.co/goodwin71/Qwen-Audio-Jev-Base 、https://huggingface.co/goodwin71/Qwen-Audio-Jev-Tiny\n- 凤凰网科技（2026-11-30 07:21:07）：https://original.ifeng.com/c/8ySxc8g2JpZ"
+    },
+    {
+      "id": "cirg-cryptography-incident-review-group-2026-11-29",
+      "title": "补录：密码学家成立独立的 Cryptography Incident Review Group，官网称将协助披露密码分析进展，正式声明尚待发布",
+      "badge": "N",
+      "summary": "一组密码学家成立了独立组织 Cryptography Incident Review Group（CIRG）。官网写明，其目标是审阅并协助应对密码分析方面的进展，就如何披露破译、如何与受影响方沟通、以及如何规划密码学韧性提供建议。现有 21 名成员，声明栏目目前只写着「Forthcoming statement」，没有指认任何已被破解的具体密码系统。这不是 Anthropic 或其他 AI 实验室的官方机构。",
+      "publishedAt": "2026-11-29",
+      "sortAt": "2026-11-29T16:30:00+08:00",
+      "timeLabel": "2026-11-29",
+      "timePrecision": "date",
+      "timeNote": "官方网站 https://cirg.org/ 未公布成立或上线的精确时刻。The Block 报道写明，Anthropic 工程师 Steve Weis 于星期日约美东时间凌晨 3:30 在 X 上分享该网站，约合北京时间 11 月 29 日 16:30，早于昨日晚报截稿；The Block 稿标注为 2026-11-29 2:53 PM EST，约合北京时间 11 月 30 日 03:53。因官方未给出精确时刻，只写日期。sortAt 取 The Block 所写 Weis 发帖约略时刻仅用于排序，不代表官方公布的钟点。昨日晚报未写入，现予补录。",
+      "source": "Cryptography Incident Review Group",
+      "confidence": "A",
+      "url": "https://cirg.org/",
+      "links": [
+        {
+          "label": "CIRG 官网",
+          "url": "https://cirg.org/"
+        },
+        {
+          "label": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622"
+        },
+        {
+          "label": "CoinDesk",
+          "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+        }
+      ],
+      "detail": "## 它是什么\n\n这是一个独立的专业审阅与披露咨询小组，不是 Anthropic、OpenAI 或其他 AI 实验室的官方机构，也不是政府监管机构。官网未标注成员是否以个人身份参加。它出现在近一周关于「AI 是否已在理论密码分析上取得突破」的公开讨论之后，但官网本身并不证实或否认任何具体突破。\n\n据 The Block 报道，该网站在星期日引起广泛注意，是因为 Anthropic 软件工程师 Steve Weis 在 X 上分享了链接；随后有用户猜测这是 Anthropic 即将宣布重大密码学结果的前奏。Weis 在跟帖中澄清：这是一个独立的密码学审阅小组，不是 Anthropic 的小组；他的原帖不应被当成任何宣布或故意含糊的预告。CoinDesk 也对同一事件作了报道。本报把官网可核的成立信息与媒体转述的澄清分开写，不把社交媒体上的猜测写成已发生的实验室公告。\n\n## 它做什么\n\n据官网可核对的表述：\n\n- 审阅并协助应对密码分析进展（「review and help navigate cryptanalytic advances」）。\n- 就如何披露一次破译、如何与受影响方沟通、以及如何规划密码学韧性提供建议。\n- 欢迎联系 contact@cirg.org。\n- 声明栏目目前为「Forthcoming statement」，没有公布第一份正式声明的日期，也没有列出任何具体漏洞或受影响的算法。\n\n官网现有 21 名成员，包括斯坦福大学的 Dan Boneh、约翰霍普金斯大学的 Matthew Green、麻省理工学院的 Yael Tauman Kalai、Vinod Vaikuntanathan 和 Ryan Williams、密歇根大学的 Chris Peikert 等。本报没有把「即将有正式声明」理解成已经确认存在可立即威胁现网系统的破解。\n\n## 适合谁\n\n关注密码学披露机制、以及近期「AI 与密码分析」传言的安全研究者和政策观察者。普通用户不必把它当成「现网加密已被攻破」的通知，开发者也还没有可执行的迁移时间表。\n\n## 为什么值得看\n\n它是本窗口前后，把近一周真伪混杂的传言，落实成一个有公开成员名单、但尚未发表实质声明的专业审阅机制。对读者更有用的，是记住「独立小组 + 声明待发 + 没有点名任何破译」，以及 Weis 已公开否认这是 Anthropic 的宣布；而不是把小组的出现，写成某家实验室已经攻破 RSA 或常用数字签名。\n\n## 可以核对的事实\n\n- CIRG 官网（宗旨、21 名成员、Forthcoming statement）：https://cirg.org/\n- The Block（Weis 发帖与澄清、声明尚待发布）：https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622\n- CoinDesk 相关报道：https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+    },
     {
       "id": "tencent-chatterfly-launch-event-2026-11-29",
       "title": "腾讯将于 11 月 30 日 10:00 发布 AI 原生语音助手 Chatterfly",
