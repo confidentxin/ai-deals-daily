@@ -14,10 +14,10 @@
 - [已过期归档](#archived)
 - [说明](#notes)
 
-## 今日版：2026-11-30
+## 今日版：2026-12-01
 
-- 核实时间：2026-11-30 20:30（北京时间）
-- 新增：4 条；补录：2 条；急报：0 条；过期：4 条
+- 核实时间：2026-12-01 20:30（北京时间）
+- 新增：3 条；补录：3 条；急报：0 条；过期：18 条
 - 历史版本见 [`archive/`](archive/)。
 
 <a name="urgent"></a>
@@ -70,24 +70,6 @@
 - 额度：一次性重置 Gemini 配额，恢复各档原有用量；官方未公布各档具体配额数字，精确余量以客户端用量显示为准；不是新赠一笔可囤额度；免费个人版 $0、无需绑卡；已开通付费试用的账号请提前取消自动续费
 - 截止：一次性重置，宣布于北京时间 2026-11-26 15:19，正在滚动发放；官方未另写领取截止，刷新后的额度按各账号原有用量周期使用
 - 可达性：需海外账号 / 地区受限（需 Google 账号与海外网络环境；地区可用性以官方为准）
-
-#### 阿里 Qoder CN（国内版）· HungerG 匿名模型限时免费（2026-11-30 09:00 新增，官方已核实）
-- 内容：Qoder CN 面向所有新老个人用户开放匿名模型 HungerG 限时免费体验，活动期间调用该模型不消耗 Credits，无需领取、选择该模型即可使用，免费账号及试用期用户均可参与；思考强度调至“最大”同样按 0.0× 计费；与国际版同名活动不要混用。官方活动页：https://docs.qoder.cn/events/hungerg-free
-- 额度：活动期内调用 HungerG 不消耗 Credits；单账号有较高的每日合理使用上限（付费订阅用户上限更高、高峰时段排队优先级更高），达到当日上限后次日自动刷新，不支持消耗 Credits 继续调用；适用 Qoder CN 个人用户（体验版、专业版、高级版、旗舰版、会员卡及试用期），企业订阅（团队版、企业标准版、企业专属版）不适用；仅 Qoder CN 与 Qoder CN IDE 支持，JetBrains 插件、CLI、QoderWake CN、Cloud Agents、移动端及网页版暂不支持；无需付费订阅，绑卡要求官方页未提
-- 截止：2026-11-23 24:00 至 2026-11-30 24:00（北京时间）
-- 可达性：能直接领（国内产品，选模型即生效）
-
-#### 基元律动 · Egg Alpha 004 匿名模型免费体验申请（2026-11-30 09:00 新增，官方已核实）
-- 内容：官方报名页开放两种玩法。玩法 1「报名有礼」：提交报名并完成平台注册，可申领多款随机 Egg 派对模型免费额度（含 Egg Alpha 004、DeepSeek V4.1 Flash 1017、GLM-5.3、Hy4 等随机掉落），先到先得、领完即止，额度仅在活动期内可用、不重置；面向全平台历史充值用户另赠 68 元总额 Token 额度（分配到对应掉落的派对模型，Egg Alpha 004 本身不含在内），活动期注册用户可限量报名（原有 18 元认证有礼可叠加），名额以平台最终审核为准。玩法 2「Egg 内测有礼」：随机抽 300 名领取 Egg Alpha 004 体验内测额度，通过与否以邮件结果为准。官方报名页：https://campaign.tokenrhythm.studio/egg-alpha-004
-- 额度：玩法 1 为随机掉落的派对模型免费额度，具体模型与数额以到账为准，不重置；玩法 2 为 300 名内测抽奖，非人人可领；官方协议写明交互数据可能提供给匿名模型实际提供方用于评测与优化，并禁止转售、出借或共享密钥；绑卡要求官方报名页未提
-- 截止：即日起至 11 月 30 日 23:59:59（官方报名页未写年份，按当前日期计为 2026 年；额度仅在活动期内可用，过期作废）
-- 可达性：能报名（中文官方活动页，需注册基元律动平台账号；68 元福利主要面向历史充值用户，新用户须限量审核）
-
-#### 阿里云百炼 · 双十一新客免费额度（2026-11-30 12:00 新增，多源交叉、官方未核实）
-- 内容：阿里云双 11 期间，阿里云大模型服务平台（百炼）新用户完成实名认证可领免费 Token 额度；多篇阿里云开发者社区文章与资讯站口径一致（超 7000 万、每模型约 100 万、90 天有效、活动至 11 月 30 日 23:59:59）；官方千问 AI 会场页本次直读已核实有“免费体验 100 万 tokens”模块，但 7000 万总量、华北 2 地域限制与截止未在官方页逐字核到原文，领取入口、适用模型与到账以活动页与控制台实际显示为准。官方活动页：https://t.aliyun.com/U/0VsAbT
-- 额度：超 7000 万免费 Token（多源口径：每款主流模型约 100 万，覆盖 Qwen3-Max、DeepSeek、GLM 等百余款主流模型）；单份额度自领取起 90 天有效；限华北 2（北京）地域（据开发者社区文章口径）；需新用户实名认证；Token Plan 订阅折扣为付费优惠，不计入本条
-- 截止：活动窗口 2026-11-01 至 2026-11-30 23:59:59（北京时间，多源口径）；单份额度自领取起 90 天有效
-- 可达性：能直接领（新用户实名认证后在官方活动页领取；领取细节以官方活动页实际显示为准）
 
 <a name="direct"></a>
 ### 进行中：能直接领
@@ -222,11 +204,6 @@
 - 额度：新客 50 元算力金，每人限领一张
 - 截止：官方活动页未公布结束日与时刻，以页面为准
 
-#### 火山引擎 · 11.11 AI 智选 2500 万 Tokens 免费领（2026-11-11 20:30 新增，官方活动页已核实、分项未核实）
-- 内容：火山引擎 11.11 AI 智选活动：官方活动页写“豆包旗舰模型 19 元起，更有 2500 万 Tokens 免费领取”；官方规则确认活动名称为「11.11 AI 智选」、面向中国大陆用户；但 2500 万 Tokens 的分项拆分（每模型多少、是否每日刷新、是否须关闭安心体验模式）官方规则正文未写，以活动页与方舟控制台公示为准，不要把二手文中的“每模型 50 万 / 每日 200 万”当成已核实口径。官方活动页：https://www.volcengine.com/activity/ai618 ；官方规则：https://docs.volcengine.com/docs/acitvity-rule/mega-sale
-- 额度：官方活动页写 2500 万 Tokens 免费领取；分项额度、适用模型、是否须实名以活动页与控制台公示为准
-- 截止：活动至 2026-11-30 23:59:59（北京时间）；免费 Token 领取是否与付费档同一截止，规则正文未单列，以活动页为准
-
 #### 讯飞开放平台 · SparkAudio 1.0 语音基座 API 认证免费包（2026-11-14 20:30 新增，多源交叉、官方未核实）
 - 内容：11 月 12 日上线的语音基座大模型 SparkAudio 1.0（文本 / 语音输入、文本输出，99 种语言、202 种方言；转写、翻译、方言识别、说话人分离、情感分析、音频问答），WebSocket 接口；官方 API 文档已核实接口与免费额度入口（“去产品页面获取免费额度”），200 万 Tokens 的具体数字本次未在官方服务页直接读到（页面动态渲染），以下数字为官方价目区原文的多方一致转述，以产品页与控制台实际显示为准。官方服务页：https://www.xfyun.cn/services/Spark_Audio_1.0 ；官方文档：https://www.xfyun.cn/doc/spark/spark_audio.html
 - 额度：个人认证免费包 200 万 Tokens、1 路并发；企业认证免费包 500 万 Tokens、1 路并发；需完成讯飞开放平台个人 / 企业实名认证；官方价目区标“免费”，绑卡要求官方页未写；超出需购买套餐（最低 2.5 亿 Tokens 3000 元）
@@ -242,10 +219,10 @@
 - 额度：100 小时新人权益，每人一次；需 +86 手机号、邮箱验证、填写真实资料并审核；启动实例需绑阿里云账号并实名认证；用完或到期实例与数据清理；另有 10 次初始免费 API 调用，魔搭每日登录可得 200 魔粒值；无需绑卡（各来源均未提）
 - 截止：截止未知（官方活动页未公布结束日；1.0 的 1000 小时计划已下线）
 
-#### 腾讯混元 Hy4 flash · WorkBuddy 限时免费（2026-11-16 20:30 新增，官方已核实）
+#### 腾讯混元 Hy4 flash · WorkBuddy 限时免费（2026-11-16 20:30 新增，官方已核实；2026-12-01 20:30 更新：限免延期至 12 月 31 日，多源交叉、官方未核实）
 - 内容：11 月 16 日发布的 Hy4 flash（224B 总参 / 64B Engram 参数 / 每 token 激活 12B，多模态，1M 上下文），在 WorkBuddy 限时免费使用；腾讯云 TokenHub API 同期限时 5 折（付费折扣，非免费额度）。官方研究页：https://hy.tencent.com/research/hy4-flash
 - 额度：WorkBuddy 内限时免费使用；官方研究页未写每日额度数值与领取条件细节，额度机制以 WorkBuddy 端内显示为准；登录 WorkBuddy 即可使用，绑卡要求官方未提
-- 截止：官方原文“11 月 30 日前，用户可在 WorkBuddy 限时免费使用”（未写具体时刻与年份，按文章发布日 2026-11-16 计为 2026-11-30 前）
+- 截止：2026-12-01 20:30 更新：11 月 30 日官方公告将限免延期至 2026-12-31（IT之家、界面新闻、凤凰网科技、新浪、格隆汇同日同文转引官方公告，官方网页原文未直读到）；原“11 月 30 日前”口径已作废；每日免费额度合理分配、订阅用户更高，触及限额后可消耗积分继续使用，生图 / 生视频不在免费范围
 
 #### 阿里 Qoder CN（国内版）· 每日 100 通用 Credits（2026-11-16 20:30 补录，官方文档已核实）
 - 内容：符合条件的 Qoder CN 个人用户每天在桌面端主动领取 100 通用 Credits，可在 Qoder CN 全系产品使用；自 2026-11-19 10:00 起仅试用期用户、专业版 / 高级版 / 旗舰版个人付费订阅用户及会员卡用户可领，体验版（免费）用户不再开放领取，调整前已领取的 Credits 在 30 天有效期内照常可用；与今日急报区的阿里 Qoder（国际版）每日 100 Credits 是国内外两个版本，不要混用。官方文档：https://docs.qoder.cn/events/100credits
@@ -293,7 +270,7 @@
 - 截止：免费额度自发放起 60 天有效；活动本身截止官方未写
 
 #### 智谱 BigModel · CogView-3-Flash / CogVideoX-Flash 免费模型（2026-11-22 20:30 补录，官方文档已核实）
-- 内容：智谱开放平台模型文档列为免费模型：CogView-3-Flash 文生图、CogVideoX-Flash 文生/图生视频；另有 GLM-4.7-Flash 等文本与视觉 Flash 模型同样免费，不单列。官方文档：https://docs.bigmodel.cn/cn/guide/models/free/cogview-3-flash ；https://docs.bigmodel.cn/cn/guide/models/free/cogvideox-flash
+- 内容：智谱开放平台模型文档列为免费模型：CogView-3-Flash 文生图、CogVideoX-Flash 文生/图生视频；另有 GLM-4.7-Flash 等文本与视觉 Flash 模型同样免费，不单列。2026-12-01 20:30 更新：GLM-4.5-Flash 已下线（官方模型页写 2026 年 1 月 30 日下线，请求自动路由至 GLM-4.7-Flash）；GLM-4V-Flash 仍在免费清单，GLM-4.7-Flash 为当前免费文本首选。官方文档：https://docs.bigmodel.cn/cn/guide/models/free/glm-4.5-flash ；https://docs.bigmodel.cn/cn/guide/models/free/glm-4v-flash ；https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash。原条目官方文档：https://docs.bigmodel.cn/cn/guide/models/free/cogview-3-flash ；https://docs.bigmodel.cn/cn/guide/models/free/cogvideox-flash
 - 额度：调用免费，未设次数上限；受账号并发与速率限制；需注册开放平台账号并创建 API Key；绑卡要求官方文档未提
 - 截止：长期免费档（官方文档未写结束日）；免费名单随官方调整，以定价页与模型文档当前状态为准
 
@@ -311,11 +288,6 @@
 - 内容：随行 AI 中调用 deepseek-v4.1-flash，次日手动领回 50% 至 90% 模型额度；注册 30 天内、USD 结算新用户完成三项任务另领约 2500 万 tokens + 1.00 USD 赠金；老用户可用同一邮箱登录找回旧平台剩余余额转为美元赠金。官方活动页：https://leaflow.net/zh/campaigns/
 - 额度：次日返还 50%（基础），每成功邀请 1 位好友永久 +10%，邀满 4 人达 90%；每日返还上限初始 1000 万 Token，可随昨日用量自动上调、最高 1 亿/日；返还额度领取后 24 小时有效；新手任务：创建云服务器得 1.00 USD、启用模型服务得 500 万 tokens、用 AI 部署网站得 2000 万 tokens，奖励 7 天有效；老用户旧余额赠金自领取日起 6 个自然月有效；仅限 deepseek-v4.1-flash 用量计入返还（固定版本 deepseek-v4.1-flash-1017 不算）
 - 截止：次日返还与好友邀请限时至 2026-12-02 00:00（北京时间）；新手引导长期开放（限注册 30 天内新用户）；云服务器试用券须领取后 2 小时内下单，到期未续费自动取消
-
-#### 阿里 Qoder（国际版）· HungerG 匿名模型限时免费（2026-11-24 20:30 补录，官方活动页已核实）
-- 内容：Qoder 国际版面向所有新老个人用户开放匿名模型 HungerG 限时免费体验，活动期间调用该模型不消耗 Credits，无需领取、选择该模型即可使用，免费账号及 Credits 余额为 0 的账号均可参与；思考强度调至“最大”同样按 0.0× 计费。官方活动页：https://docs.qoder.com/zh/events/hungerg-free
-- 额度：活动期内调用 HungerG 不消耗 Credits；单账号有较高的每日合理使用上限（付费用户上限更高、高峰时段排队优先级更高），达到当日上限后次日自动刷新，不支持消耗 Credits 继续调用；适用 Qoder 国际版个人用户（体验版、Pro 试用期、Lite、Pro、Pro+、Ultra），团队版与企业版不适用；仅 Qoder 与 Qoder IDE 支持，JetBrains 插件、CLI、QoderWake、Cloud Agents、移动端及网页版暂不支持；无需付费订阅，绑卡要求官方页未提
-- 截止：2026-11-23 24:00 至 2026-11-30 24:00（新加坡时间，UTC+8）；活动结束后按届时公示的计费系数计费
 
 #### 豆包 · AI 个人助理「小豆」邀请制公测（2026-11-24 20:30 新增，官方微博已核实）
 - 内容：豆包官方微博 2026-11-24 10:21 宣布：旗下 AI 个人助理产品「小豆」即日起正式开启邀请制公测，凭邀请码体验，并获赠一定量免费额度；邀请好友还有机会获得更多额度；未来小豆上的能力与体验将逐步在豆包 App 上线。产品页称小豆可在用户授权后连接抖音、飞书、日历、健康、地理位置等应用，用于主动提醒、推荐和跟进事务。官方微博原帖转载：https://www.sina.cn/news/detail/5368723595591761.html ；官方产品页：https://www.doubao.com/xiaodou/
@@ -368,6 +340,17 @@
 - 截止：新人礼01 规则原文 2026-11-06 00:00 至 2026-12-31 23:59；注意：会场页首图显示“活动已结束”，与正文截止并存，是否仍可领以页面实际状态为准
 - 可达性：能直接领（国内平台，需活动期间新注册并按页面提示领取；三款应用限选 1 款）
 
+#### 阿里 千问办公 · 电商从业者免费领 98 元标准版月度会员 + 2000 积分（2026-12-01 20:30 新增，多源交叉、官方未核实）
+- 内容：千问办公面向全国电商从业者免费送一个月会员：不限平台、不限岗位，在千问办公官网完成认证即可领取；可用不限量 Qwen3.8 Flash 模型。适用淘宝、拼多多、京东、抖音、小红书的店主、运营、美工、客服、主播。多家媒体近日一致引用千问办公官方公众号消息，官方活动页本次未直接读到原文。官方站：https://qwenwork.cn
+- 额度：个人标准版月度会员 1 个月（原价 98 元）+ 2000 基础积分；2000 积分按 1 积分=4 万 Token 计约 8000 万 Token（媒体口径）
+- 截止：领取截止日各来源均未写，以官方页为准
+- 可达性：能直接领（国内产品，官网认证领取）
+
+#### Deepgram · 新账号 $200 免费额度（2026-12-01 20:30 补录，官方定价页已核实）
+- 内容：语音转文字、文字转语音、语音助手与音频智能 API：新账号注册即得 $200 免费额度，按量计费、无最低消费；约合 Nova-3 转录 4.3 万分钟（官方 FAQ 口径）。官方定价页：https://deepgram.com/pricing
+- 额度：$200；自发放起不过期；无需信用卡
+- 截止：免费额度不过期；活动本身截止官方未写
+- 可达性：能直接领（邮箱注册即可；英文产品，美元定价）
 <a name="overseas"></a>
 ### 进行中：需要海外账号 / 地区受限
 
@@ -437,35 +420,17 @@
 - 截止：长期（官方未给截止日）
 - 限制：海外站点（新加坡团队）；大陆可达性未知，免费额度因国家而异，以注册页显示为准
 
-#### HeyGen Voice Turbo Free（2026-11-01 20:30 新增，官方博客与开发者文档已核实）
-- 内容：API 文字转语音模型 heygen-voice-1-turbo-free 免费调用，无需 credit 余额；须显式指定该模型名，默认模型和付费 Turbo 照常计费。官方博客：https://www.heygen.com/blog/heygen-voice-turbo ；开发者文档：https://developers.heygen.com/docs/voices/heygen-voice-speech
-- 额度：免费，$0/百万字符；仅支持公共音色和 HeyGen Voice 1 instant clone，不支持专业克隆；默认每个端点每名工作区成员 30 次/分钟，共享容量满时返回 429，不保证可用性与延迟；官方博客 FAQ 写无需信用卡
-- 截止：免费至 2026-11-30（官方未注明具体时刻与时区，官方称变化前会提前通知）
-- 限制：需海外账号，大陆可达性未知
-
 #### Kiro（AWS）· Kiroween 2026 黑客松参与者赠 credit（2026-11-03 20:30 新增，Devpost 官方资源页已核实）
 - 内容：报名参加 Kiroween 2026 黑客松并提交 Kiro 用户 ID，可申请一次性 4000 Kiro Credits，在投稿期内使用；须有 Kiro 账号并在 Devpost 注册，官方称 48 个工作小时内审核发放。官方资源页：https://kiroween.devpost.com/resources
 - 额度：4000 Credits，一次性发放、不补发；仅限黑客松参与者，非面向所有用户；绑卡要求官方资源页未提
 - 截止：申请截止 2026-12-01 12:00（PT，北京时间 12-02 04:00）；兑换码须在 2026-12-04 前兑换，兑换后 Credits 至 2026-12-31 23:59（PT）过期
 - 限制：需 Kiro 账号与 Devpost 注册；美元定价产品，大陆可达性以账号实际为准
 
-#### Microsoft Foundry Agent Service · Copilot harness 运行时预览期免费（2026-11-03 20:30 新增，微软官方博客已核实）
-- 内容：公共预览：在 Foundry Agent Service 中选用 Microsoft Copilot harness 时，harness 运行时（sandbox 算力/内存）在计费开始前免费；模型推理与另行计费的工具/连接服务仍按各自价格收费，创建 agent 时选定 harness、创建后暂不支持切换。官方博客：https://devblogs.microsoft.com/foundry/microsoft-copilot-harness-in-foundry/
-- 额度：harness 运行时免费，模型与工具费用全程另计；需 Azure / Microsoft Foundry 项目；绑卡要求以 Azure 账号规则为准
-- 截止：harness 运行时免费至 2026-12-01 前（官方写 Billing begins December 1, 2026，未注时区）；自 12 月 1 日起 sandbox 按约 $0.0994/vCPU-小时、$0.0118/GiB-小时计费，地区与协议可能不同
-- 限制：需海外账号 / Azure（美元定价，大陆可达性未知）
-
 #### OpenRouter · Crouton Alpha 隐身模型（2026-11-04 20:30 新增，官方模型页已核实）
 - 内容：匿名第三方提供方在 OpenRouter 上线的隐身推理模型 `stealth/crouton-alpha`，面向高频重复的 Agent 子任务、工具调用与文档分析；支持文本、图像、视频、文件与音频输入，返回文本，支持工具调用与结构化输出。官方模型页：https://openrouter.ai/stealth/crouton-alpha
 - 额度：输入、输出定价均为 $0，1M 上下文；提示词与输出可能被提供方保留、不用于训练，机密内容勿用；限速等细则官方模型页未写，以官方页为准；OpenCode Zen 入口见本区新增条目（`crouton-alpha-free`，明确不含中国）
 - 截止：截止未知（官方模型页未公布结束日；隐身预览期结束可能改价，以官方页为准）
 - 限制：需海外账号；大陆直连可达性未知
-
-#### Fish Audio · S2.1 Pro Free 语音 API（2026-11-04 20:30 补录，官方博客已核实）
-- 内容：顶级语音模型 S2.1 Pro 经 Fish API 以模型名 `s2.1-pro-free` 免费调用，83 种语言，支持语音克隆与多说话人对话。官方博客：https://fish.audio/blog/s2-1-pro-free-api/
-- 额度：免费，无硬字符上限、受合理使用政策约束；无 SLA 与延迟保证，请求可能被用于改进模型，机密内容勿用；年收入超 100 万美元的产品等部分商业场景有限制，商用前请核对定价与限速页；绑卡要求官方博客未提（写明无需信用卡、无候补名单）
-- 截止：免费至 2026-11-30（官方博客已核实；该限免自 2026 年 6 月起多次延期至此）
-- 限制：需海外账号；大陆可达性未知
 
 #### XCrawl · 新账号 1000 credits 试用（2026-11-05 20:30 新增，官方定价页已核实；Grok 20:20 档提供线索）
 - 内容：AI 向网页抓取 API（非模型推理：抓取/爬取/SERP，输出 JSON / Markdown / AI-ready 格式、MCP），新账号送 1000 credits 试用。官方定价页：https://www.xcrawl.com/buy/
@@ -478,12 +443,6 @@
 - 额度：限时免费，无需绑卡（Starter 免费档可用）；提示词与输出可能被提供方保留、不用于训练，机密内容勿用
 - 截止：限时免费，官方未公布结束日（自 2026-11-03 起）
 - 限制：海外产品，大陆可达性未知
-
-#### Perch AI · DeepSeek V4.1 Flash 1017 奖励 PT（2026-11-06 20:30 新增，官方公告页已核实）
-- 内容：Pro 额外得 50,000 PT、Ultra 额外得 150,000 PT 的 DeepSeek V4.1 Flash 1017 奖励额度，在套餐额度之外、优先消耗；每 5 小时最多用掉奖励额度的 10%。官方公告页：https://www.perchai.app/announcements
-- 额度：Pro +50,000 PT、Ultra +150,000 PT，不计入套餐额度
-- 截止：至 2026-11-30；用完或到期后恢复用套餐额度
-- 限制：需 Pro 或 Ultra 付费订阅；海外产品，大陆可达性未知
 
 #### Maritaca AI · S5-free（2026-11-07 20:30 新增，官方 GitHub 定价文档已核实）
 - 内容：巴西 Maritaca 新一代 S5 上线附带限时免费 API 模型 `S5-free`：不收 Token 费用；仅文本；不含 Batch API、Flex 与内置工具。官方定价文档：https://github.com/maritaca-ai/maritalk-api/blob/main/documentation/docs/pt/precos.md
@@ -508,12 +467,6 @@
 - 额度：须 SheerID 学生验证（学校邮箱）、个人 Google 账号，并在注册时添加有效付款方式；须年满 18 岁、高等教育在读；免费期后自动按月扣费，请提前取消自动续费；中国大陆是否在适用市场以内以领取页实际资格为准
 - 截止：须在 2026-12-31 前兑换（官方条款口径）；免费期自兑换日起 12 个月
 - 限制：仅限学生；需海外 Google 服务与支付方式；中国大陆资格以领取页为准
-
-#### Fireworks · Muse Glimmer 30B 训练限免（SFT / DPO / RL）（2026-11-08 20:30 新增，官方博客已核实；2026-11-20 20:30 更新：DPO 与 RL 同样免费）
-- 内容：在 Fireworks UI 与 Serverless Training API 上对 Muse Glimmer 30B 做 SFT、DPO 与 RL 训练免费；属训练算力免费，不是推理免费用量。官方博客：https://fireworks.ai/blog/train-muse-glimmer-for-free
-- 额度：官方博客写通过 11 月 30 日免费、无需信用卡；推理（含评估调用）另行计费；cookbook 写促销适用于在 2026-12-01T00:00:00-08:00 之前启动的 LoRA SFT 任务（北京时间 2026-12-01 16:00），全参数训练、部署与训练外推理不在范围内
-- 截止：官方博客写 through November 30（未注时区）；cookbook 以 2026-12-01T00:00:00-08:00 为拒绝新启动的时间点，换算为北京时间 2026-12-01 16:00
-- 限制：需海外账号（Fireworks），大陆可达性未知
 
 #### Vercel AI Gateway · Nemotron 3.5 Lightning Free（2026-11-08 20:30 新增，官方 changelog 已核实）
 - 内容：NVIDIA 的 Nemotron 3.5 Lightning 在 AI Gateway 免费提供；30B 总参 / 每 token 激活 3B，1M 上下文，支持工具调用与结构化输出。官方 changelog：https://vercel.com/changelog/nemotron-3-5-lightning-now-available-on-ai-gateway-for-free
@@ -551,11 +504,11 @@
 - 截止：月度额度（自 2026 年 9 月 23 日起上线）；长期机制，以官方页为准
 - 限制：需海外 Google 服务；中国大陆资格以实际可用为准
 
-#### Devin · SWE-2 / SWE-2 Flash 免费规则更新（2026-11-13 20:30 更新，官方博客与文档已核实；2026-11-23 20:30 更新：SWE-2 Flash 官方延期至 12-04）
-- 内容：Cognition 官方博客 2026-11-04 发布：SWE-2 的轻量版编码模型 SWE-2 Flash（基于 Thinking Machines Inkling-Small，276B 总参 / 12B 激活），在 Devin Desktop 和 Devin CLI 内免费使用；仅限这两个客户端入口，无独立 API、无公开权重。2026-11-12 官方博客更新：SWE-2 在 Desktop / CLI 对 Teams / Pro / Max 付费套餐转为永久免费权益；Teams 新增 Free mode，每用户 2 个并发免费 SWE-2 云端会话；SWE-2 Flash 在 Free 档可用 Medium，High / Max 需付费档。官方博客：https://cognition.com/blog/swe-2-flash ；Teams 博客：https://devin.ai/blog/devin-teams-plan
+#### Devin · SWE-2 / SWE-2 Flash / SWE-2.1 免费规则更新（2026-12-01 20:30 更新：SWE-2.1 自助套餐限免至 12-08 PT；SWE-2 自助套餐限免窗口已结束，官方博客与文档已核实）
+- 内容：Cognition 官方博客 2026-11-04 发布：SWE-2 的轻量版编码模型 SWE-2 Flash（基于 Thinking Machines Inkling-Small，276B 总参 / 12B 激活），在 Devin Desktop 和 Devin CLI 内免费使用；仅限这两个客户端入口，无独立 API、无公开权重。2026-11-12 官方博客更新：SWE-2 在 Desktop / CLI 对 Teams / Pro / Max 付费套餐转为永久免费权益；Teams 新增 Free mode，每用户 2 个并发免费 SWE-2 云端会话；SWE-2 Flash 在 Free 档可用 Medium，High / Max 需付费档。官方博客：https://cognition.com/blog/swe-2-flash ；Teams 博客：https://devin.ai/blog/devin-teams-plan ；2026-11-24 官方博客发布 SWE-2.1：自助套餐（Pro / Max / Teams）在 Desktop 与 CLI 内免费使用，不含 SWE-2.1 Ultrafast，不适用于 Devin 云端会话。官方博客：https://cognition.com/blog/swe-2-1 ；官方文档：https://docs.devin.ai/desktop/models
 - 额度：免费使用，官方未公布每日次数或 Token 数字；SWE-2 Flash 免费期后官方文档写 $0.10 输入 / $0.50 输出每百万 Token（本次官方文档页未直接读到该价目，以文档页为准）；官方页未写需绑卡
-- 截止：SWE-2 Flash 免费至 2026-12-04 18:00 UTC（北京时间 2026-12-05 02:00；官方 Desktop 模型文档已核实，2026-11-23 20:30 更新）；SWE-2 自助套餐限免仍至 11 月 30 日，付费套餐（Teams / Pro / Max）内 Desktop / CLI 的免费 SWE-2 为永久权益
-- 限制：需海外账号（Devin）；海外服务，账号、网络与数据合规请自行确认，公司代码勿乱传；SWE-2 永久免费限付费套餐，免费档仅 SWE-2 Flash Medium 与 Teams Free mode 的 2 个并发会话
+- 截止：SWE-2.1 自助套餐限免至 2026-12-08（太平洋时间，约北京时间 12 月 9 日下午；官方博客与文档已核实），12 月 9 日起按 $0.50 输入 / $2.50 输出 / $0.05 缓存读取每百万 Token 计费至 2027-01-30；SWE-2 Flash 免费至 2026-12-04 18:00 UTC（北京时间 2026-12-05 02:00）；SWE-2 自助套餐限免窗口已于 11 月 30 日结束，付费套餐（Teams / Pro / Max）内 Desktop / CLI 的 SWE-2 仍为永久免费权益
+- 限制：需海外账号（Devin）；海外服务，账号、网络与数据合规请自行确认，公司代码勿乱传；SWE-2 永久免费限付费套餐，免费档仅 SWE-2 Flash Medium 与 Teams Free mode 的 2 个并发会话；SWE-2.1 限免仅限已有付费自助套餐，Free 套餐是否包含官方文档未写明，不要写免费注册即领
 
 #### Nous Portal · LongCat-2.5 免费一周（2026-11-09 20:30 新增，免费状态官方 Portal 页已核实；截止约 11 月 13 日为多源推断）
 - 内容：美团 LongCat-2.5（1.6T 总参、约 48B 激活、1M 上下文）在 Nous Portal 内免费使用一周；Portal 首页明确列出“LongCat-2.5:Free FREE”，即按 $0 计价的免费路由，无 Token 总量额度。2026-11-14 20:30 复核官方 Portal 页仍标 FREE、仍可免费调用。官方 Portal：https://portal.nousresearch.com/
@@ -743,12 +696,6 @@
 - 截止：自开通 Model Studio、模型发布（11-16）或申请通过三者中较晚日起 90 天有效
 - 限制：需海外账号（阿里云国际站账号，新加坡地域）；大陆可注册但需国际站实名/支付信息，具体以账号为准
 
-#### Nous Portal · 腾讯 Hy4 flash 免费路由（2026-11-17 20:30 补录，免费状态官方 Portal 页已核实；截止多源交叉、官方未核实）
-- 内容：Nous Research 的 Portal 上线 Hy4 flash 免费路由 `tencent/hy4-flash:free`，与 WorkBuddy、OpenCode 的 Hy4 flash 限免是不同入口。官方 Portal 模型页：https://portal.nousresearch.com/models
-- 额度：免费路由 $0 计价；速率/每日上限官方页未写；需 Nous Portal 账号；绑卡要求未知
-- 截止：约 2026-11-30（Nous 11 月 16 日宣布“两周免费”为多家第三方一致转述，官方模型页未写截止）；以页面当前展示为准
-- 限制：需海外账号（Nous Portal）；大陆可达性未知
-
 #### Nous Portal · StepFun Step 3.7 Flash 免费路由（2026-11-17 20:30 补录，官方 Portal 页已核实）
 - 内容：Nous Portal 模型页 Free Models 区列出 `stepfun/step-3.7-flash:free`，$0 计价。官方 Portal 模型页：https://portal.nousresearch.com/models
 - 额度：免费路由 $0 计价；速率/每日上限官方页未写；需 Nous Portal 账号；绑卡要求未知
@@ -809,12 +756,6 @@
 - 截止：长期按月额度（官方文档未写截止日期）
 - 限制：需海外账号（Anthropic API / Claude Console）；大陆可达性按 Anthropic 地区政策
 
-#### Google Antigravity · 免费档 Claude / GPT-OSS 模型（2026-11-21 20:30 更新，官方已核实；原急报条目移出）
-- 内容：Antigravity 免费版（$0 个人版）与 Google AI Plus 档目前仍可选 Claude Sonnet 4.6 (thinking)、Claude Opus 4.6 (thinking)、GPT-OSS-120b；官方模型页脚注原写 2026 年 11 月 18 日移除，2026-11-21 20:30 复核官方模型页已更新为 2026 年 11 月 30 日移除，移除后免费档只剩 Google 自家模型；Claude Sonnet 5.5 / Opus 5.5 仅限付费 Google AI Pro（非试用）及以上档位，开 Pro 试用也留不住 Claude。本条是免费可用窗口的提醒，不是新赠额度。官方模型页：https://antigravity.google/docs/models ；定价页：https://antigravity.google/pricing
-- 额度：免费个人版 $0、无需订阅；每周配额（官方未公布具体数值）；需 Google 账号；免费档无需绑卡（官方页未写需绑卡）；Pro 试用如开通需留意自动续费，请提前取消自动续费
-- 截止：官方模型页脚注现写 2026 年 11 月 30 日移除（未给具体时刻与时区）；实际下线时刻未知，以页面当前展示为准
-- 限制：需海外账号 / 地区受限（需 Google 账号与海外网络环境；地区可用性以官方为准）
-
 #### packet.ai Token Factory · 开放权重模型免费至 12-16（2026-11-21 20:30 新增，官方已核实）
 - 内容：Token Factory 经 OpenAI 兼容 API 免费调用开放权重模型，输入、输出 Token 均 $0 至 2026 年 12 月 16 日；新老账号均可。官方页：https://packet.ai/token-factory-free
 - 额度：输入、输出均 $0；模型 DeepSeek V4.1 Flash、MiniMax M3.1 Flash、Qwen2.5-1.5B-Instruct；注册需邮箱 + 手机短信验证；无需信用卡；12 月 16 日后按量计费（输入 $0.10–0.23 / 输出 $0.10–0.85 每百万 Token），请提前确认
@@ -845,10 +786,10 @@
 - 截止：截止未知（官方模型接口 expiration_date 为空；2026-11-21 20:30 官方模型接口核实 $0）
 - 限制：需海外账号（OpenRouter）；大陆直连可达性未知
 
-#### Caffeine · 凭码 BLACKFRIDAY / HALLOWEEN26 免费一个月付费功能（2026-11-22 20:30 更新，多源交叉、官方未核实）
-- 内容：AI 应用搭建平台 Caffeine：凭兑换码可免费使用一个月付费功能（从描述建应用、自定义域名、发邮件、看访问、发布到 App Market 等）；无有效订阅的新用户与过期老用户可用，现订阅用户不可用；兑换入口为账号内头像 → Use promo code。黑五码 BLACKFRIDAY 为多家聚合站与用户实测口径，HALLOWEEN26 为此前多方口径；官方站未直接读到兑换页原文，细则以结算页为准
-- 额度：一个月付费功能免费；兑换时可能要求添加支付方式；HALLOWEEN26 据多方转述首月免费、到期自动结束、不自动续费，BLACKFRIDAY 据转载称须验卡、到期可能按 $25/月自动续费（未核实），请以结算页为准；免费计划另有 15 迎新 credits（30 天有效），不在本条
-- 截止：HALLOWEEN26 有效期至 2026-11-30（多方口径）；BLACKFRIDAY 有效期未核实，以结算页为准；免费期自兑换起 1 个月
+#### Caffeine · 凭码 BLACKFRIDAY 免费一个月付费功能（2026-11-22 20:30 更新，多源交叉、官方未核实；2026-12-01 20:30 更新：HALLOWEEN26 已于 11-30 到期，见“已过期归档”区）
+- 内容：AI 应用搭建平台 Caffeine：凭兑换码可免费使用一个月付费功能（从描述建应用、自定义域名、发邮件、看访问、发布到 App Market 等）；无有效订阅的新用户与过期老用户可用，现订阅用户不可用；兑换入口为账号内头像 → Use promo code。黑五码 BLACKFRIDAY 为多家聚合站与用户实测口径；官方站未直接读到兑换页原文，细则以结算页为准
+- 额度：一个月付费功能免费；兑换时可能要求添加支付方式；BLACKFRIDAY 据转载称须验卡、到期可能按 $25/月自动续费（未核实），请以结算页为准；免费计划另有 15 迎新 credits（30 天有效），不在本条
+- 截止：BLACKFRIDAY 有效期未核实，以结算页为准；免费期自兑换起 1 个月
 - 限制：需海外账号；大陆可达性未知
 
 #### Plus AI · Google Slides / PowerPoint 7 天全功能试用（2026-11-21 20:30 补录，多源交叉、官方未核实）
@@ -929,12 +870,6 @@
 - 截止：长期每月发放（官方未写结束日）
 - 限制：需海外账号；大陆可达性未知
 
-#### Queryra · Black Friday Club 每月额外 1000 次 AI 搜索 × 6 个月（2026-11-23 20:30 新增，官方博客已核实）
-- 内容：WooCommerce AI 搜索产品 Queryra 黑五活动：2026 年 11 月 23 日至 30 日加入 Black Friday Club，在现有套餐（含免费档，免费档原本每月 100 次 AI 搜索）之上，连续六个月每月额外获得 1000 次 AI 搜索，相当于免费使用 Essential 档六个月；无需优惠码、无需绑卡，结束后回到原套餐、不扣费、无需取消。加入方式：注册或登录免费账号，在窗口内打开控制台 Club 页加入。官方博客：https://queryra.com/blog/black-friday-six-months-free
-- 额度：每月额外 1000 次 AI 搜索，连续六个月；适用所有套餐（含免费档）；若本月搜索已用完，加入后约六小时内 AI 搜索自动恢复；官方 FAQ 写无需任何支付，现在或以后都不扣费
-- 截止：加入窗口 2026-11-23 至 2026-11-30（官方未写具体时刻与时区，按自然日计）；额外搜索自加入起六个月，按搜索周期计至周期结束
-- 限制：需海外账号；面向 WooCommerce 商店站长，大陆可达性未知
-
 #### 腾讯云开发 · 微信小程序成长计划二期 · 10 亿 Token + 10 万张生图（2026-11-24 20:30 补录，官方文档已核实）
 - 内容：微信公众平台「小程序成长计划」二期：小程序开发者报名后免费获得 AI 资源包：10 亿 Token 生文额度 + 10 万张混元生图额度，另赠 6 个月云开发个人版环境（已有商业环境则加赠 120 元云开发代金券）。官方文档：https://docs.cloudbase.net/en/ai/ai-inspire-plan ；官方博客：https://tcb.cloud.tencent.com/blog/2026/11/04/growth-plan-new-models
 - 额度：10 亿 Token（支持 deepseek-v4.1-flash、deepseek-v4.1-flash-1017、hy4、hy4-flash、hy4-preview、hy3）+ 10 万张生图（hy-image-v3.5-preview 等）；自申请成功之日起 6 个月内有效；一期已参与用户自动补 9 亿 Token + 9 万张生图；免绑卡、无需预充值；额度仅限小程序前端与云开发服务端（云函数/云托管）内抵扣，严禁外部第三方工具直接调用，违规可能被暂停权限
@@ -958,12 +893,6 @@
 - 额度：至少 $10,000 Claude Ship 积分；领取后 30 天内使用；仅限符合条件的 Enterprise 组织（Team 可使用产品，但领取句未覆盖 Team）；不适用于 Zero Data Retention、HIPAA 配置或客户托管加密密钥的组织；按 token 计费，管理员可设花费上限；详细资格以官方条款为准
 - 截止：须在 2027-01-15 前领取（官方未写时刻与时区）；领取后 30 天内用完
 - 限制：仅限符合条件的 Claude Enterprise 组织；需海外账号与 GitHub 仓库；中国大陆企业可用性未知
-
-#### OpenAI ChatGPT Business · 新工作区 2 倍包含用量（2026-11-24 20:30 补录，官方定价页与帮助中心已核实）
-- 内容：限时优惠：在 2026-11-23 至 11-30 期间新建 ChatGPT Business 工作区，Standard 与 Premium 席位的 Work 与 Codex 每周内含用量加倍，持续至 2026-12-31；Standard 的 5 小时限额仍适用；已有或重新激活的工作区即使加席位或续费仍保持原周用量。官方定价页横幅原文：“Create a new ChatGPT Business workspace by Nov 30 and get 2x included usage on your Standard and Premium seats through Dec 31.”官方定价页：https://chatgpt.com/pricing ；帮助中心：https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits
-- 额度：Work 与 Codex 每周内含用量 ×2（不是免费额度金额，也不是 API Credits 倍增）；仅限 2026-11-23 至 11-30 期间新建的工作区；Standard 席位 $20/月（按年计费；按月 $25/月），Premium 席位 $100/月（按年计费；按月 $125/月）；订阅自动续费，请提前取消自动续费
-- 截止：新建工作区窗口 2026-11-23 至 2026-11-30；2 倍用量有效期至 2026-12-31（年份按定价页页脚 2015–2026 与核对日期推断，横幅原文未标注年份）
-- 限制：仅限新工作区与付费订阅；需海外账号 / 支付方式，大陆可达性未知
 
 #### Meta Muse Ember Hackathon · 入选者 $10 Meta Model API 额度（2026-11-25 20:30 补录，官方活动页已核实）
 - 内容：Meta 与 Cerebral Valley 合办的 Muse Ember 黑客松：虚拟、个人参赛、免费报名，入选者获 $10 Meta Model API 额度，在 10 天构建窗口内用 Muse Ember（Muse 系列最小模型，面向低成本编码、工具调用与文档摘要）做一个能跑的项目，另有 $5,000 奖金池。官方活动页：https://cerebralvalley.ai/e/muse-ember-hackathon
@@ -1043,18 +972,6 @@
 - 截止：首期申请截止 2026-12-08；后续批次陆续开放
 - 限制：仅限自然科学、工程学及相关交叉学科的科研人员与研究团队，需申请审核；不面向普通聊天用户的日常额度
 
-#### fal · Seedance 2.5 免费视频（2026-11-27 20:30 更新：官方产品页确认免费仍在，延期至 12 月 1 日）
-- 内容：近 7 天内新注册的 fal 账号可在 Seedance 2.5 playground、fal sandbox 与 fal Agent 免费生成视频（文生视频、图生视频、参考图生视频，最多 5 张参考图），整个活动每人 5 条、每条 10 秒 480p；登录得 2 条、验证账号（7 天内添加支付方式）再得 3 条。原周末活动与延长版先后到期归档后，官方产品页本次复核仍标限时免费、免费规则未变。官方产品页：https://fal.ai/seedance-2.5
-- 额度：整个活动每人 5 条免费视频，每条 10 秒 480p；免费视频不补发，用完后按量计费；工作流与 API 调用始终按量计费、不在免费范围；验证账号须在注册 7 天内添加支付方式
-- 截止：免费生成至 2026-12-01（fal 官方 X 原帖口径；官方产品页仍标限时免费、未写具体截止日，以页面为准）
-- 限制：仅限近 7 天内新注册的 fal 账号；需海外账号，大陆可达性未知
-
-#### WPOS · 黑五新建账号 15,000 免费 credits（2026-11-27 20:30 新增，官方活动页已核实）
-- 内容：WPOS（WordPress 站内 AI 助手）黑五活动：活动期间新建账号得 15,000 免费 credits（平时 5,000），无需绑卡；约合 27 次整页搭建 / 83 次新建栏目或页面 / 214 次单项编辑。FRIDAY50 站点授权 5 折、充值包 +25% 属付费折扣，不单列；仅限 Cloudways 客户的 CLOUDWAYS3FREE 不通用，不报。官方活动页：https://wpos.ai/black-friday/agencies/
-- 额度：新建账号 15,000 免费 credits；无需绑卡
-- 截止：2026-11-30 23:59 PT（北京时间 2026-12-01 15:59）；活动自 11 月 11 日起
-- 限制：需海外账号（英文产品，美元定价；中国用户注册可用性以实际为准）
-
 #### 阿里 Qoder（国际版）· 科研支持计划第一期 20,000 积分（2026-11-28 20:30 新增，官方公众号已核实）
 - 内容：Qoder Research Program 第一期已开放申请：面向在读硕士生、博士生、博士后，以及高校教职与科研机构研究人员；审核通过后向 Qoder 国际版个人账号发放 20,000 顶级模型积分。须用学校 / 科研机构邮箱在 qoder.com 注册国际版个人账号（不要用错站点），再填申请表单，1–3 个工作日内短信或邮件通知结果。名额有限、按提交顺序审核。官方公众号：https://mp.weixin.qq.com/s/EuIvlSiIvNWPLr3OhFBvaA ；国际版：https://qoder.com
 - 额度：20,000 Qoder 国际版顶级模型积分 / 人；须申请审核，不是注册即领；第一期积分统一于 12 月 25 日到期（申请表单口径，官方公众号正文未写，以到账显示为准）；绑卡要求官方公众号正文未写
@@ -1103,30 +1020,37 @@
 - 截止：官方按 UTC、含最后一个免费日：GLM-5.3-Flash-Free 至 2026-12-04 23:59:59 UTC（北京时间 2026-12-05 07:59:59）；另两条至 2026-12-31 23:59:59 UTC（北京时间 2027-01-01 07:59:59）
 - 限制：需海外账号；英文站点、美元计价；无套餐须先准备至少 $1 余额；大陆注册与支付可达性以实际为准
 
+#### 腾讯 WorkBuddy · DeepSeek V4.1 Flash 免费 12 月 1–14 日（2026-12-01 20:30 新增，官方账号已核实）
+- 内容：WorkBuddy 官方 Instagram 账号 2026-12-01 帖文：DeepSeek V4.1 Flash 在 WorkBuddy 免费使用，12 月 1–14 日。官方帖文：https://www.instagram.com/p/DgZngIPgzli/
+- 额度：官方图未写具体额度与每日限额；第三方称客户端内标 0.00×、有每日限额，未见官方原文，不作承诺；额度机制以客户端内显示为准
+- 截止：2026-12-01 至 2026-12-14（官方图只写“Dec 1-14”，未写具体时刻与时区）
+- 限制：据社区反馈为国际版（workbuddy.ai），国内版 CodeBuddy 是否同享未见官方确认；需 WorkBuddy 账号
+
+#### Firmable for developers · 新账号 $250 免费 credits（2026-12-01 20:30 新增，官方产品页与新闻稿已核实）
+- 内容：B2B 数据 API 与 MCP（查 2100 万+公司、1.41 亿决策者数据）：新账号注册即得 $250 免费 credits；官方新闻稿写发布周内 $250，之后新账号降为 $100。官方产品页：https://developer.firmable.ai/products/decisions ；官方新闻稿：https://firmable.ai/resources/news/firmable-launches-b2b-data-api-for-developers-and-ai-agents/
+- 额度：新账号 $250（启动周），之后新账号 $100；按问答 $0.01/次、带推理 $0.02/次计费；无需绑卡；每账号另有每月 top-up
+- 截止：官方只写“in launch week”（发布日 2026-11-30），未明示具体截止日，以官方页为准
+- 限制：需海外账号（英文产品，美元定价；地区限制官方未写，以注册页实际为准）
+
+#### Nebius AI Builder Program · 免费会员 $25 + $25 + $25 + $50 credits（2026-12-01 20:30 补录，官方页面已核实）
+- 内容：免费加入的 AI Builder Program 会员权益：$25 Nebius AI Cloud GPU 额度（Spot 价）、$25 Token Factory 推理额度、$25 Tavily 实时搜索额度、$50 Toloka 评测额度，另有 $1 Nebius Academy 认证与免费 Agentic AI 实操课。官方页面：https://dev.nebius.com/builders ；条款页：https://nebius.com/builders-terms-and-conditions
+- 额度：合计 $125 credits；注册并验证后发放；仅限学习与原型，不可用于生产；无需信用卡
+- 截止：各 credits 自发放起 90 天内有效；活动本身截止官方未写
+- 限制：需海外账号；注册须填表（含 GitHub 主页链接与在做的项目）并通过审核；合作方额度适用各自条款
+
+#### QA.tech · MCP 额外 50 credits（兑换码 PHMCP，至 12 月 9 日）（2026-12-01 20:30 新增，官方发布帖已核实）
+- 内容：QA.tech 面向 Product Hunt 用户：注册时填兑换码 PHMCP 得额外 50 credits（约相当于一个月用量），用于 Claude Code / Cursor / Codex 等 MCP 客户端的测试与 QA。官方发布帖为 QA.tech 联合创始人兼 CEO Daniel 在 Product Hunt 的官方发布帖（2026-11-24 发布，2026-12-01 更新）；注册页：https://app.qa.tech/auth/sign-up?promo=PHMCP
+- 额度：额外 50 credits；约相当于一个月用量
+- 截止：兑换码有效期至 2026-12-09
+- 限制：需海外账号；网页注册即可领，地区限制官方未写
 <a name="expiring"></a>
 ### 即将到期：3–5 天内
 
-- fal · Seedance 2.5 免费生成至 12 月 1 日。
 - 阿里 千问办公 · MiniMax M3.1 Flash 限时免费至 12 月 2 日 23:59。
+- Leaflow · 随行 AI 次日返还限时至 12 月 2 日 00:00（北京时间）。
+- Devin · SWE-2 Flash 免费至 12 月 4 日 18:00 UTC（北京时间 12 月 5 日 02:00）。
 - Openference · GLM-5.3-Flash-Free 免费至 12 月 4 日（UTC，北京时间 12 月 5 日 07:59）。
 - OpenCode · Hy4 flash Free 约至 11 月 29 日（OpenCode X 口径；2026-11-29 20:30 复核官方模型页仍标免费，继续观察）。
-- WPOS · 黑五 15,000 免费 credits 至 12 月 1 日 15:59（北京时间）。
-- 阿里 Qoder（国际版）· HungerG 匿名模型限时免费至 11 月 30 日 24:00。
-- 阿里 Qoder CN（国内版）· HungerG 匿名模型限时免费至 11 月 30 日 24:00。
-- 基元律动 · Egg Alpha 004 匿名模型免费体验申请至 11 月 30 日 23:59:59。
-- 火山引擎 · 11.11 AI 智选至 11 月 30 日 23:59:59。
-- 阿里云百炼 · 双十一新客免费额度至 11 月 30 日 23:59:59。
-- 腾讯混元 Hy4 flash · WorkBuddy 限时免费至 11 月 30 日前。
-- HeyGen Voice Turbo Free 至 11 月 30 日。
-- Fish Audio · S2.1 Pro Free 至 11 月 30 日。
-- Fireworks · Muse Glimmer 30B 训练限免至 11 月 30 日。
-- Perch AI · DeepSeek V4.1 Flash 1017 奖励 PT 至 11 月 30 日。
-- Queryra · Black Friday Club 加入窗口至 11 月 30 日。
-- OpenAI ChatGPT Business · 新工作区 2 倍包含用量新建窗口至 11 月 30 日。
-- Devin · SWE-2 自助套餐限免至 11 月 30 日。
-- Google Antigravity · 免费档 Claude / GPT-OSS 模型 11 月 30 日移除。
-- Nous Portal · 腾讯 Hy4 flash 免费路由约至 11 月 30 日。
-- Caffeine · HALLOWEEN26 兑换码有效期至 11 月 30 日。
 - Perplexity Decider v1.3 / Decider Flash v1.3 `:free` 约至 11 月 19 日（2026-11-21 20:30 复核官方模型页仍标免费、仍可免费调用，估计未兑现，继续观察）。
 
 <a name="pending"></a>
@@ -1203,6 +1127,78 @@
 
 <a name="archived"></a>
 ### 已过期归档
+
+#### 阿里 Qoder CN（国内版）· HungerG 匿名模型限时免费
+- 内容：Qoder CN 面向所有新老个人用户开放匿名模型 HungerG 限时免费体验，活动期间调用该模型不消耗 Credits，无需领取、选择该模型即可使用。官方活动页：https://docs.qoder.cn/events/hungerg-free
+- 截止：2026-11-23 24:00 至 2026-11-30 24:00（北京时间）已到期；2026-12-01 20:30 晚间汇总时移入归档
+
+#### 基元律动 · Egg Alpha 004 匿名模型免费体验申请
+- 内容：官方报名页开放两种玩法：报名申领随机 Egg 派对模型免费额度（先到先得），以及随机抽 300 名领取 Egg Alpha 004 体验内测额度。官方报名页：https://campaign.tokenrhythm.studio/egg-alpha-004
+- 截止：即日起至 11 月 30 日 23:59:59 已到期；2026-12-01 20:30 晚间汇总时移入归档
+
+#### 阿里云百炼 · 双十一新客免费额度
+- 内容：阿里云双 11 期间，百炼新用户完成实名认证可领免费 Token 额度（多源口径：超 7000 万、每模型约 100 万、90 天有效）。官方活动页：https://t.aliyun.com/U/0VsAbT
+- 截止：活动窗口 2026-11-01 至 2026-11-30 23:59:59（北京时间，多源口径）已到期；2026-12-01 20:30 晚间汇总时移入归档
+
+#### 火山引擎 · 11.11 AI 智选 2500 万 Tokens 免费领
+- 内容：火山引擎 11.11 AI 智选活动：官方活动页写“豆包旗舰模型 19 元起，更有 2500 万 Tokens 免费领取”。官方活动页：https://www.volcengine.com/activity/ai618
+- 截止：活动至 2026-11-30 23:59:59（北京时间）已到期；2026-12-01 20:30 晚间汇总时移入归档
+
+#### 阿里 Qoder（国际版）· HungerG 匿名模型限时免费
+- 内容：Qoder 国际版面向所有新老个人用户开放匿名模型 HungerG 限时免费体验，活动期间调用该模型不消耗 Credits，无需领取、选择该模型即可使用。官方活动页：https://docs.qoder.com/zh/events/hungerg-free
+- 截止：2026-11-23 24:00 至 2026-11-30 24:00（新加坡时间，UTC+8）已到期；2026-12-01 20:30 晚间汇总时移入归档
+
+#### WPOS · 黑五新建账号 15,000 免费 credits
+- 内容：WPOS 黑五活动：活动期间新建账号得 15,000 免费 credits（平时 5,000），无需绑卡。官方活动页：https://wpos.ai/black-friday/agencies/
+- 截止：2026-11-30 23:59 PT（北京时间 2026-12-01 15:59）；官方活动页已写“The sale has ended”，已到期；2026-12-01 20:30 晚间汇总时移入归档
+
+#### HeyGen Voice Turbo Free
+- 内容：API 文字转语音模型 heygen-voice-1-turbo-free 免费调用，无需 credit 余额。官方博客：https://www.heygen.com/blog/heygen-voice-turbo
+- 截止：免费至 2026-11-30 已到期；2026-12-01 20:30 晚间汇总时移入归档
+
+#### Fish Audio · S2.1 Pro Free 语音 API
+- 内容：顶级语音模型 S2.1 Pro 经 Fish API 以模型名 `s2.1-pro-free` 免费调用，83 种语言。官方博客：https://fish.audio/blog/s2-1-pro-free-api/
+- 截止：免费至 2026-11-30 已到期；2026-12-01 20:30 晚间汇总时移入归档
+
+#### Fireworks · Muse Glimmer 30B 训练限免（SFT / DPO / RL）
+- 内容：在 Fireworks UI 与 Serverless Training API 上对 Muse Glimmer 30B 做 SFT、DPO 与 RL 训练免费；属训练算力免费，不是推理免费用量。官方博客：https://fireworks.ai/blog/train-muse-glimmer-for-free
+- 截止：官方博客写 through November 30；cookbook 以北京时间 2026-12-01 16:00 为拒绝新启动 LoRA SFT 任务的时间点，已到期；2026-12-01 20:30 晚间汇总时移入归档
+
+#### Perch AI · DeepSeek V4.1 Flash 1017 奖励 PT
+- 内容：Pro 额外得 50,000 PT、Ultra 额外得 150,000 PT 的 DeepSeek V4.1 Flash 1017 奖励额度，在套餐额度之外、优先消耗。官方公告页：https://www.perchai.app/announcements
+- 截止：至 2026-11-30 已到期；2026-12-01 20:30 晚间汇总时移入归档
+
+#### Queryra · Black Friday Club 每月额外 1000 次 AI 搜索 × 6 个月
+- 内容：2026 年 11 月 23 日至 30 日加入 Black Friday Club，在现有套餐之上连续六个月每月额外获得 1000 次 AI 搜索。官方博客：https://queryra.com/blog/black-friday-six-months-free
+- 截止：加入窗口 2026-11-23 至 2026-11-30 已到期；2026-12-01 20:30 晚间汇总时移入归档；窗口内已加入者额外搜索继续至加入起六个月
+
+#### OpenAI ChatGPT Business · 新工作区 2 倍包含用量
+- 内容：2026-11-23 至 11-30 期间新建 ChatGPT Business 工作区，Standard 与 Premium 席位的 Work 与 Codex 每周内含用量加倍，持续至 2026-12-31。官方定价页：https://chatgpt.com/pricing
+- 截止：新建工作区窗口 2026-11-23 至 2026-11-30 已到期；2026-12-01 20:30 晚间汇总时移入归档；窗口内新建工作区的 2 倍用量继续有效至 2026-12-31
+
+#### Devin · SWE-2 自助套餐限免
+- 内容：SWE-2 在 Devin Desktop 和 Devin CLI 内对自助套餐的限时免费窗口。官方博客：https://cognition.com/blog/swe-2-flash
+- 截止：限免窗口至 2026-11-30 已到期；2026-12-01 20:30 晚间汇总时移入归档；付费套餐（Teams / Pro / Max）内 Desktop / CLI 的 SWE-2 仍为永久免费权益，SWE-2.1 限免至 12 月 8 日（太平洋时间）、SWE-2 Flash 限免至 12 月 4 日 18:00 UTC，见「进行中」区
+
+#### Google Antigravity · 免费档 Claude / GPT-OSS 模型
+- 内容：Antigravity 免费版（$0 个人版）与 Google AI Plus 档可选 Claude Sonnet 4.6 (thinking)、Claude Opus 4.6 (thinking)、GPT-OSS-120b。官方模型页：https://antigravity.google/docs/models
+- 截止：官方模型页脚注写 2026 年 11 月 30 日移除，已到期；2026-12-01 20:30 晚间汇总时移入归档；移除后免费档只剩 Google 自家模型
+
+#### Nous Portal · 腾讯 Hy4 flash 免费路由
+- 内容：Nous Portal 上线 Hy4 flash 免费路由 `tencent/hy4-flash:free`，$0 计价。官方 Portal 模型页：https://portal.nousresearch.com/models
+- 截止：约 2026-11-30（Nous 11 月 16 日宣布“两周免费”为多家第三方一致转述）已到期；2026-12-01 20:30 晚间汇总时移入归档
+
+#### Caffeine · HALLOWEEN26 兑换码免费一个月付费功能
+- 内容：凭兑换码 HALLOWEEN26 可免费使用一个月 Caffeine 付费功能（从描述建应用、自定义域名、发邮件、看访问、发布到 App Market 等）；无有效订阅的新用户与过期老用户可用。
+- 截止：HALLOWEEN26 有效期至 2026-11-30（多方口径）已到期；2026-12-01 20:30 晚间汇总时移入归档；同平台 BLACKFRIDAY 码有效期仍未核实，见「进行中」区
+
+#### fal · Seedance 2.5 免费视频
+- 内容：近 7 天内新注册的 fal 账号可在 Seedance 2.5 playground、fal sandbox 与 fal Agent 免费生成视频，整个活动每人 5 条、每条 10 秒 480p。官方产品页：https://fal.ai/seedance-2.5
+- 截止：免费生成至 2026-12-01 00:00 UTC（北京时间 12 月 1 日 08:00）已到期，官方产品页未见延期公告；2026-12-01 20:30 晚间汇总时移入归档
+
+#### Microsoft Foundry Agent Service · Copilot harness 运行时预览期免费
+- 内容：公共预览：在 Foundry Agent Service 中选用 Microsoft Copilot harness 时，harness 运行时（sandbox 算力/内存）在计费开始前免费。官方博客：https://devblogs.microsoft.com/foundry/microsoft-copilot-harness-in-foundry/
+- 截止：harness 运行时免费至 2026-12-01 前；自 12 月 1 日起 sandbox 按 $0.0994/vCPU-小时、$0.0118/GiB-小时计费，免费期已结束；2026-12-01 20:30 晚间汇总时移入归档
 
 #### 智谱 AutoClaw 国内版 · 每周福利 M11W4
 - 内容：11 月 23 日起登录国内版 AutoClaw 领取本周 Tokens，接替 M11W3；属客户端内积分，不能导出为 API Key。官方博客：https://autoclaw.zhipuai.cn/blog/news/M11W4/
