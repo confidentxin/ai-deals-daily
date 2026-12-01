@@ -1,0 +1,271 @@
+{
+  "asOf": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "preview": 10,
+  "empty": false,
+  "emptyMessage": "今日暂无重要资讯，晚间 19:30 起每日更新",
+  "note": "2026-12-01 早报（北京时间）整理：新录入 9 条，按 sortAt 从新到旧。9 条标题及可信度：OpenAI 发表超级智能治理原则文章（A）；Cursor 正式更名为 Grok Build（A）；Google 推出可单独关闭「用搜索服务历史训练生成式 AI」的控件（A）；Apple 与多家新闻机构合作将报道纳入 Siri AI（A）；Mistral 开源多模态嵌入模型 Clipstral（A）；NVIDIA 宣布扩大出口管制与国家安全合规计划（A）；Anthropic CEO 发表《We Must Pace the Frontier, Part 2》并称已推迟下一代模型预训练（A）；NVIDIA 与合作伙伴宣布在以色列建设 AI 工厂（A）；补录字节跳动 Seed 发布 Seed Audio 1.5（A）。",
+  "items": [
+    {
+      "id": "openai-superintelligence-control-2026-12-01",
+      "title": "OpenAI 发表《People must remain in control of the future》：提出对超级智能设置相对于人类的演进上限，并要求跨越能力门槛前证明已有足够保障",
+      "badge": "N",
+      "summary": "OpenAI 于北京时间 12 月 1 日 02:48 通过官方账号发布文章《People must remain in control of the future》，提出用于塑造超级智能共同标准的两项原则：对超级智能相对于人类的聪明程度设置可随安全信心和人类能力变化而调整的上限；在跨越连续能力门槛之前，须证明已有足够保障。文章写明：宁愿永不建成超级智能，也不要以放弃人类对自身未来控制权的方式去建成它。",
+      "publishedAt": "2026-12-01",
+      "sortAt": "2026-12-01T02:48:23+08:00",
+      "timeLabel": "2026-12-01 02:48",
+      "timePrecision": "datetime",
+      "timeNote": "OpenAI 官方账号 @OpenAI 发帖时间为 2026-11-30T18:48:23Z，即北京时间 2026-12-01 02:48:23；官网文章标注日期为 November 30, 2026。官方账号给出了精确时刻，故 timeLabel 写到分钟。Sam Altman 账号 @sama 随后于 2026-11-30T18:50:41Z 转发并作了补充说明。",
+      "source": "OpenAI",
+      "confidence": "A",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "links": [
+        {
+          "label": "OpenAI 官网文章",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+        },
+        {
+          "label": "OpenAI 官方账号帖",
+          "url": "https://x.com/OpenAI/status/2127474840118702200"
+        },
+        {
+          "label": "Sam Altman 账号帖",
+          "url": "https://x.com/sama/status/2127475421830852976"
+        }
+      ],
+      "detail": "## 它是什么\n\n这是 OpenAI 的一篇治理立场文章，不是新模型、新产品或定价变更。作者署名为 Sam Altman、Greg Brockman 和 OpenAI。它把「继续把 AI 做得更聪明」和「限制超级智能相对于人类的能力」写成同一信念的两面，并呼吁前沿实验室在商业和国家竞争的同时，共同建立超级智能标准。\n\n## 它做什么\n\n据官网文章可核对的表述：\n\n- 文章从商业、国家、人类三个重叠视角看待 AI 发展，主张维持可让多家公司成功的竞争性生态，而不是由一家公司成为唯一赢家。\n- 第一项原则：对超级智能相对于人类有多聪明设置演进中的上限。文章写明，即便对齐完全成功，远超人类理解范围的系统也可能超出人类控制；这些上限可随对安全、安保与对齐技术的信心上升，以及人类自身能力提高而调整。\n- 第二项原则：跨越连续的能力门槛，应要求证明已有足够保障。共享安全标准旨在让审慎行事的开发者不会因此陷入竞争劣势。\n- 文章认为，困惑度（perplexity）是目前最接近「模型 IQ」的近似，可与其他评估一道，作为基于能力门槛的共享标准的基础；由于模型越强越难监控，跨过第一道门槛的标准应聚焦可监控性（monitorability）。文章同时写明，超级智能最终应超出人类智能多远，是社会必须回答的问题。\n- 文章称，OpenAI 在 9 月曾暂停其最强模型的训练与评估，以进行安全与安保工作，并为此付出了实际竞争代价；公司还决定公布其困惑度进展，尽管这具有竞争敏感性。\n- 结尾承诺：宁愿永不建成超级智能，也不要以放弃人类对自身未来控制权的方式去建成它，并称这是每一家前沿实验室都应当愿意作出的承诺。\n\n## 适合谁\n\n关心前沿实验室如何给超级智能设限、以及开发者是否会面临共同能力门槛的读者。它不改变当前 ChatGPT 或 API 的产品功能，也未给出具体门槛数值或生效时间表。\n\n## 为什么值得看\n\n这是 OpenAI 官方把「可演进的能力上限」和「过门槛须先证明保障」写成原则的一次表态，且与同窗口 Anthropic CEO 的立法原则文章形成对照。对读者更有用的是核对两项原则原文，以及「9 月曾暂停最强模型的训练与评估」「公布困惑度进展」这些可核对的事实；而不是把立场文章理解成已经出台了可执行的全球上限。\n\n## 可以核对的事实\n\n- OpenAI 官网文章（标注 November 30, 2026）：https://openai.com/index/people-must-remain-in-control-of-the-future\n- OpenAI 官方账号帖（2026-11-30T18:48:23Z）：https://x.com/OpenAI/status/2127474840118702200\n- Sam Altman 账号帖（2026-11-30T18:50:41Z）：https://x.com/sama/status/2127475421830852976\n"
+    },
+    {
+      "id": "cursor-grok-build-rebrand-2026-12-01",
+      "title": "Cursor 正式更名为 Grok Build：桌面应用与终端产品统一到该品牌，官方称智能体窗口已重写并公开测试",
+      "badge": "N",
+      "summary": "SpaceXSI 与 Cursor 于北京时间 12 月 1 日 02:30 宣布，将双方的编程产品统一到 Grok Build 品牌下。Cursor 成为 Grok Build 桌面应用；Grok Build TUI 成为配套终端产品，并纳入 Cursor 的智能体框架和第三方模型。官方称核心体验不变：IDE、智能体会话和第三方模型仍可照常使用。全新智能体窗口已开放公测。",
+      "publishedAt": "2026-12-01",
+      "sortAt": "2026-12-01T02:30:20+08:00",
+      "timeLabel": "2026-12-01 02:30",
+      "timePrecision": "datetime",
+      "timeNote": "Grok Build 官方账号 @build 主帖时间为 2026-11-30T18:30:20.000Z，即北京时间 2026-12-01 02:30:20；随后于 18:30:22Z、18:30:23Z 连发两条说明。官网新闻稿标注 30 Nov 2026，未另给精确时刻。官方账号给出了精确时刻，故 timeLabel 写到分钟。Elon Musk 账号于 2026-11-30T23:43:49Z 转发了该主帖。",
+      "source": "Grok / SpaceXSI",
+      "confidence": "A",
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
+      "links": [
+        {
+          "label": "Grok 官网新闻稿",
+          "url": "https://grok.com/news/cursor-is-now-grok-build"
+        },
+        {
+          "label": "官方账号 @build 主帖",
+          "url": "https://x.com/build/status/2127470300136964424"
+        },
+        {
+          "label": "官方账号关于品牌与产品形态的跟帖",
+          "url": "https://x.com/build/status/2127470306210312323"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/034/760.htm"
+        }
+      ],
+      "detail": "## 它是什么\n\n这是一次品牌统一和产品更新，不是发布新的基础模型。官网写明，SpaceX 已于 8 月完成对 Cursor 的收购，SpaceXSI 与 Cursor 的产品和机器学习团队已合并，并统一到 Grok 品牌家族：Grok（通用聊天助手）、Grok Build（面向开发者和企业团队的编程应用）、Grok Bot（面向通用知识工作的 AI 队友）、Grok API（语音、图像等产品）、Grok Origin（智能体优先的代码仓库）。官方账号补充：两个品牌统一使用 Grok Build 名称，并保留 Cursor 标志。\n\n## 它做什么\n\n据官网新闻稿和官方账号可核对的表述：\n\n- 智能体窗口（Agents Window）被完全重写，是桌面端与智能体协作的主界面。官网写明：加载更快、内存占用更低，响应速度提升 3 倍（「3x more responsive」）；长会话之间的切换由原先「最多数秒」变为接近即时。官方账号主帖的表述是「We also rewrote it from scratch. It’s 3-10x faster and uses less memory。」本报并列转述这两处官方措辞，不把「3 倍」和「3–10 倍」写成同一指标。\n- 官网写明，此次重构把繁重工作移到独立工作线程，且智能体窗口不再建立在 IDE 的 VS Code 内部实现之上，而是为并行管理数十到数百个智能体重新设计。Web 端 Grok Build 也采用同一基础，使云端智能体和 Projects 在浏览器里的表现与桌面端相当。官网称该重写是用 Grok Build Projects 完成的。\n- 官网列举近期已加入的能力：面向多人协作的 Projects（团队成员与智能体共享空间和上下文）；可将成果部署为托管应用并以 URL 分享的 Apps；用于在同一框架上自建智能体和应用的 Agents SDK；可在本地或云端虚拟机中驱动桌面应用、检查界面的 Computer use；通过 SSH 运行的智能体在笔记本合盖后仍可继续工作。\n- 全新智能体窗口已开放公测（open beta），并将在未来数周扩大推送。\n- Grok Build TUI 保留原有终端界面，底层改为改进后的 Cursor 智能体框架。本版本新能力包括：在终端中使用 Anthropic、Google 及开源等第三方模型；Code mode 与 workflows，可自动拆解大任务、在数百个智能体上并行执行、校验并汇总报告；动态记忆，使智能体从既往会话中学习并带到后续会话；智能体之间可直接通信，用户可在任意层级介入；可在笔记本电脑上开始会话，再用 Grok Build 移动应用继续操控，命令、改文件和测试仍在原机器上执行。\n- TUI 可与其他编程命令行工具互通：`/import-claude` 可一次性导入 Claude Code 的设置（含权限、环境变量、MCP 服务器和 hooks）；`/resume-claude` 或 `/resume-codex` 可接续此前的 Claude Code 或 Codex 会话。\n- 自 12 月 7 日起，若在 Slack、GitHub、Linear、Jira 等应用中使用 `@Cursor`，应改用 `@Build`。调用 `agent` 的命令行和 API 自动化仍按原写法工作。\n- 官网还写到 12 月 3 日将举办 workshop；展望 2027 年时计划再上线 10 GW 算力，并发射首颗 Starmind 卫星。上述为官方前瞻，不是已经完成的部署。\n\n## 适合谁\n\n正在使用 Cursor 或 Grok 编程产品的开发者和团队，以及需要在终端里选用第三方模型、或把智能体接到 Slack / GitHub 等工具里的用户。12 月 7 日前需要改掉 `@Cursor` 提及方式。本报未见官方在此稿中公布新的定价表。\n\n## 为什么值得看\n\n这是 Cursor 被收购后的正式品牌统一，也是一次以智能体窗口重写为中心的产品更新。对用户更有用的是核对桌面应用、TUI、公测范围和 12 月 7 日的 `@Build` 切换，以及分清官网「3x more responsive」与官方账号「3-10x faster」两处不同表述；而不是把它理解成 Cursor 停止支持第三方模型，或已经发射了 Starmind 卫星。\n\n## 可以核对的事实\n\n- Grok 官网新闻稿（30 Nov 2026）：https://grok.com/news/cursor-is-now-grok-build\n- 官方账号 @build 主帖（2026-11-30T18:30:20Z）：https://x.com/build/status/2127470300136964424\n- 官方账号跟帖（品牌统一、保留 Cursor 标志，2026-11-30T18:30:22Z）：https://x.com/build/status/2127470306210312323\n- IT之家（2026-12-01 06:48:20）：https://www.ithome.com/1/034/760.htm\n"
+    },
+    {
+      "id": "google-search-ai-training-opt-out-2026-11-30",
+      "title": "Google 推出独立控件：可在保留搜索服务历史的同时，选择未来的搜索、地图和购物活动不用于训练生成式 AI",
+      "badge": "N",
+      "summary": "Google 于 11 月 30 日宣布，为 Search Services History 增加一项新的模型训练控件。用户可以继续打开搜索服务历史，同时选择不让未来在搜索服务（官方写明包括 Google Search、Maps 和 Shopping）中的活动用于训练生成式 AI 模型。该设置将在未来数月内向全球逐步推送。",
+      "publishedAt": "2026-11-30",
+      "sortAt": "2026-12-01T00:44:00+08:00",
+      "timeLabel": "2026-11-30",
+      "timePrecision": "date",
+      "timeNote": "Google 官方博客标注 Nov 30, 2026，未公布精确时刻，故只写日期。TechCrunch 报道时间为 8:44 AM PST · November 30, 2026，约合北京时间 2026-12-01 00:44。sortAt 取该发稿时间仅用于排序。",
+      "source": "Google",
+      "confidence": "A",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "links": [
+        {
+          "label": "Google 官方博客",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+        },
+        {
+          "label": "Android Authority",
+          "url": "https://www.androidauthority.com/google-search-ai-training-opt-out-3741373/"
+        }
+      ],
+      "detail": "## 它是什么\n\n这是一项账户与隐私设置更新，不是新的搜索模型或 Gemini 应用功能。官方把它概括为「更细粒度的数据控制」：历史记录是否保存，与未来活动是否用于训练生成式 AI，不再必须绑在一起。\n\n## 它做什么\n\n据官方博客可核对的表述：\n\n- 新设置允许用户保持 Search Services History 处于开启状态，同时退出将「未来在搜索服务中的活动」用于训练生成式 AI 模型。\n- 官方点名的搜索服务包括 Google Search、Maps 和 Shopping。\n- 该设置将在未来数月内全球逐步推出（「rolling out globally over the coming months」）。用户可到 Search Services History 页面查看和管理设置。\n- TechCrunch 报道称，此前若要避免用搜索历史训练 AI，往往需要一并关闭搜索历史，属于「全有或全无」的选择；此次将二者拆开。上述背景见于 TechCrunch，官方博客本身并未回顾旧政策，本报单独注明出处。官方博客也未说明此次调整的原因，未写是否追溯已用于训练的历史数据。本报不补写。\n\n## 适合谁\n\n希望保留搜索、地图或购物历史以便个性化，但不希望未来这些活动被用于训练生成式 AI 的 Google 账号用户。由于仍在全球逐步推送，设置入口可能尚未在所有账号上出现。\n\n## 为什么值得看\n\n它把「保存历史」和「允许用未来活动训练生成式 AI」分成两个决定，直接影响普通用户的数据选择。对读者更有用的是到官方设置页确认控件是否已经出现，并注意官方写明针对的是未来活动、且推送需要数月；而不是把它理解成已经删除了过去用于训练的数据。\n\n## 可以核对的事实\n\n- Google 官方博客（Nov 30, 2026）：https://blog.google/products-and-platforms/products/search/search-services-history-controls/\n- TechCrunch（8:44 AM PST · November 30, 2026）：https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/\n- Android Authority：https://www.androidauthority.com/google-search-ai-training-opt-out-3741373/\n"
+    },
+    {
+      "id": "apple-siri-ai-news-partnerships-2026-11-30",
+      "title": "Apple 宣布与多家新闻机构达成商业合作，将报道内容纳入 Siri AI 的广域世界知识回答",
+      "badge": "N",
+      "summary": "Apple 于 11 月 30 日宣布，与一批新闻出版机构达成商业合作，以便在 Siri AI 的回答中提供新闻内容。官方写明，来自精选出版机构的既有报道和实时报道将被纳入 Siri AI 的广域世界知识类回答，并称后续还会有更多出版机构加入。合作条款金额未公布。",
+      "publishedAt": "2026-11-30",
+      "sortAt": "2026-11-30T23:05:00+08:00",
+      "timeLabel": "2026-11-30",
+      "timePrecision": "date",
+      "timeNote": "Apple 新闻室稿标注 November 30, 2026，写明「Apple today announced」，未公布精确时刻，故只写日期。TechCrunch 报道时间为 7:05 AM PST · November 30, 2026，约合北京时间 2026-11-30 23:05。sortAt 取该发稿时间仅用于排序。",
+      "source": "Apple",
+      "confidence": "A",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "links": [
+        {
+          "label": "Apple 新闻室",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+        }
+      ],
+      "detail": "## 它是什么\n\n这是 Apple 为 Siri AI 引入新闻内容的授权合作，不是新的 Siri 版本发布，也不是 Apple Intelligence 基础模型的一次升级。官方把它放在「继续支持新闻业」和「让 Siri AI 提供更及时、更准确的信息」的语境里。\n\n## 它做什么\n\n据 Apple 新闻室可核对的表述：\n\n- 合作从一批全球和本地出版机构开始。官方点名的机构包括：Associated Press、The Atlantic、Australian Broadcasting Corporation、Axios、BBC、The Chosun Daily、CNN、Condé Nast、The Globe and Mail、The Guardian、Hearst、Los Angeles Times、Newsmax、People Inc.、Postmedia、RNZ、Sports Illustrated、Telegraph、Toronto Star、The Washington Post，以及 USA TODAY Co.（含 USA TODAY 及 The Arizona Republic、The Detroit News、The Indianapolis Star、The Tennessean 等地方报纸），并写明还有更多机构、后续还会增加。\n- 这些合作使 Siri AI 可以引用更广泛、更新的新闻来源，以提供更及时、准确的回答。\n- 官方未在此稿中公布授权费用、分成方式或各市场的上线时间表。TechCrunch 转述 The Information 称，出版机构从收入池中获得支付；该费用细节未见于 Apple 官方稿，本报单独注明出处，不作为已核实条款。\n\n## 适合谁\n\n使用 Siri AI、希望回答能引用传统新闻来源的用户，以及关注生成式 AI 与新闻版权合作的出版机构。本报在此官方稿中未见关于中国大陆可用性的说明。\n\n## 为什么值得看\n\n在多家 AI 公司与新闻机构仍就内容使用存在争议的背景下，Apple 选择以官方点名的商业合作来扩充 Siri AI 的新闻来源。对用户更有用的是核对此次点名了哪些机构、以及官方写明纳入的是「广域世界知识」类回答；而不是把它理解成 Siri 变成了一个完整的新闻阅读应用，或已经公布了付费条款。\n\n## 可以核对的事实\n\n- Apple 新闻室（November 30, 2026）：https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/\n- TechCrunch（7:05 AM PST · November 30, 2026）：https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/\n- The Verge：https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc\n"
+    },
+    {
+      "id": "mistral-clipstral-multimodal-embed-2026-11-30",
+      "title": "Mistral 开源多模态嵌入模型 Clipstral（Mistral Multimodal Embed）：将图像、视频与多语种文本映射到同一向量空间",
+      "badge": "N",
+      "summary": "Mistral 于北京时间 11 月 30 日 22:11 发布开源权重模型 Mistral Multimodal Embed，代号 Clipstral，用于把图像、视频和多语种文本嵌入同一个向量空间，以便检索、分类和数据集整理。官方博客正文与官方账号写「1.2B-parameter」；Hugging Face 模型页与博客对照表写 1.24B 参数。权重、推理代码和技术报告在 Hugging Face 上以 Apache 2.0 许可提供。",
+      "publishedAt": "2026-11-30",
+      "sortAt": "2026-11-30T22:11:10+08:00",
+      "timeLabel": "2026-11-30 22:11",
+      "timePrecision": "datetime",
+      "timeNote": "Mistral 官方账号 @MistralAI 介绍帖时间为 2026-11-30T14:11:10.000Z，即北京时间 2026-11-30 22:11:10；随后于 14:11:11Z、14:11:13Z 连发两条示例。官网新闻稿标注 November 30, 2026。官方账号给出了精确时刻，故 timeLabel 写到分钟。",
+      "source": "Mistral",
+      "confidence": "A",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "links": [
+        {
+          "label": "Mistral 官方新闻稿",
+          "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+        },
+        {
+          "label": "官方账号介绍帖",
+          "url": "https://x.com/MistralAI/status/2127405079850271079"
+        },
+        {
+          "label": "Hugging Face 模型页",
+          "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
+        },
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/mistralai/mistral-multimodal-embed"
+        }
+      ],
+      "detail": "## 它是什么\n\n这是一个开放权重的多模态嵌入模型（双编码器），不是对话生成模型，也不替代大语言模型的写作或推理功能。Hugging Face 模型页写明：它把图像、视频和多语种文本嵌入同一个 1,024 维空间，语义相近的文本与视觉内容会落在相近位置，从而支持文本到图像 / 视频检索（及反向）、以图像或视频为查询的视觉检索、零样本图像和视频分类，以及去重、过滤不匹配样本等数据整理。\n\n## 它做什么\n\n据官方新闻稿、官方账号和模型页可核对的表述：\n\n- 视觉编码器按图像的原始分辨率和宽高比处理输入。模型页写明，在 224 到 1036 像素范围内准确率保持稳定；视频方面，训练和评估使用每个片段 16 帧，并由轻量时空编码器对所有帧的 patch token 做联合注意力。\n- 文本侧采用约 13.1 万词条的多语种分词器，没有固定上下文上限，可处理从单词到段落的描述。\n- 官方称，在参数量不超过 4B 的开源多模态模型中，Clipstral 的图像和视频检索性能最强。模型页给出的汇总结果是：图像检索 80.2、图像分类 79.2、视频检索 64.0、视频分类 57.0（检索为双向平均 R@1，分类为 top-1 准确率；在至多 4B 参数的模型中，检索两项为最好，分类两项为次好）。评测协议、分项结果和吞吐数据见技术报告。\n- 官方账号写明，该模型可在单块 NVIDIA H100 或 H200 上运行，也可在本地或 VPC 中部署。模型页写明，视频只在逐帧视觉编码器之上增加 4 层编码器，因此可在单块 H100 上为大规模图像和视频库建立索引。\n- 模型页将仓库说明为自包含包，含权重、分词器、图像处理器和全部自定义推理代码；GitHub 仓库另提供 Gradio 演示、示例笔记本和示例媒体。\n\n## 适合谁\n\n需要做图像 / 视频检索、分类、去重或数据筛选，并希望在单卡或自有环境内部署开源编码器的开发者和团队。它不用于生成图像或视频，也不提供对话接口。\n\n## 为什么值得看\n\n这是 Mistral 把图像、视频和长文本多语种描述收进同一个开源嵌入模型的一次发布，定位是检索和整理，而不是生成。对开发者更有用的是到 Hugging Face 核对许可、权重和官方给出的检索 / 分类数字，并注意官方对参数量同时使用了 1.2B 与 1.24B 两种写法；而不是把它理解成新的多模态生成模型。\n\n## 可以核对的事实\n\n- Mistral 官方新闻稿（November 30, 2026）：https://mistral.ai/news/mistral-multimodal-embed/\n- 官方账号介绍帖（2026-11-30T14:11:10Z）：https://x.com/MistralAI/status/2127405079850271079\n- Hugging Face 模型页：https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B\n- GitHub 仓库：https://github.com/mistralai/mistral-multimodal-embed\n"
+    },
+    {
+      "id": "nvidia-export-controls-compliance-2026-11-30",
+      "title": "NVIDIA 宣布扩大国家安全与出口管制合规计划：非美国 neo-cloud 须使用 Fleet Intelligence，并新设合规与安全高层职位",
+      "badge": "N",
+      "summary": "NVIDIA 于 11 月 30 日宣布扩大国家安全和出口管制合规计划，以加强对其技术销售、部署和访问的监督。官方写明：非美国 neo-cloud 提供方须使用 Fleet Intelligence，以便客户核验产品身份与位置、配合美国商务部工业与安全局（BIS）审计；该公司还将落实美国商务部新的远程访问规则，并新设首席合规官、首席安全官和全球情报 / 国家安全副总裁等职位。",
+      "publishedAt": "2026-11-30",
+      "sortAt": "2026-11-30T22:00:00+08:00",
+      "timeLabel": "2026-11-30 22:00",
+      "timePrecision": "datetime",
+      "timeNote": "NVIDIA 新闻室稿标注 November 30, 2026，页面本身未写时刻。同一新闻稿经 GlobeNewswire 发布，标注 November 30, 2026 09:00 ET，即北京时间 2026-11-30 22:00。本报按官方通稿发稿时刻写到分钟。CNBC 报道时间为 10:57 AM EST，晚于通稿，仅作转述。",
+      "source": "NVIDIA",
+      "confidence": "A",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "links": [
+        {
+          "label": "NVIDIA 新闻室",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+        },
+        {
+          "label": "GlobeNewswire 通稿",
+          "url": "https://www.globenewswire.com/news-release/2026/11/30/3411956/0/en/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs.html"
+        },
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+        }
+      ],
+      "detail": "## 它是什么\n\n这是 NVIDIA 的合规与治理公告，不是新芯片或新模型发布。它与此前媒体报道的「要求 neo-cloud 提交终端客户名单」属于同一主题下的官方措施披露，但本报只根据此次官方稿记录其自己宣布的要求，不把先前报道未在本稿出现的细节并入。\n\n## 它做什么\n\n据官方新闻稿可核对的表述：\n\n- 公司称将增强端到端合规计划、培训和运营，并与全球客户、合作伙伴以及销售、运营和财务团队更深入地结合。\n- 为应对可能的走私和转用（smuggling and diversion），NVIDIA 将要求非美国 Neocloud 提供方使用 Fleet Intelligence。官方称这是一种安全工具，使客户能够核验产品的身份和位置，供 BIS 审计使用。该工具于 2025 年推出，目前覆盖超过 10 万块在外部署的数据中心 GPU，且数量还在增加。NVIDIA 将继续在客户现场做发货后核查，以确认产品仍在允许的位置。\n- NVIDIA 正在全球落实美国商务部新的远程访问规则，并表示支持国会立法，为这些规则提供成文法授权。\n- 在董事会已设立「国家安全与出口管制监督委员会」的基础上，公司宣布新的高层角色：新设首席合规官（Chief Compliance Officer），向首席执行官和董事会汇报，负责包括出口管制与贸易合规在内的全公司合规，目前正在评估外部候选人；首席安全官（Chief Security Officer）将直接向首席执行官汇报；新设全球情报 / 国家安全（GINS）副总裁，向首席执行官汇报，领导国家安全相关团队，开展产品、服务和客户的国家安全风险评估，并与情报和国家安全机构沟通。\n- 官方还重申支持美国及盟友客户优先、优先获得先进芯片，并表示相信国会与行政当局能就「哪些芯片、以何种数量可出口到受关注国家」设定并调整限制。\n\n## 适合谁\n\n使用或运营非美国 neo-cloud、需要了解芯片位置核验和远程访问合规要求的云厂商与客户，以及关注出口管制如何影响算力供给的读者。普通开发者的 API 调用不因此稿而直接改变。\n\n## 为什么值得看\n\n这是 NVIDIA 就芯片流向、远程访问和合规组织作出的正式官方安排，可与近日关于 neo-cloud 客户名单、东南亚服务器停运等报道对照阅读。对读者更有用的是核对「非美国 neo-cloud 必须使用 Fleet Intelligence」和三个新高层职位这些已写明的措施；而不是把通稿理解成已经完成了对所有外部候选人的任命，或已经改变了某项具体的出口许可证结果。\n\n## 可以核对的事实\n\n- NVIDIA 新闻室（November 30, 2026）：https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs\n- GlobeNewswire 通稿（November 30, 2026 09:00 ET）：https://www.globenewswire.com/news-release/2026/11/30/3411956/0/en/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs.html\n- CNBC（10:57 AM EST, November 30, 2026）：https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html\n"
+    },
+    {
+      "id": "anthropic-amodei-pace-frontier-part-2-2026-11-30",
+      "title": "Anthropic CEO 发表《We Must Pace the Frontier, Part 2》：提出五项立法原则，并称已将下一代模型预训练至少推迟六周",
+      "badge": "N",
+      "summary": "Anthropic 首席执行官 Dario Amodei 于北京时间 11 月 30 日 21:34 发布文章《We Must Pace the Frontier, Part 2》，提出前沿 AI 立法的五项原则，并介绍 Anthropic 已采取的自愿措施。其中最具体的行动是：将下一代模型的预训练从 11 月推迟到 1 月，至少六周，主要是为了提高模型权重的安全防护和对齐质量；同时作为实验，在每个把能力推到新前沿的模型训练完成后的头 14 天，不把该模型用于提升未来模型能力的研究。",
+      "publishedAt": "2026-11-30",
+      "sortAt": "2026-11-30T21:34:21+08:00",
+      "timeLabel": "2026-11-30 21:34",
+      "timePrecision": "datetime",
+      "timeNote": "Dario Amodei 官方账号发帖时间为 2026-11-30T13:34:21.000Z，即北京时间 2026-11-30 21:34:21。文章页面只标注 November 2026，未另给日期。官方账号给出了精确时刻，故 timeLabel 写到分钟。Axios 于 11 月 30 日（周一）报道了同一篇文章。",
+      "source": "Anthropic / Dario Amodei",
+      "confidence": "A",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "links": [
+        {
+          "label": "Dario Amodei 文章",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        },
+        {
+          "label": "Dario Amodei 官方账号帖",
+          "url": "https://x.com/DarioAmodei/status/2127395811915145423"
+        },
+        {
+          "label": "Axios",
+          "url": "https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay"
+        }
+      ],
+      "detail": "## 它是什么\n\n这是 Amodei 对今秋前文《We Must Pace the Frontier》的续篇，属于政策与公司实践说明，不是新模型发布。文章区分了「立法应包含的原则」和「Anthropic 目前自愿试行的步骤」，并写明后者大多是实验或单项行动，而非已经固定的永久承诺，公司会快速迭代并视效果再正式化。\n\n## 它做什么\n\n据文章可核对的表述，五项立法原则是：\n\n- 风险评估要求：应覆盖模型的对外发布以及公司内部的训练与部署；每次开始训练或内部部署新的前沿模型时须完成风险评估（含对齐、监控和安全风险），并公开披露该模型导致的严重事件。\n- 测试与审计：须接受政府机构或其许可的第三方强制测试，针对生物、网络安全、失控等国家安全风险；政府应有权在不可接受的风险下阻止商业发布以及内部的前沿训练 / 部署，但须有明确的行政程序。测试还应包括对公司保护模型权重和算法秘密的红队评估。\n- 具有近似员工权限的嵌入式评估者：前沿公司应被要求向其开放大致相当于员工的访问权限，以独立评估安全实践。文章建议可借鉴银行监管。\n- 防止「完全递归自我改进（full RSI）」的速度限制：建议设置等待期，初步或可设为 60 到 90 天，并由合格机构酌情大幅延长；在此期间，能力显著更强的前沿模型不得用于增强未来前沿模型的能力。对齐、安全和安全测试可有例外，但须严格限定以防被钻空子。\n- 控制前沿节奏：立法可要求合格机构（文章举例 CAISSI）设定能力门槛与安全 / 安保要求，阻止达不到要求的训练或部署。Amodei 写明目前更倾向按能力门槛搭配安全要求来阻断，而不是只限制用于能力研发的算力。\n\n关于美国联邦立法，文章主张联邦法案应主要作为安全监管的「地板」而非「天花板」，各州在多数领域可制定更严规则；合规不应替代或削弱现有侵权责任。文章还敦促国会将两党的 MATCH、AI OVERWATCH 和 Chip Security 法案纳入国防授权法，以加强芯片和半导体设备管制。\n\nAnthropic 已采取或正在采取的自愿步骤包括：\n\n- 近期开始对内部训练和内部部署做风险评估，并将继续对前沿训练这样做；评估将分享给董事会、Long-Term Benefit Trust 和外部评估者，并争取在不向威胁行为者泄露危险细节的前提下向公众披露要点。目前由 Responsible Scaling Officer 批准这些报告，作为显著更强训练或部署的门禁。\n- 作为提高发布和内部部署安全标准的例子：近期暂停了新前沿模型的全面发布（推迟部分模型上线），以改进滥用分类器；还推迟了一款前沿模型的全面内部部署，限制其使用，同时继续测试并加强监控与控制。文章未点名这些模型。\n- 已开始向嵌入式评估者授予近似员工的访问权限，并将继续扩大评估者范围。\n- 作为防止 full RSI 的「第一步、较短实验」：在每个把能力推到新前沿的模型训练完成后的头 14 天，不把该模型用于旨在提升未来 AI 模型能力的研究；一旦认定可安全用于任何内部用途，仍可迅速将其用于安全、对齐等明确针对安全的工作。等待期可能随后延长，公司将公布调整。\n- 为训练下一代模型，公司认为当时的对齐和安全标准还不够，因此将下一代模型的预训练至少推迟六周，从 11 月改到 1 月，主要是为了提高模型权重的安全防护和对齐质量。文章写明：这不是因为已经发生安全或安保事件，或有可信迹象表明发生了此类事件，而是主动提高标准；若到 1 月仍不满意进展，将延长推迟。较小规模的内部研发并未暂停。\n- 为配合这次推迟，文章还写到：近几个月已把数十名技术人员（主要来自强化学习、预训练和推理等能力团队）长期调往对齐、安全、监控和保障项目，现在还要再调动 100 人以上，其中包括若干最资深的能力团队负责人；已建立高度受限的计算集群，并开始要求最敏感的前沿模型在其上做推理和训练，以使权重更难被窃取；已发现并修复公司内部系统中超过 18,000 个安全问题，并称这反映了 AI 驱动漏洞发现在行业中的普遍情况；正尽可能用内部自研软件替换第三方依赖；并在清理强化学习环境和预训练数据、以及在把重大算法进展纳入训练前先做对齐与可监控性评估。\n\n## 适合谁\n\n关注前沿实验室训练节奏、安全立法和递归自我改进治理的读者，以及需要判断 Anthropic 后续模型发布时间是否可能后移的开发者和客户。文章本身不提供新的 API 或产品功能。\n\n## 为什么值得看\n\n「至少推迟六周」和「训练完成后先等 14 天」是可核对的自愿约束，也是对「立法应如何给前沿设限」的具体演示。对读者更有用的是分清五项立法倡议和公司当前的实验性做法，以及文章明确写了「若 1 月仍不满意将再延长」「大多数步骤尚非永久承诺」；而不是把续篇理解成已经立法，或理解成 Anthropic 已永久停止训练。\n\n## 可以核对的事实\n\n- Dario Amodei 文章（页面标注 November 2026）：https://darioamodei.com/post/we-must-pace-the-frontier-part-2\n- Dario Amodei 官方账号帖（2026-11-30T13:34:21Z）：https://x.com/DarioAmodei/status/2127395811915145423\n- Axios（2026-11-30）：https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay\n"
+    },
+    {
+      "id": "nvidia-israel-ai-factories-2026-11-30",
+      "title": "NVIDIA 与合作伙伴宣布在以色列建设 AI 工厂：分阶段部署超过 20 万块 GPU，至 2030 年陆续上线",
+      "badge": "N",
+      "summary": "NVIDIA 于 11 月 30 日宣布，与 Crusoe、Highrise AI、Nebius 和 SDS AI 合作，在以色列部署 AI 工厂。官方写明，这些设施将使用超过 20 万块 NVIDIA GPU，并搭配 NVIDIA 的 CPU、网络和软件，分阶段在 2030 年前上线；建设已经开始，旨在为以色列的初创公司、企业和研究人员提供本地大规模训练与推理算力。",
+      "publishedAt": "2026-11-30",
+      "sortAt": "2026-11-30T08:00:00+08:00",
+      "timeLabel": "2026-11-30",
+      "timePrecision": "date",
+      "timeNote": "NVIDIA 新闻室稿标注 November 30, 2026，写明「NVIDIA today announced」，未公布精确时刻，故只写日期。sortAt 取 08:00 仅作日期精度条目的排序占位，不代表官方时刻。",
+      "source": "NVIDIA",
+      "confidence": "A",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+      "links": [
+        {
+          "label": "NVIDIA 新闻室",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout"
+        },
+        {
+          "label": "AP",
+          "url": "https://apnews.com/article/nvidia-israel-blackwell-ai-eb8da43ddb57206f53777f53a6b877fe"
+        }
+      ],
+      "detail": "## 它是什么\n\n这是一项国家级规模的 AI 基础设施规划公告，不是新芯片发布，也不是即刻全部交付。官方称之为 NVIDIA DSX AI 工厂，由 NVIDIA 的云合作伙伴和当地 AI 基础设施提供商建设与运营，用于在本地把能源和数据转化成可大规模使用的智能。\n\n## 它做什么\n\n据官方新闻稿可核对的表述：\n\n- 合作方向以色列部署超过 20 万块 NVIDIA GPU，分阶段至 2030 年上线。新闻摘要写明这些 GPU 为 NVIDIA Blackwell 和 Rubin；正文还写到将使用 NVIDIA Grace 与 Vera CPU、NVIDIA Spectrum-X Ethernet 与 NVIDIA Quantum-X800 InfiniBand 网络，以及 NVIDIA 软件，以支持大规模训练和推理。\n- 关于平台组合，正文还提到 NVIDIA Grace Blackwell 与 NVIDIA Vera Rubin 平台、NVIDIA Spectrum-6 Ethernet、NVIDIA Quantum-X800 InfiniBand 交换机、NVIDIA BlueField-4 DPU 和 NVIDIA ConnectX-9 SuperNIC，并由 NVIDIA DSX 全栈平台提供加速计算、网络、存储、软件、电力与冷却的协同设计。\n- 官方称建设已经开始（「already underway」），将显著扩大以色列的本地 AI 算力，服务研究人员、开发者、AI 实验室、初创公司和企业，应用方向包括网络安全、医疗与生命科学、机器人以及企业应用等。\n- 本稿未给出四家合作方各自的 GPU 数量、投资金额或首期上线时间。本报不补写。\n\n## 适合谁\n\n在以色列需要本地训练或推理算力的研究机构、初创公司和企业，以及关注全球 AI 工厂布局和芯片供给的读者。它不直接改变个人开发者现有的云 API 报价。\n\n## 为什么值得看\n\n「超过 20 万块 GPU、分阶段到 2030 年」是可核对的规划规模，也说明这是数年建设而非即日投产。对读者更有用的是核对合作方名单、GPU 与网络平台，以及官方已写明建设已经开始；而不是把它理解成 20 万块 GPU 已经全部就位。\n\n## 可以核对的事实\n\n- NVIDIA 新闻室（November 30, 2026）：https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout\n- AP：https://apnews.com/article/nvidia-israel-blackwell-ai-eb8da43ddb57206f53777f53a6b877fe\n"
+    },
+    {
+      "id": "bytedance-seed-audio-1-5-2026-11-30",
+      "title": "补录：字节跳动 Seed 发布音频创作模型 Seed Audio 1.5，新增视频参考与分轨输出，单次最长可生成 6 分钟",
+      "badge": "N",
+      "summary": "字节跳动 Seed 于 11 月 30 日正式发布新一代音频创作模型 Seed Audio 1.5。官方写明，该模型面向专业生产，重点增加视频模态参考和音频分轨输出，并将单次生成时长延长到最长 6 分钟，同时支持用时间戳控制语音、音效和环境声等要素。它还支持对视频中的语音做跨语种翻配，目前已支持 30 多个语种。昨日晚报未写入，现作为官方披露补录。",
+      "publishedAt": "2026-11-30",
+      "sortAt": "2026-11-30T08:00:00+08:00",
+      "timeLabel": "2026-11-30",
+      "timePrecision": "date",
+      "timeNote": "Seed 官网页面写明「2026 年 11 月 30 日 Seed Audio 1.5 正式发布」，未公布精确时刻，故只写日期。昨日晚报截稿时未写入，现作为官方披露补录。sortAt 取 08:00 仅作日期精度条目的排序占位，不代表官方时刻。与同日另一条日期精度条目相同时，本条排在其后。",
+      "source": "字节跳动 Seed",
+      "confidence": "A",
+      "url": "https://research.doubao.com/zh/seedaudio1_5",
+      "links": [
+        {
+          "label": "字节跳动 Seed 官网",
+          "url": "https://research.doubao.com/zh/seedaudio1_5"
+        },
+        {
+          "label": "每经网",
+          "url": "https://www.nbd.com.cn/articles/2026-11-30/4663473.html"
+        }
+      ],
+      "detail": "## 它是什么\n\n这是 Seed Audio 系列的一次模型更新，定位从「生成一段完整音频」转向更贴近专业后期所需的交付物。它不是对话语音助手，也不是基础语言模型发布。官方把 1.0 到 1.5 的变化概括为：让音频更好地服务画面和叙事，并能按制作要求持续调整。\n\n## 它做什么\n\n据 Seed 官网可核对的表述：\n\n- 全模态参考：新增视频模态参考，可直接依据视频画面生成与之匹配的对白、音效与音乐；还支持一次输入 6 个参考音频。官方称，文本、参考音频和参考视频被融合到统一条件空间，并在同一时间轴上做跨模态对齐。对视频中的语音，模型可做跨语种翻配，目前已支持 30 多个语种。\n- 分轨输出：可独立输出人声、音效和环境声等轨道，并按角色或声音类别进一步拆分。官方写明，它不像常见的固定预设分轨，而是把输入音频和文本指令融合为联合表征，从而按用户要求定位和提取相应声音及其组合，并尽量减少轨道之间的残留与串扰。\n- 时长与编排：单次最长支持 6 分钟音频生成，并可用时间戳控制语音、音效和环境声等全部音频要素，以便在同一上下文中安排人物、叙事和音乐，减少多段短音频拼接造成的边界不连续。\n- 官方评测（均为官方页面陈述，本报按原文转述、不外推）：在新增的视频条件生成上，模型在 TV2A 与 TAV2A 任务中保持较高可用率；在文本 / 音频参考的 T2A 与 TA2A 任务中，中文、英文和多语种效果较 Seed Audio 1.0 有明显提升；在 13 个高优先语种上，指令遵循和人声自然度较 1.0 均有提升。纯人声分轨可用率超过 96%；在更复杂的通用分轨中，官方称可用率和优良率明显高于其他对比模型。时间戳控制在 T2A、TA2A、TV2A 和 TAV2A 任务中可用率均超过 85%，优良率均超过 73%。视频翻配评测中，官方展示了与包括 11Labs 在内的其他模型的主观对比，并称在翻译质量、音频质量和音画同步上具有明显优势。页面未给出全部对比模型的完整名单或可独立复核的原始分。\n- 官方也写明现有局限：长时复杂音频仍可能出现少量指令遵循遗漏；低资源语种和口音的韵律自然度与文化表达仍需更多高质量数据；分轨仍可能有少量声音泄漏，复杂时间戳的精确遵循也需继续优化。\n\n## 适合谁\n\n做短视频、影视配声、跨语种翻配或需要分轨交付的音频和视频创作者。官方页面重点介绍模型能力，未在本稿说明公开体验入口、价格或地区限制。每经网称已接入即梦、剪映且 API 即将登陆火山引擎，但官方页面未见对应说明，本报仅作为媒体说法附录，不以 A 档产品可用性记录。\n\n## 为什么值得看\n\n视频参考、分轨和 6 分钟统一生成窗口，是对「只出一段混音」的明显扩展，更接近后期制作的工作方式。对读者更有用的是核对官方已经写明的能力和局限，并把产品入口视为待官方页面或开放平台确认的事项；而不是根据转载写成已经全面开放 API，或把官方评测数字理解成第三方复现结果。\n\n## 可以核对的事实\n\n- 字节跳动 Seed 官网（2026 年 11 月 30 日）：https://research.doubao.com/zh/seedaudio1_5\n- 每经网（2026-12-01 06:30:10）：https://www.nbd.com.cn/articles/2026-11-30/4663473.html\n"
+    }
+  ]
+}
