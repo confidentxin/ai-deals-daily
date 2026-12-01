@@ -1,0 +1,515 @@
+{
+  "asOf": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "preview": 10,
+  "empty": false,
+  "emptyMessage": "今日暂无重要资讯，晚间 19:30 起每日更新",
+  "note": "2026-12-01 晚报（北京时间）整理：新录入 8 条（含 2 条对早报窗口内官方披露的补录），已与今日早报 9 条一并按 sortAt 从新到旧排列并去重，当天共 17 条。8 条为：NVIDIA 与 Cerebras 多年推理合作（A）；NVIDIA 宣布 Nemotron 4 开源家族与 Model Risk Bench（A）；NVIDIA 与 SpaceX 发布 Space Computing / Kyber Galaxy（A）；火山引擎推出豆包 Seed TTS 3.0（A）；百度发布并开源文心 Unlimited SVG（A）；阶跃星辰正式发布 Step 5（A）；补录 Anthropic 格密码学理论论文与 CIRG 初步评估（A）；补录 OpenAI 宣布 Codex Cloud 可使用浏览器和桌面（A）。",
+  "items": [
+    {
+      "id": "nvidia-cerebras-agentic-inference-2026-12-01",
+      "title": "NVIDIA 与 Cerebras 宣布多年合作：以 GB300 NVL72 做提示处理、CS-3 做 token 生成，并由 Dynamo 协调以加速智能体推理",
+      "summary": "NVIDIA 与 Cerebras Systems 于 12 月 1 日在华盛顿 GTC 宣布一项多年战略合作，把 NVIDIA 加速计算和 Dynamo 推理软件与 Cerebras 的 Wafer Scale Engine 结合起来，用于分解式推理以加速智能体。新闻稿写明，初期方案以 NVIDIA GB300 NVL72 负责提示处理，以 Cerebras CS-3 负责 token 生成，由 NVIDIA Dynamo 协调两个阶段；该方案将于今年内在 Cerebras Cloud 提供，客户数据中心中的部署也已经开始。",
+      "publishedAt": "2026-12-01",
+      "sortAt": "2026-12-01T18:41:11+08:00",
+      "timeLabel": "2026-12-01 18:41",
+      "timePrecision": "datetime",
+      "timeNote": "NVIDIA 新闻室官方账号 @nvidianewsroom 发帖时间为 2026-12-01T10:41:11Z，即北京时间 2026-12-01 18:41:11；新闻稿标注日期为 December 1, 2026，地点为 GTC Washington, D.C.。官方账号给出了精确时刻，故 timeLabel 写到分钟。NVIDIA 主账号 @nvidia 随后于 2026-12-01T11:31:18Z 转发。",
+      "source": "NVIDIA",
+      "confidence": "A",
+      "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+      "links": [
+        {
+          "label": "NVIDIA 新闻室",
+          "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+        },
+        {
+          "label": "NVIDIA 新闻室账号帖",
+          "url": "https://x.com/nvidianewsroom/status/2127714621377122552"
+        },
+        {
+          "label": "NVIDIA 主账号帖",
+          "url": "https://x.com/nvidia/status/2127727233246929380"
+        }
+      ],
+      "badge": "N",
+      "detail": "## 它是什么\n\n这是两家公司的多年工程与产品合作声明，不是新的通用大模型发布。新闻稿把方案概括为异构设计，针对推理市场的高端区间，并把提示处理与 token 生成拆开部署，以便在每兆瓦吞吐上提供更快的推理 token。\n\n## 它做什么\n\n据 NVIDIA 新闻室可核对的表述：\n\n- 联合工程覆盖推理软件和机架级系统。\n- 初期部署：NVIDIA GB300 NVL72 机架做提示处理，Cerebras CS-3 做超快 token 生成，NVIDIA Dynamo 协调两个阶段。\n- 2027 年路线图包括 NVIDIA Vera Rubin NVL72 以及 Cerebras CS-4 和 CS-5；双方也在探索 NVIDIA NVLink Fusion 和开放的 NVIDIA MGX 机架级架构。\n- 该方案将于今年内在 Cerebras Cloud 提供；客户数据中心中的部署也已经开始。\n\nCerebras 联合创始人兼首席技术官 Sean Lie 在稿中表示，推理的形态随新一代模型而变化，推理模型会生成更多 token，智能体也会在步骤之间携带更多上下文；分解式方案可以在规模上提供更快的推理。\n\n## 适合谁\n\n需要降低智能体多步任务延迟、并已在评估高端推理基础设施的云服务和数据中心团队。普通聊天用户不会在今天直接获得一个可下载的新模型。\n\n## 为什么值得看\n\n在今日 GTC 的多份官方稿件里，这是把 GPU 机架与晶圆级引擎明确分工、并给出可核对部署状态（云上今年内提供、客户机房已开始部署）的一条。对读者更有用的，是记住「prefill 用 GB300 NVL72、decode 用 CS-3、Dynamo 协调」，而不是把路线图中的 2027 年系统写成已经上市。\n\n## 可以核对的事实\n\n- NVIDIA 新闻室稿（2026-12-01）：https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference\n- NVIDIA 新闻室账号帖（2026-12-01T10:41:11Z）：https://x.com/nvidianewsroom/status/2127714621377122552\n- NVIDIA 主账号转发（2026-12-01T11:31:18Z）：https://x.com/nvidia/status/2127727233246929380\n\n---\n"
+    },
+    {
+      "id": "nvidia-nemotron-4-model-risk-bench-2026-12-01",
+      "title": "NVIDIA 宣布 Nemotron 4 开源模型家族将于 2027 年初以 Super 首发，并推出与微软等合作的 Model Risk Bench",
+      "summary": "NVIDIA 于 12 月 1 日宣布新的 Nemotron 4 开源模型家族，将由 Nemotron 4 Super 在 2027 年初首发，定位于长时编码与企业知识工作智能体；新闻稿称其在编码、数学和多语种基准上可达到最高 5 倍吞吐。同场还宣布了预计 12 月中旬推出的开源决策模型 Nemotron 3.5 Decision，以及与微软和更广泛生态共同建设的 Model Risk Bench。",
+      "publishedAt": "2026-12-01",
+      "sortAt": "2026-12-01T18:32:38+08:00",
+      "timeLabel": "2026-12-01 18:32",
+      "timePrecision": "datetime",
+      "timeNote": "NVIDIA 新闻室官方账号 @nvidianewsroom 发帖时间为 2026-12-01T10:32:38Z，即北京时间 2026-12-01 18:32:38；同主题新闻稿标注日期为 December 1, 2026，地点为 GTC Washington, D.C.。官方账号给出了精确时刻，故 timeLabel 写到分钟。",
+      "source": "NVIDIA",
+      "confidence": "A",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "links": [
+        {
+          "label": "NVIDIA 新闻室",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        },
+        {
+          "label": "NVIDIA 博客（Model Risk Bench）",
+          "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+        },
+        {
+          "label": "NVIDIA 新闻室账号帖",
+          "url": "https://x.com/nvidianewsroom/status/2127712471909638278"
+        }
+      ],
+      "badge": "N",
+      "detail": "## 它是什么\n\n这是一份覆盖开源模型与风险评测工具的官方产品公告，不是单一模型当天即可下载的「已全面上市」声明。新闻稿把 Nemotron 4 写成面向长时编码和知识工作智能体的开源、前沿多模态模型家族，并写明 Super 之后还会有 Ultra 和 Lightning，按精度、性能和算力灵活性做不同规格。\n\n## 它做什么\n\n据 NVIDIA 新闻室「Availability」等可核对的表述：\n\n- Nemotron 4 Super 预计 2027 年初可用；新闻稿称新架构会在上下文变长时保持智能体速度，并提高每 GPU 服务的用户数；Super「在编码、数学和多语种基准上实现最高 5 倍吞吐」。\n- Nemotron 3.5 Decision 计划于 12 月中旬发布，新闻稿称是 Nemotron 开源家族中的第一个决策模型，参数量为 80 亿，用于在既定选项中做快速判断，并可按自身工作流做后训练；开放权重可在本地或云上运行。\n- Model Risk Bench 汇集共享风险定义、评测和有针对性的后训练，覆盖网络安全、数据保护、内容、人机交互和偏见等；新闻稿写明贡献方包括 Microsoft 以及 Open Secure AI Alliance 的成员与更广泛生态。NVIDIA 博客同日对此作了说明，并提到 Artificial Analysis 已把 Safety Index 的部分测试与该分类法对齐。\n- 同场还更新了行业向开源模型：CodonFM 5B 现已通过 BioNeMo 提供；Kumo Transaction 与最新 blueprint 将于本周提供；Alpamayo 2 Edge 现已提供，机器人变体将于本周提供。新闻稿还提到面向机器人的 GR00T 2（基于 NVIDIA Cosmos 的开源世界动作模型）。\n- 新闻稿称开源模型可在 Hugging Face、OpenRouter 和其他平台获取，但并未把尚未发布的 Nemotron 4 Super 写成今天即可下载。\n\n新闻稿还列出 Nemotron Coalition 的合作方，包括 Baseten、H Company、Mistral、NAVER、Nous Research、Perplexity，以及新加入的网络安全合作方 Reversing Labs 与 Veracode 等。合作方用自有数据后训练 Nemotron 后「最高 60% 精度提升、最高 3 倍推理加速」的表述来自新闻稿对伙伴反馈的转述，本报把它与 NVIDIA 自己的吞吐声明分开写。\n\n## 适合谁\n\n计划用开源权重做私有后训练的企业开发者，以及需要统一模型风险评测框架的安全与合规团队。若你在等一个可立即替换现网编码模型的新权重，需要等到新闻稿所写的 Super（2027 年初）和 Decision（12 月中旬）实际发布后再核对下载渠道。\n\n## 为什么值得看\n\n这是今日 GTC 上把「下一代开源家族时间表」和「可操作的风险评测工具」放在同一份官方稿里的条目。对读者更有用的，是分清哪些已经可获取（如 CodonFM 5B、Alpamayo 2 Edge）、哪些仍是时间表（Super、Decision），而不是把 5 倍吞吐或伙伴反馈中的 60% 理解成已经对所有任务生效的实测保证。\n\n## 可以核对的事实\n\n- NVIDIA 新闻室稿（含 Availability，2026-12-01）：https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries\n- NVIDIA 博客（Model Risk Bench，2026-12-01，作者 Kari Briski）：https://blogs.nvidia.com/blog/open-model-risk-management-framework/\n- NVIDIA 新闻室账号帖（2026-12-01T10:32:38Z）：https://x.com/nvidianewsroom/status/2127712471909638278\n\n---\n"
+    },
+    {
+      "id": "nvidia-spacex-kyber-galaxy-space-computing-2026-12-01",
+      "title": "NVIDIA 与 SpaceX 发布 Space Computing 平台及 Kyber Galaxy：把 Vera Rubin NVL72 做成面向轨道数据中心的太空级基础设施",
+      "summary": "NVIDIA 于 12 月 1 日宣布推出 NVIDIA Space Computing 全栈加速计算平台，其核心是与 SpaceX 共同设计的 Kyber Galaxy 轨道数据中心基础设施。新闻稿写明，Kyber Galaxy 由 Vera Rubin NVL72 驱动，以 NVLink 把 72 颗 Rubin GPU 和 36 颗 Vera CPU 连成一套系统，体积约为地面对应系统的三分之一。官方新闻稿未给出明确的首次发射日期。",
+      "publishedAt": "2026-12-01",
+      "sortAt": "2026-12-01T18:09:17+08:00",
+      "timeLabel": "2026-12-01 18:09",
+      "timePrecision": "datetime",
+      "timeNote": "NVIDIA 新闻室官方账号 @nvidianewsroom 发帖时间为 2026-12-01T10:09:17Z，即北京时间 2026-12-01 18:09:17；新闻稿标注日期为 December 1, 2026，地点为 GTC Washington, D.C.。官方账号给出了精确时刻，故 timeLabel 写到分钟。NVIDIA 主账号 @nvidia 随后于 2026-12-01T11:31:14Z 转发。",
+      "source": "NVIDIA",
+      "confidence": "A",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "links": [
+        {
+          "label": "NVIDIA 新闻室",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+        },
+        {
+          "label": "NVIDIA 新闻室账号帖",
+          "url": "https://x.com/nvidianewsroom/status/2127706594309980434"
+        },
+        {
+          "label": "NVIDIA 主账号帖",
+          "url": "https://x.com/nvidia/status/2127727216771387551"
+        }
+      ],
+      "badge": "N",
+      "detail": "## 它是什么\n\n这是面向轨道数据中心和空间计算生态的参考架构与平台发布，不是已经在轨运行的商用集群开通声明。新闻稿强调，双方将建立符合太空条件的 NVIDIA 系统参考架构，供航天生态中的合作伙伴采用。本报在官方新闻稿中未见明确的首次发射日期，因此不转述其他媒体关于发射年份的说法。\n\n## 它做什么\n\n据 NVIDIA 新闻室可核对的表述：\n\n- Kyber Galaxy 由 Vera Rubin NVL72 系统驱动，以 NVIDIA NVLink 把 72 颗 NVIDIA Rubin GPU 和 36 颗 NVIDIA Vera CPU 连成一套加速系统。\n- 太空级架构包含抗辐射、单粒子翻转恢复和低放气材料，采用紧凑、无电缆设计；新闻稿称，其计算密度与地面对应系统相当，体积约为后者的三分之一，以简化航天器集成。\n- 轨道数据中心计划与 SpaceX 百分之百太阳能供电、部署在近地轨道的卫星集成；液冷回路和可展开辐射器把热量排入太空真空。\n- 平台的目标包括：为地面智能体提供额外的推理容量，并在更靠近数据源处处理对地观测数据，以支持灾害响应、气候监测和地理空间研究。\n\nSpaceX 创始人兼首席执行官 Elon Musk 在稿中表示，随着 Starship 实现火箭完全复用，将有可能把带有超级计算能力的 SpaceX Starmind 卫星大规模送入轨道；并称双方共同设计 Kyber Galaxy，是为大规模空间计算打下基础。NVIDIA 超大规模与高性能计算副总裁 Ian Buck 则称，Kyber Galaxy 将把 Vera Rubin 加速计算带入轨道。\n\n## 适合谁\n\n关注空间计算、卫星数据处理和轨道基础设施的研究机构与航天公司。对普通开发者而言，这是一条产业方向公告，今天并没有随之开放的公开云 API。\n\n## 为什么值得看\n\n它把「在轨道上做加速推理」从概念落到一份可核对的官方规格：72 GPU + 36 CPU 的 Vera Rubin NVL72、体积约为地面系统的三分之一、以及与 SpaceX 卫星的太阳能与散热方案。对读者更有用的，是把它写成参考架构和合作声明，而不是已经完成部署的在轨超算。\n\n## 可以核对的事实\n\n- NVIDIA 新闻室稿（2026-12-01）：https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex\n- NVIDIA 新闻室账号帖（2026-12-01T10:09:17Z）：https://x.com/nvidianewsroom/status/2127706594309980434\n- NVIDIA 主账号转发（2026-12-01T11:31:14Z）：https://x.com/nvidia/status/2127727216771387551\n\n---\n"
+    },
+    {
+      "id": "volcengine-seed-tts-3-0-2026-12-01",
+      "title": "火山引擎推出豆包语音合成模型 Seed TTS 3.0：官方文档写明支持 100 多种语言，并提供流式合成与声音复刻接口",
+      "summary": "火山引擎在官方文档中提供新一代豆包语音合成模型（文档称「语音合成大模型 3.0」）的接入说明，写明支持 100 多种语言和方言，并给出单向流式、双向流式、声音复刻和音色设计接口。第一财经与 IT之家 12 月 1 日报道称，火山引擎当日宣布推出 Seed TTS 3.0，并引述官方介绍称其原生支持 80+ 情感控制标签、提供 1000+ 官方音色、覆盖 17 种中文方言，且已在即梦、剪映、LibTV、TapNow 等应用上线，API 经火山引擎开放。",
+      "publishedAt": "2026-12-01",
+      "sortAt": "2026-12-01T12:53:53+08:00",
+      "timeLabel": "2026-12-01",
+      "timePrecision": "date",
+      "timeNote": "火山引擎官方文档未给出精确发布时间。第一财经稿标注 2026-12-01 12:53:53，IT之家稿标注 2026-12-01 13:32:31，两家均写「今日宣布」。因官方未给出精确时刻，只写日期。sortAt 取第一财经标注时刻仅用于排序，不代表官方公布的钟点。",
+      "source": "火山引擎",
+      "confidence": "A",
+      "url": "https://docs.volcengine.com/docs/doubao-voice/seed-tts-3-0-intro?lang=zh",
+      "links": [
+        {
+          "label": "火山引擎官方文档",
+          "url": "https://docs.volcengine.com/docs/doubao-voice/seed-tts-3-0-intro?lang=zh"
+        },
+        {
+          "label": "第一财经",
+          "url": "https://www.yicai.com/news/103461643.html"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/034/953.htm"
+        }
+      ],
+      "badge": "N",
+      "detail": "## 它是什么\n\n这是豆包语音合成方向的一次模型升级与云 API 开放，不是新的通用大语言模型，也与早报已记录的 Seed Audio 1.5（音频创作模型，侧重视频参考、分轨和最长 6 分钟生成）不是同一条产品线。本报把官方文档可直接核对的接口与语种能力，和媒体引述的官方介绍分开写。\n\n## 它做什么\n\n据火山引擎官方文档可核对的表述：\n\n- 支持 100 多种语言和方言；合成可用 `language_code` 指定输出语种，复刻音色也可以选择与录音不同的受支持语种。\n- 接口包括：HTTP 单向流式 `POST /api/v3/text-to-speech/{voice_id}/streaming`；WebSocket 双向流式 `WSS /api/v3/text-to-speech/{voice_id}/streaming-input`；音色注册与查询；以及通过文字描述或角色图片做音色设计的接口。\n- 接入域名为 `voice.cn-beijing.volces.com`，鉴权使用 `X-Api-Key`。\n- 计费按输入文本字符数计算：汉字（包括日文汉字）每个计 2 个字符，英文字母、假名、标点、空格和回车等每个计 1 个字符。\n\n据第一财经、IT之家对火山引擎宣布内容的报道（IT之家写明「据火山引擎官方介绍」）：\n\n- 原生支持覆盖情感、副语言和声音属性的 80+ 控制标签，可在文本中用方括号标签控制情绪、气息、停顿和发声方式。\n- 提供 1000+ 官方音色，并区分极速复刻与精品复刻。\n- 支持 17 种中文方言（IT之家列出了粤语、上海话、四川话、闽南语等名单）。\n- 已在即梦、剪映、LibTV、TapNow 上线，API 经火山引擎开放。\n\nIT之家还写了每百万字符 20 美元的价格换算。本报未见在已核对的官方文档页写明该单价，故不把该价格写入可核对事实。\n\n## 适合谁\n\n需要多语种或方言配音、声音复刻，以及想在即梦、剪映等已接入应用里直接使用新模型的创作者和开发者。中国用户可通过火山引擎北京域的官方 API 接入；具体开通条件和限额以控制台为准。\n\n## 为什么值得看\n\n在字节今日的语音产品里，早报已经记录了 Seed Audio 1.5，本条是面向「按文本合成人声」的 TTS 升级。对读者更有用的，是先核对接入口径和官方写明的语种能力，再把媒体引述的标签数、音色数和上线应用当作待在控制台或官方介绍页交叉确认的细节，而不是把未经官方页面写出的单价当成已核对价格。\n\n## 可以核对的事实\n\n- 火山引擎官方文档（语音合成大模型 3.0 概述与接口）：https://docs.volcengine.com/docs/doubao-voice/seed-tts-3-0-intro?lang=zh\n- 第一财经（2026-12-01 12:53:53）：https://www.yicai.com/news/103461643.html\n- IT之家（2026-12-01 13:32:31）：https://www.ithome.com/1/034/953.htm\n\n---\n"
+    },
+    {
+      "id": "baidu-unlimited-svg-2026-12-01",
+      "title": "百度发布并开源文心 Unlimited SVG：约 0.5B 激活参数的多模态模型，可将图像重绘为可编辑的结构化 SVG",
+      "summary": "百度于 12 月 1 日发布并开源文心 Unlimited SVG。官方项目页把它写成一个只用约 0.5B 激活参数、就能把任意图像重绘成结构化、可编辑 SVG 的多模态模型。Hugging Face 模型卡同日记录了发布说明，并注明演示已出现在 Hugging Face Spaces 与 ModelScope。",
+      "publishedAt": "2026-12-01",
+      "sortAt": "2026-12-01T10:50:58+08:00",
+      "timeLabel": "2026-12-01",
+      "timePrecision": "date",
+      "timeNote": "Hugging Face 模型卡写明「[2026/12/01] 🚀 We present Unlimited-SVG」；项目页与 GitHub 仓库未给出精确时刻。IT之家稿标注 2026-12-01 10:50:58，每经网稿标注 2026-12-01 15:12:01。因官方未给出精确时刻，只写日期。sortAt 取 IT之家标注时刻仅用于排序，不代表官方公布的钟点。GitHub 仓库 created_at 为 2026-11-25T03:33:15Z，早于正式发布说明，不能当作发布时刻。",
+      "source": "百度",
+      "confidence": "A",
+      "url": "https://unlimited-svg.github.io/",
+      "links": [
+        {
+          "label": "项目页",
+          "url": "https://unlimited-svg.github.io/"
+        },
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/baidu/Unlimited-SVG"
+        },
+        {
+          "label": "Hugging Face 模型卡",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/034/838.htm"
+        }
+      ],
+      "badge": "N",
+      "detail": "## 它是什么\n\n这是一次视觉理解与矢量图形生成方向的开源模型发布，不是新的通用对话模型。官方项目页写明，它不是按像素描点去「复制」原图，而是把复杂视觉世界中的信息投影到结构化 SVG：区分前景与背景，推理遮挡，并按合理图层顺序逐层重绘。页面把 SVG 解释成可直接渲染、可核对的结构化表示，用来突破自然语言描述在形状、布局、字体和颜色上的上限。\n\n## 它做什么\n\n据官方项目页和 Hugging Face 模型卡可核对的表述：\n\n- 激活参数约为 0.5B；官方称，把复杂图像投影为结构化 SVG 以往主要属于前沿大模型能力，并举例 GPT-6.2 Astra、Claude Fable 5.2、Gemini 4 Argon，而 Unlimited SVG 把这一能力放到约 0.5B 激活参数的模型中。\n- 构建在 DeepSeek-OCR 的思路之上：输入侧用 DeepEncoder 把整张 2048×2048 图像压缩为 1024 个视觉 token，同时保留小文字、细线和精确空间坐标；解码侧采用混合专家（MoE）架构，每个 token 只激活约 0.5B 参数，从而在超过 10,000 个 token 的长 SVG 上维持实时生成。\n- 生成结果带有精确坐标、图形分组和图层信息，可独立编辑，并可通过重新渲染做像素级核对。\n- 推理说明面向 x86-64 Linux，使用 Hugging Face 模型 `baidu/Unlimited-SVG`，默认贪心解码以保持细节一致性；CAD、图表等场景建议保持该设置。\n\nIT之家与每经网 12 月 1 日对这次开源作了报道，并给出与官方一致的仓库和演示链接。本报以官方页面为准，不转写媒体自行添加的「GPT-6.2 Astra 级别」等未被官方原句支持的概括。\n\n## 适合谁\n\n需要把海报、CAD、图表、建筑图纸或复杂插画转成可编辑矢量图，并希望在本地部署小模型的开发者与设计工具团队。它是开源权重和研究/工程发布，本报未见把它写成已经接入文心官方在线对话产品的必选功能。\n\n## 为什么值得看\n\n在本窗口内，这是国内主要模型团队把「图像理解成可验证的矢量代码」做成可本地下载的一次官方开源。对读者更有用的，是核对其 0.5B 激活参数、1024 视觉 token 的输入压缩，以及 GitHub / Hugging Face / 项目页三条官方路径；而不是把仓库更早的创建时间，当成已经正式发布。\n\n## 可以核对的事实\n\n- 官方项目页：https://unlimited-svg.github.io/\n- 官方演示：https://unlimited-svg.github.io/demo/\n- GitHub 仓库（组织为 baidu）：https://github.com/baidu/Unlimited-SVG\n- Hugging Face 模型卡（发布说明标注 2026/12/01）：https://huggingface.co/baidu/Unlimited-SVG\n- IT之家（2026-12-01 10:50:58）：https://www.ithome.com/1/034/838.htm\n\n---\n"
+    },
+    {
+      "id": "stepfun-step-5-release-2026-12-01",
+      "title": "阶跃星辰正式发布旗舰模型 Step 5：官方文档称面向智能体工作场景，支持文本、图片和视频输入，上下文窗口为 1M tokens",
+      "summary": "阶跃星辰于 12 月 1 日正式发布新一代旗舰模型 Step 5。官方开放平台文档把它写成面向 Agentic Work 的最新旗舰模型，原生支持文本、图片和视频输入，提供 1M tokens 上下文窗口，并可通过 Chat Completions、Messages 和 Responses 三种 API 调用，模型 ID 为 step-5。今日早报曾因当时仅见预热、未见正式发布而排除，现予写入。",
+      "publishedAt": "2026-12-01",
+      "sortAt": "2026-12-01T10:34:36+08:00",
+      "timeLabel": "2026-12-01",
+      "timePrecision": "date",
+      "timeNote": "官方产品页与开放平台文档未给出精确发布时间。第一财经稿标注 2026-12-01 10:34:36，IT之家稿标注 2026-12-01 10:44:42，两家均写「今日正式发布」。因官方未给出精确时刻，只写日期。sortAt 取第一财经标注时刻仅用于排序，不代表官方公布的钟点。今日早报曾因当时仅见预热、未见正式发布而排除，现予写入。",
+      "source": "阶跃星辰",
+      "confidence": "A",
+      "url": "https://www.stepfun.com/step-5/",
+      "links": [
+        {
+          "label": "官方产品页",
+          "url": "https://www.stepfun.com/step-5/"
+        },
+        {
+          "label": "开放平台文档",
+          "url": "https://platform.stepfun.com/docs/zh/guides/models/step-5"
+        },
+        {
+          "label": "第一财经",
+          "url": "https://www.yicai.com/news/103461445.html"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/034/836.htm"
+        }
+      ],
+      "badge": "N",
+      "detail": "## 它是什么\n\n这是一次旗舰基座模型的正式发布，而不再只是早前以 HungerG 等名义出现的预热。官方文档写明，Step 5 在模型智能、任务执行效率和设计审美等方面升级，面向软件工程、专业办公、网页设计、3D 场景构建及交互式应用开发等场景，并提到在科学推理、网络安全和 AI 模型研发等方向的进展。今日早报曾因当时未见正式发布稿而排除预热报道，本报在官方产品页与文档已经可核后将其写入。\n\n## 它做什么\n\n据官方开放平台文档可核对的表述：\n\n- 模型 ID 为 `step-5`；上下文窗口 1M tokens；输入为文本、图片、视频，输出为文本；最大输出 64K tokens。\n- 图片支持 URL 或 Base64，格式为 JPG/JPEG、PNG、WebP 和静态 GIF，单次最多 60 张；视频支持 URL、Base64 或 Files API 的 `stepfile://` 引用，格式为 MP4、QuickTime、Matroska；文档写明单个 URL 传入的 MP4 需小于 128MB，时长建议小于 5 分钟。\n- 支持流式输出、工具调用、JSON Mode / JSON Schema 结构化输出，以及 `low`、`medium`、`high`、`xhigh`、`max` 等推理强度；并支持提示缓存。\n- 文档写明按实际输入和输出 token 计费，具体单价见定价页。本报在截稿前未能稳定打开定价页，因此不写具体单价，也不采信社交媒体上流传、但未经官方文档核对的参数量和报价。\n\n据 IT之家、第一财经报道：Step 5 在延续 Step 5 Preview 架构的基础上提升了综合智能与推理效率。IT之家写明「IT之家注意到」，Artificial Analysis Intelligence Index 得分为 40 分，较 Preview 的 29 分提升；并列出完成整套评测的输出 token 总量较 Preview 减少约 38%、单任务加权平均输出 token 减少 53%、单任务加权平均 API 成本降低 36% 等数字。第一财经还写了「在已知参数规模低于万亿的参评模型中位居全球第一」。这些评分与排名来自媒体对公开榜单或官方材料的转述，本报未在官方文档中直接核对，故不把「全球第一」写成官方原句，也不把上述百分比当作已在官网定价页核验的数字。IT之家还称，即日起可在阶跃星辰开放平台、阿里云百炼、Command Code、OpenRouter、Qoder、千问办公、腾讯云 TokenHub、TRAE 等渠道体验。\n\n## 适合谁\n\n需要长上下文、多模态输入和工具调用，把模型用在编程、办公或设计类智能体里的开发者。具体是否对所有地区开放、以及各分发渠道的额度，以各平台当日页面为准。\n\n## 为什么值得看\n\n这是把早前 HungerG / Step 5 Preview 的预热，落实成可在官方文档里核对模型 ID 和调用方式的正式发布。对读者更有用的，是先记住官方写明的 1M 上下文、多模态输入和三种 API，再去公开榜单或定价页核对其余数字，而不是把媒体标题中的「全球第一」直接当成已经锁定的官方定位。\n\n## 可以核对的事实\n\n- 官方产品页：https://www.stepfun.com/step-5/\n- 官方开放平台文档（规格、接口、输入限制）：https://platform.stepfun.com/docs/zh/guides/models/step-5\n- 第一财经（2026-12-01 10:34:36）：https://www.yicai.com/news/103461445.html\n- IT之家（2026-12-01 10:44:42）：https://www.ithome.com/1/034/836.htm\n\n---\n"
+    },
+    {
+      "id": "anthropic-lattice-cryptography-papers-2026-12-01",
+      "title": "补录：Anthropic 发布四篇格密码学理论论文，称对现行 ML-KEM / ML-DSA 尚无实际威胁，但降低对结构化格的长期信心；CIRG 发表初步评估",
+      "summary": "Anthropic 于北京时间 12 月 1 日 07:01 通过官方账号宣布，发布一组关于格密码学的理论论文。官方帖写明，其中一篇给出的算法在理论上能以渐近更快的速度在量子计算机上求解 ML-KEM 与 ML-DSA 背后的部分数学问题，但只适用于远大于现实使用的密钥规模，对现行系统没有实际威胁。公司称这降低了其对结构化格的长期信心；另外三篇论文则提高了其对非结构化格的信心。独立组织 CIRG 的初步评估与这一判断一致，并建议继续向后量子密码学过渡。该官方帖早于今日早报截稿，但早报未写入，现予补录。",
+      "publishedAt": "2026-12-01",
+      "sortAt": "2026-12-01T07:01:32+08:00",
+      "timeLabel": "2026-12-01 07:01",
+      "timePrecision": "datetime",
+      "timeNote": "Anthropic 官方账号 @AnthropicAI 发帖时间为 2026-11-30T23:01:32Z，即北京时间 2026-12-01 07:01:32。官方账号给出了精确时刻，故 timeLabel 写到分钟。该时刻早于今日早报搜索窗口，但早报未写入，现予补录。CIRG 初步评估页标注日期为 November 30, 2026。",
+      "source": "Anthropic",
+      "confidence": "A",
+      "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+      "links": [
+        {
+          "label": "Anthropic 官方账号帖",
+          "url": "https://x.com/AnthropicAI/status/2127538548119339339"
+        },
+        {
+          "label": "四篇论文与 Lean 形式化仓库",
+          "url": "https://github.com/anthropics/formal-math/tree/main/lattices"
+        },
+        {
+          "label": "CIRG 初步评估",
+          "url": "https://cirg.org/statements/1/"
+        },
+        {
+          "label": "BBC",
+          "url": "https://www.bbc.com/news/articles/c6y80vl349zko"
+        }
+      ],
+      "badge": "N",
+      "detail": "## 它是什么\n\n这是 Anthropic 对其未发布 Claude 模型在格密码学上的理论发现的正式披露，附带四篇论文和 Lean 4 形式化，而不是「现网加密已被破解」的安全通告。官方仓库 README 写明：结果由内部研究用 Claude 模型发现，形式化由 AI 模型撰写；该目录是研究产物，不维护、不接受贡献。四篇论文标题分别为：\n\n1. *Galactic quasi-polynomial quantum algorithms for integral and module lattices*\n2. *Approximate search SVP reduces to SIS and SIVP and, quantumly, to LWE and GapSVP*\n3. *A converse of the dual attack, and a quantum equivalence of SIVP and LWE at small noise rates*\n4. *Public-key encryption from GapSVP within Õ(n), classically: an adaptive reduction to decision LWE in dimension kn with exponential modulus*\n\n本报不把 2026 年 7 月 28 日那篇关于 HAWK 与缩轮 AES 的研究博文，与今天这组格论文混为一次发布。\n\n## 它做什么\n\n据 Anthropic 官方账号全文可核对的表述：\n\n- 结果对今天的安全系统没有实际、现实世界层面的影响。\n- 对真实世界密钥规模，新方法仍明显慢于已有方法；公司测试后认为，它不能对广泛部署的安全方案构成实际威胁。公司仍认为 ML-KEM 和 ML-DSA 是目前最强的公钥算法之列。\n- 这些结果降低了其对结构化格的长期信心，被视为「未来可能发现结构化格弱点」的有限信号；另外三篇论文提高了其对非结构化格的信心。\n- 结果在草稿阶段已与外部密码学家和美国政府分享；现在公布影响最大的全文和证明，供他人检验、找出界限，并用于指导更强的标准。\n- 公司建议继续向后量子密码学过渡，使用混合配置和可在发现缺陷时迅速切换的敏捷系统。\n\n据 CIRG 2026 年 11 月 30 日《Initial Assessment of Anthropic’s Findings on Lattice Cryptography》可核对的表述：\n\n- Anthropic 于 11 月 16 日向其中若干成员分享了相关数学结果。\n- 最突出的主张是一个针对某些模格问题（包括部分 Ring-LWE 与 Module-LWE 变体）的量子、准多项式时间算法。\n- Anthropic 称，对任一主流格密码系统，经典攻击没有改进，对非结构化格的量子攻击也没有改进；其他结果反而加强了非结构化格密码的理论基础。\n- 就目前而言，将该算法应用于 NIST 的 ML-KEM 与 ML-DSA 时，所需计算量远大于此前已知、且已远超实际可达范围的攻击，CIRG 称之为「galactic」；并且该攻击需要大规模量子计算。其意义主要是渐近的：若这些标准按某种方式放大，量子安全性的提升会比以往认为的更慢。CIRG 认为，攻击在近期被改进是合理预期，关键问题是这种改进会不会真正降低打破现行标准的成本。\n- CIRG 建议继续向后量子密码学过渡；按目前报告，该攻击远不足以危及现行 NIST 标准。\n\nBBC 等媒体随后作了报道，并引用密歇根大学 Chris Peikert 的评论，把近短期风险与长期研究方向分开。本报以官方帖和 CIRG 文本为准，不采用把标题写成「已经破解现网加密」的概括。\n\n## 适合谁\n\n密码学研究者、后量子迁移负责人和安全政策观察者。普通用户和开发者不必把它当成需要立即轮换现网密钥的紧急通知；官方和 CIRG 都建议继续、而不是暂停，向后量子方案过渡。\n\n## 为什么值得看\n\n这是把周末以来关于「AI 是否已突破加密」的传言，落实成可核对的官方论文、形式化仓库和独立评估的一次披露。对读者更有用的，是记住「对现行 ML-KEM / ML-DSA 尚无实际威胁 + 降低对结构化格的长期信心 + 继续 PQC 过渡」，而不是把理论算法写成已经可以攻击今天的网站或即时通讯。\n\n## 可以核对的事实\n\n- Anthropic 官方账号帖（2026-11-30T23:01:32Z，含全文与链接）：https://x.com/AnthropicAI/status/2127538548119339339\n- 四篇论文与 Lean 形式化（anthropics/formal-math 的 lattices 目录）：https://github.com/anthropics/formal-math/tree/main/lattices\n- CIRG 初步评估（标注 November 30, 2026）：https://cirg.org/statements/1/\n- BBC（报道官方帖并引用 Chris Peikert）：https://www.bbc.com/news/articles/c6y80vl349zko\n\n---\n"
+    },
+    {
+      "id": "openai-codex-cloud-browser-desktop-2026-12-01",
+      "title": "补录：OpenAI 宣布 Codex Cloud 已可使用浏览器和桌面，用于构建、测试功能或复现缺陷，并提供私有预览与 SSH",
+      "summary": "OpenAI 官方开发者账号于北京时间 12 月 1 日 06:49 宣布，Codex 现在可以在 Codex Cloud 中使用浏览器和桌面，以构建和测试功能，或复现缺陷。用户可通过私有预览链接亲自试用应用，或通过 SSH 连接；Plus、Pro 或 Business 用户可在网页或桌面选择 Work in → Cloud → Default environment 开始。该说明早于今日早报截稿，但早报未写入，现予补录。",
+      "publishedAt": "2026-12-01",
+      "sortAt": "2026-12-01T06:49:04+08:00",
+      "timeLabel": "2026-12-01 06:49",
+      "timePrecision": "datetime",
+      "timeNote": "OpenAI 官方开发者账号 @OpenAIDevs 发帖时间为 2026-11-30T22:49:04Z，即北京时间 2026-12-01 06:49:04；随后两条说明帖时间为 2026-11-30T22:49:07Z 与 2026-11-30T22:49:10Z。官方账号给出了精确时刻，故 timeLabel 写到分钟。该时刻早于今日早报搜索窗口，但早报未写入，现予补录。OpenAI 新闻室当日首页未见对应新闻稿，官方依据为开发者账号与 Codex Cloud 文档。",
+      "source": "OpenAI",
+      "confidence": "A",
+      "url": "https://developers.openai.com/codex/environments/cloud-environments",
+      "links": [
+        {
+          "label": "OpenAI 开发者账号帖",
+          "url": "https://x.com/OpenAIDevs/status/2127535412822659537"
+        },
+        {
+          "label": "官方文档 Cloud environments",
+          "url": "https://developers.openai.com/codex/environments/cloud-environments"
+        },
+        {
+          "label": "使用说明帖",
+          "url": "https://x.com/OpenAIDevs/status/2127535436713406616"
+        }
+      ],
+      "badge": "N",
+      "detail": "## 它是什么\n\n这是 Codex Cloud 的一次能力更新，使云端编码任务可以操作浏览器和桌面环境，而不只是在仓库里改代码。它不是新的基础模型发布，也不是 ChatGPT 新闻室里的一篇独立博客。官方文档《Cloud environments》说明，Codex Cloud 在云端运行编码任务，可在网页、移动端或桌面应用中使用，任务可在本地计算机休眠时继续。\n\n## 它做什么\n\n据 @OpenAIDevs 可核对的表述：\n\n- Codex 可在 Codex Cloud 使用浏览器和桌面，以构建和测试功能，或复现缺陷；可通过私有预览链接试用应用，或通过 SSH 连接。\n- 可以在没有仓库的 Default environment 中开始，或创建一个带有 GitHub 或 GitLab 仓库的环境。\n- Plus、Pro 或 Business 用户可在网页或桌面打开新任务，选择 Work in → Cloud → Default environment；可观看 Codex 工作、打开 web 应用的实时预览，或通过 SSH 连接；在桌面上可用 “Save for future chats” 复用配置。\n- 同一线程还列举了自 OpenAI DevDay 2026 以来的其他 Codex Cloud 更新，包括：SSH 进入虚拟机、通过 OIDC 使用短时凭证、经 Tailscale 做 TCP 以连接数据库和出站 SSH、支持 GitHub Enterprise Cloud 与 GitLab 仓库等。本报把「浏览器和桌面」作为本次宣布的核心能力，把其余条目视为同线程回顾，不把它们都写成今天才首次出现的功能。\n\n据官方 Cloud environments 文档可核对的表述：若 Default environment 可用，可以不选择仓库就开工；要从项目自动带上 GitHub.com 仓库，需在桌面应用中关联项目并完成 GitHub 连接，该自动配置不包括 GitLab 仓库。要在选择器中检出 GitLab.com 仓库，需在网页或桌面应用中创建可复用环境。\n\n## 适合谁\n\n已有 ChatGPT Plus、Pro 或 Business、并希望让云端 Codex 自己打开页面、点击测试或复现缺陷的开发者。Free 计划是否可用，官方帖未写；文档对 Enterprise 工作区另有已发布环境与管理员权限说明。\n\n## 为什么值得看\n\n它把 Codex Cloud 从「在云端改代码」推进到「在云端打开并操作正在构建的应用」。对读者更有用的，是核对其入口（Work in → Cloud → Default environment）以及预览链接、SSH 两条核验路径，而不是把它理解成所有 ChatGPT 用户默认开启的新模型。\n\n## 可以核对的事实\n\n- OpenAI 开发者账号宣布帖（2026-11-30T22:49:04Z）：https://x.com/OpenAIDevs/status/2127535412822659537\n- 使用说明帖（2026-11-30T22:49:10Z，链向官方文档）：https://x.com/OpenAIDevs/status/2127535436713406616\n- 官方文档 Cloud environments：https://developers.openai.com/codex/environments/cloud-environments\n"
+    },
+    {
+      "id": "openai-superintelligence-control-2026-12-01",
+      "title": "OpenAI 发表《People must remain in control of the future》：提出对超级智能设置相对于人类的演进上限，并要求跨越能力门槛前证明已有足够保障",
+      "badge": "N",
+      "summary": "OpenAI 于北京时间 12 月 1 日 02:48 通过官方账号发布文章《People must remain in control of the future》，提出用于塑造超级智能共同标准的两项原则：对超级智能相对于人类的聪明程度设置可随安全信心和人类能力变化而调整的上限；在跨越连续能力门槛之前，须证明已有足够保障。文章写明：宁愿永不建成超级智能，也不要以放弃人类对自身未来控制权的方式去建成它。",
+      "publishedAt": "2026-12-01",
+      "sortAt": "2026-12-01T02:48:23+08:00",
+      "timeLabel": "2026-12-01 02:48",
+      "timePrecision": "datetime",
+      "timeNote": "OpenAI 官方账号 @OpenAI 发帖时间为 2026-11-30T18:48:23Z，即北京时间 2026-12-01 02:48:23；官网文章标注日期为 November 30, 2026。官方账号给出了精确时刻，故 timeLabel 写到分钟。Sam Altman 账号 @sama 随后于 2026-11-30T18:50:41Z 转发并作了补充说明。",
+      "source": "OpenAI",
+      "confidence": "A",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "links": [
+        {
+          "label": "OpenAI 官网文章",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+        },
+        {
+          "label": "OpenAI 官方账号帖",
+          "url": "https://x.com/OpenAI/status/2127474840118702200"
+        },
+        {
+          "label": "Sam Altman 账号帖",
+          "url": "https://x.com/sama/status/2127475421830852976"
+        }
+      ],
+      "detail": "## 它是什么\n\n这是 OpenAI 的一篇治理立场文章，不是新模型、新产品或定价变更。作者署名为 Sam Altman、Greg Brockman 和 OpenAI。它把「继续把 AI 做得更聪明」和「限制超级智能相对于人类的能力」写成同一信念的两面，并呼吁前沿实验室在商业和国家竞争的同时，共同建立超级智能标准。\n\n## 它做什么\n\n据官网文章可核对的表述：\n\n- 文章从商业、国家、人类三个重叠视角看待 AI 发展，主张维持可让多家公司成功的竞争性生态，而不是由一家公司成为唯一赢家。\n- 第一项原则：对超级智能相对于人类有多聪明设置演进中的上限。文章写明，即便对齐完全成功，远超人类理解范围的系统也可能超出人类控制；这些上限可随对安全、安保与对齐技术的信心上升，以及人类自身能力提高而调整。\n- 第二项原则：跨越连续的能力门槛，应要求证明已有足够保障。共享安全标准旨在让审慎行事的开发者不会因此陷入竞争劣势。\n- 文章认为，困惑度（perplexity）是目前最接近「模型 IQ」的近似，可与其他评估一道，作为基于能力门槛的共享标准的基础；由于模型越强越难监控，跨过第一道门槛的标准应聚焦可监控性（monitorability）。文章同时写明，超级智能最终应超出人类智能多远，是社会必须回答的问题。\n- 文章称，OpenAI 在 9 月曾暂停其最强模型的训练与评估，以进行安全与安保工作，并为此付出了实际竞争代价；公司还决定公布其困惑度进展，尽管这具有竞争敏感性。\n- 结尾承诺：宁愿永不建成超级智能，也不要以放弃人类对自身未来控制权的方式去建成它，并称这是每一家前沿实验室都应当愿意作出的承诺。\n\n## 适合谁\n\n关心前沿实验室如何给超级智能设限、以及开发者是否会面临共同能力门槛的读者。它不改变当前 ChatGPT 或 API 的产品功能，也未给出具体门槛数值或生效时间表。\n\n## 为什么值得看\n\n这是 OpenAI 官方把「可演进的能力上限」和「过门槛须先证明保障」写成原则的一次表态，且与同窗口 Anthropic CEO 的立法原则文章形成对照。对读者更有用的是核对两项原则原文，以及「9 月曾暂停最强模型的训练与评估」「公布困惑度进展」这些可核对的事实；而不是把立场文章理解成已经出台了可执行的全球上限。\n\n## 可以核对的事实\n\n- OpenAI 官网文章（标注 November 30, 2026）：https://openai.com/index/people-must-remain-in-control-of-the-future\n- OpenAI 官方账号帖（2026-11-30T18:48:23Z）：https://x.com/OpenAI/status/2127474840118702200\n- Sam Altman 账号帖（2026-11-30T18:50:41Z）：https://x.com/sama/status/2127475421830852976\n"
+    },
+    {
+      "id": "cursor-grok-build-rebrand-2026-12-01",
+      "title": "Cursor 正式更名为 Grok Build：桌面应用与终端产品统一到该品牌，官方称智能体窗口已重写并公开测试",
+      "badge": "N",
+      "summary": "SpaceXSI 与 Cursor 于北京时间 12 月 1 日 02:30 宣布，将双方的编程产品统一到 Grok Build 品牌下。Cursor 成为 Grok Build 桌面应用；Grok Build TUI 成为配套终端产品，并纳入 Cursor 的智能体框架和第三方模型。官方称核心体验不变：IDE、智能体会话和第三方模型仍可照常使用。全新智能体窗口已开放公测。",
+      "publishedAt": "2026-12-01",
+      "sortAt": "2026-12-01T02:30:20+08:00",
+      "timeLabel": "2026-12-01 02:30",
+      "timePrecision": "datetime",
+      "timeNote": "Grok Build 官方账号 @build 主帖时间为 2026-11-30T18:30:20.000Z，即北京时间 2026-12-01 02:30:20；随后于 18:30:22Z、18:30:23Z 连发两条说明。官网新闻稿标注 30 Nov 2026，未另给精确时刻。官方账号给出了精确时刻，故 timeLabel 写到分钟。Elon Musk 账号于 2026-11-30T23:43:49Z 转发了该主帖。",
+      "source": "Grok / SpaceXSI",
+      "confidence": "A",
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
+      "links": [
+        {
+          "label": "Grok 官网新闻稿",
+          "url": "https://grok.com/news/cursor-is-now-grok-build"
+        },
+        {
+          "label": "官方账号 @build 主帖",
+          "url": "https://x.com/build/status/2127470300136964424"
+        },
+        {
+          "label": "官方账号关于品牌与产品形态的跟帖",
+          "url": "https://x.com/build/status/2127470306210312323"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/034/760.htm"
+        }
+      ],
+      "detail": "## 它是什么\n\n这是一次品牌统一和产品更新，不是发布新的基础模型。官网写明，SpaceX 已于 8 月完成对 Cursor 的收购，SpaceXSI 与 Cursor 的产品和机器学习团队已合并，并统一到 Grok 品牌家族：Grok（通用聊天助手）、Grok Build（面向开发者和企业团队的编程应用）、Grok Bot（面向通用知识工作的 AI 队友）、Grok API（语音、图像等产品）、Grok Origin（智能体优先的代码仓库）。官方账号补充：两个品牌统一使用 Grok Build 名称，并保留 Cursor 标志。\n\n## 它做什么\n\n据官网新闻稿和官方账号可核对的表述：\n\n- 智能体窗口（Agents Window）被完全重写，是桌面端与智能体协作的主界面。官网写明：加载更快、内存占用更低，响应速度提升 3 倍（「3x more responsive」）；长会话之间的切换由原先「最多数秒」变为接近即时。官方账号主帖的表述是「We also rewrote it from scratch. It’s 3-10x faster and uses less memory。」本报并列转述这两处官方措辞，不把「3 倍」和「3–10 倍」写成同一指标。\n- 官网写明，此次重构把繁重工作移到独立工作线程，且智能体窗口不再建立在 IDE 的 VS Code 内部实现之上，而是为并行管理数十到数百个智能体重新设计。Web 端 Grok Build 也采用同一基础，使云端智能体和 Projects 在浏览器里的表现与桌面端相当。官网称该重写是用 Grok Build Projects 完成的。\n- 官网列举近期已加入的能力：面向多人协作的 Projects（团队成员与智能体共享空间和上下文）；可将成果部署为托管应用并以 URL 分享的 Apps；用于在同一框架上自建智能体和应用的 Agents SDK；可在本地或云端虚拟机中驱动桌面应用、检查界面的 Computer use；通过 SSH 运行的智能体在笔记本合盖后仍可继续工作。\n- 全新智能体窗口已开放公测（open beta），并将在未来数周扩大推送。\n- Grok Build TUI 保留原有终端界面，底层改为改进后的 Cursor 智能体框架。本版本新能力包括：在终端中使用 Anthropic、Google 及开源等第三方模型；Code mode 与 workflows，可自动拆解大任务、在数百个智能体上并行执行、校验并汇总报告；动态记忆，使智能体从既往会话中学习并带到后续会话；智能体之间可直接通信，用户可在任意层级介入；可在笔记本电脑上开始会话，再用 Grok Build 移动应用继续操控，命令、改文件和测试仍在原机器上执行。\n- TUI 可与其他编程命令行工具互通：`/import-claude` 可一次性导入 Claude Code 的设置（含权限、环境变量、MCP 服务器和 hooks）；`/resume-claude` 或 `/resume-codex` 可接续此前的 Claude Code 或 Codex 会话。\n- 自 12 月 7 日起，若在 Slack、GitHub、Linear、Jira 等应用中使用 `@Cursor`，应改用 `@Build`。调用 `agent` 的命令行和 API 自动化仍按原写法工作。\n- 官网还写到 12 月 3 日将举办 workshop；展望 2027 年时计划再上线 10 GW 算力，并发射首颗 Starmind 卫星。上述为官方前瞻，不是已经完成的部署。\n\n## 适合谁\n\n正在使用 Cursor 或 Grok 编程产品的开发者和团队，以及需要在终端里选用第三方模型、或把智能体接到 Slack / GitHub 等工具里的用户。12 月 7 日前需要改掉 `@Cursor` 提及方式。本报未见官方在此稿中公布新的定价表。\n\n## 为什么值得看\n\n这是 Cursor 被收购后的正式品牌统一，也是一次以智能体窗口重写为中心的产品更新。对用户更有用的是核对桌面应用、TUI、公测范围和 12 月 7 日的 `@Build` 切换，以及分清官网「3x more responsive」与官方账号「3-10x faster」两处不同表述；而不是把它理解成 Cursor 停止支持第三方模型，或已经发射了 Starmind 卫星。\n\n## 可以核对的事实\n\n- Grok 官网新闻稿（30 Nov 2026）：https://grok.com/news/cursor-is-now-grok-build\n- 官方账号 @build 主帖（2026-11-30T18:30:20Z）：https://x.com/build/status/2127470300136964424\n- 官方账号跟帖（品牌统一、保留 Cursor 标志，2026-11-30T18:30:22Z）：https://x.com/build/status/2127470306210312323\n- IT之家（2026-12-01 06:48:20）：https://www.ithome.com/1/034/760.htm\n"
+    },
+    {
+      "id": "google-search-ai-training-opt-out-2026-11-30",
+      "title": "Google 推出独立控件：可在保留搜索服务历史的同时，选择未来的搜索、地图和购物活动不用于训练生成式 AI",
+      "badge": "N",
+      "summary": "Google 于 11 月 30 日宣布，为 Search Services History 增加一项新的模型训练控件。用户可以继续打开搜索服务历史，同时选择不让未来在搜索服务（官方写明包括 Google Search、Maps 和 Shopping）中的活动用于训练生成式 AI 模型。该设置将在未来数月内向全球逐步推送。",
+      "publishedAt": "2026-11-30",
+      "sortAt": "2026-12-01T00:44:00+08:00",
+      "timeLabel": "2026-11-30",
+      "timePrecision": "date",
+      "timeNote": "Google 官方博客标注 Nov 30, 2026，未公布精确时刻，故只写日期。TechCrunch 报道时间为 8:44 AM PST · November 30, 2026，约合北京时间 2026-12-01 00:44。sortAt 取该发稿时间仅用于排序。",
+      "source": "Google",
+      "confidence": "A",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "links": [
+        {
+          "label": "Google 官方博客",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+        },
+        {
+          "label": "Android Authority",
+          "url": "https://www.androidauthority.com/google-search-ai-training-opt-out-3741373/"
+        }
+      ],
+      "detail": "## 它是什么\n\n这是一项账户与隐私设置更新，不是新的搜索模型或 Gemini 应用功能。官方把它概括为「更细粒度的数据控制」：历史记录是否保存，与未来活动是否用于训练生成式 AI，不再必须绑在一起。\n\n## 它做什么\n\n据官方博客可核对的表述：\n\n- 新设置允许用户保持 Search Services History 处于开启状态，同时退出将「未来在搜索服务中的活动」用于训练生成式 AI 模型。\n- 官方点名的搜索服务包括 Google Search、Maps 和 Shopping。\n- 该设置将在未来数月内全球逐步推出（「rolling out globally over the coming months」）。用户可到 Search Services History 页面查看和管理设置。\n- TechCrunch 报道称，此前若要避免用搜索历史训练 AI，往往需要一并关闭搜索历史，属于「全有或全无」的选择；此次将二者拆开。上述背景见于 TechCrunch，官方博客本身并未回顾旧政策，本报单独注明出处。官方博客也未说明此次调整的原因，未写是否追溯已用于训练的历史数据。本报不补写。\n\n## 适合谁\n\n希望保留搜索、地图或购物历史以便个性化，但不希望未来这些活动被用于训练生成式 AI 的 Google 账号用户。由于仍在全球逐步推送，设置入口可能尚未在所有账号上出现。\n\n## 为什么值得看\n\n它把「保存历史」和「允许用未来活动训练生成式 AI」分成两个决定，直接影响普通用户的数据选择。对读者更有用的是到官方设置页确认控件是否已经出现，并注意官方写明针对的是未来活动、且推送需要数月；而不是把它理解成已经删除了过去用于训练的数据。\n\n## 可以核对的事实\n\n- Google 官方博客（Nov 30, 2026）：https://blog.google/products-and-platforms/products/search/search-services-history-controls/\n- TechCrunch（8:44 AM PST · November 30, 2026）：https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/\n- Android Authority：https://www.androidauthority.com/google-search-ai-training-opt-out-3741373/\n"
+    },
+    {
+      "id": "apple-siri-ai-news-partnerships-2026-11-30",
+      "title": "Apple 宣布与多家新闻机构达成商业合作，将报道内容纳入 Siri AI 的广域世界知识回答",
+      "badge": "N",
+      "summary": "Apple 于 11 月 30 日宣布，与一批新闻出版机构达成商业合作，以便在 Siri AI 的回答中提供新闻内容。官方写明，来自精选出版机构的既有报道和实时报道将被纳入 Siri AI 的广域世界知识类回答，并称后续还会有更多出版机构加入。合作条款金额未公布。",
+      "publishedAt": "2026-11-30",
+      "sortAt": "2026-11-30T23:05:00+08:00",
+      "timeLabel": "2026-11-30",
+      "timePrecision": "date",
+      "timeNote": "Apple 新闻室稿标注 November 30, 2026，写明「Apple today announced」，未公布精确时刻，故只写日期。TechCrunch 报道时间为 7:05 AM PST · November 30, 2026，约合北京时间 2026-11-30 23:05。sortAt 取该发稿时间仅用于排序。",
+      "source": "Apple",
+      "confidence": "A",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "links": [
+        {
+          "label": "Apple 新闻室",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+        }
+      ],
+      "detail": "## 它是什么\n\n这是 Apple 为 Siri AI 引入新闻内容的授权合作，不是新的 Siri 版本发布，也不是 Apple Intelligence 基础模型的一次升级。官方把它放在「继续支持新闻业」和「让 Siri AI 提供更及时、更准确的信息」的语境里。\n\n## 它做什么\n\n据 Apple 新闻室可核对的表述：\n\n- 合作从一批全球和本地出版机构开始。官方点名的机构包括：Associated Press、The Atlantic、Australian Broadcasting Corporation、Axios、BBC、The Chosun Daily、CNN、Condé Nast、The Globe and Mail、The Guardian、Hearst、Los Angeles Times、Newsmax、People Inc.、Postmedia、RNZ、Sports Illustrated、Telegraph、Toronto Star、The Washington Post，以及 USA TODAY Co.（含 USA TODAY 及 The Arizona Republic、The Detroit News、The Indianapolis Star、The Tennessean 等地方报纸），并写明还有更多机构、后续还会增加。\n- 这些合作使 Siri AI 可以引用更广泛、更新的新闻来源，以提供更及时、准确的回答。\n- 官方未在此稿中公布授权费用、分成方式或各市场的上线时间表。TechCrunch 转述 The Information 称，出版机构从收入池中获得支付；该费用细节未见于 Apple 官方稿，本报单独注明出处，不作为已核实条款。\n\n## 适合谁\n\n使用 Siri AI、希望回答能引用传统新闻来源的用户，以及关注生成式 AI 与新闻版权合作的出版机构。本报在此官方稿中未见关于中国大陆可用性的说明。\n\n## 为什么值得看\n\n在多家 AI 公司与新闻机构仍就内容使用存在争议的背景下，Apple 选择以官方点名的商业合作来扩充 Siri AI 的新闻来源。对用户更有用的是核对此次点名了哪些机构、以及官方写明纳入的是「广域世界知识」类回答；而不是把它理解成 Siri 变成了一个完整的新闻阅读应用，或已经公布了付费条款。\n\n## 可以核对的事实\n\n- Apple 新闻室（November 30, 2026）：https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/\n- TechCrunch（7:05 AM PST · November 30, 2026）：https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/\n- The Verge：https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc\n"
+    },
+    {
+      "id": "mistral-clipstral-multimodal-embed-2026-11-30",
+      "title": "Mistral 开源多模态嵌入模型 Clipstral（Mistral Multimodal Embed）：将图像、视频与多语种文本映射到同一向量空间",
+      "badge": "N",
+      "summary": "Mistral 于北京时间 11 月 30 日 22:11 发布开源权重模型 Mistral Multimodal Embed，代号 Clipstral，用于把图像、视频和多语种文本嵌入同一个向量空间，以便检索、分类和数据集整理。官方博客正文与官方账号写「1.2B-parameter」；Hugging Face 模型页与博客对照表写 1.24B 参数。权重、推理代码和技术报告在 Hugging Face 上以 Apache 2.0 许可提供。",
+      "publishedAt": "2026-11-30",
+      "sortAt": "2026-11-30T22:11:10+08:00",
+      "timeLabel": "2026-11-30 22:11",
+      "timePrecision": "datetime",
+      "timeNote": "Mistral 官方账号 @MistralAI 介绍帖时间为 2026-11-30T14:11:10.000Z，即北京时间 2026-11-30 22:11:10；随后于 14:11:11Z、14:11:13Z 连发两条示例。官网新闻稿标注 November 30, 2026。官方账号给出了精确时刻，故 timeLabel 写到分钟。",
+      "source": "Mistral",
+      "confidence": "A",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "links": [
+        {
+          "label": "Mistral 官方新闻稿",
+          "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+        },
+        {
+          "label": "官方账号介绍帖",
+          "url": "https://x.com/MistralAI/status/2127405079850271079"
+        },
+        {
+          "label": "Hugging Face 模型页",
+          "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
+        },
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/mistralai/mistral-multimodal-embed"
+        }
+      ],
+      "detail": "## 它是什么\n\n这是一个开放权重的多模态嵌入模型（双编码器），不是对话生成模型，也不替代大语言模型的写作或推理功能。Hugging Face 模型页写明：它把图像、视频和多语种文本嵌入同一个 1,024 维空间，语义相近的文本与视觉内容会落在相近位置，从而支持文本到图像 / 视频检索（及反向）、以图像或视频为查询的视觉检索、零样本图像和视频分类，以及去重、过滤不匹配样本等数据整理。\n\n## 它做什么\n\n据官方新闻稿、官方账号和模型页可核对的表述：\n\n- 视觉编码器按图像的原始分辨率和宽高比处理输入。模型页写明，在 224 到 1036 像素范围内准确率保持稳定；视频方面，训练和评估使用每个片段 16 帧，并由轻量时空编码器对所有帧的 patch token 做联合注意力。\n- 文本侧采用约 13.1 万词条的多语种分词器，没有固定上下文上限，可处理从单词到段落的描述。\n- 官方称，在参数量不超过 4B 的开源多模态模型中，Clipstral 的图像和视频检索性能最强。模型页给出的汇总结果是：图像检索 80.2、图像分类 79.2、视频检索 64.0、视频分类 57.0（检索为双向平均 R@1，分类为 top-1 准确率；在至多 4B 参数的模型中，检索两项为最好，分类两项为次好）。评测协议、分项结果和吞吐数据见技术报告。\n- 官方账号写明，该模型可在单块 NVIDIA H100 或 H200 上运行，也可在本地或 VPC 中部署。模型页写明，视频只在逐帧视觉编码器之上增加 4 层编码器，因此可在单块 H100 上为大规模图像和视频库建立索引。\n- 模型页将仓库说明为自包含包，含权重、分词器、图像处理器和全部自定义推理代码；GitHub 仓库另提供 Gradio 演示、示例笔记本和示例媒体。\n\n## 适合谁\n\n需要做图像 / 视频检索、分类、去重或数据筛选，并希望在单卡或自有环境内部署开源编码器的开发者和团队。它不用于生成图像或视频，也不提供对话接口。\n\n## 为什么值得看\n\n这是 Mistral 把图像、视频和长文本多语种描述收进同一个开源嵌入模型的一次发布，定位是检索和整理，而不是生成。对开发者更有用的是到 Hugging Face 核对许可、权重和官方给出的检索 / 分类数字，并注意官方对参数量同时使用了 1.2B 与 1.24B 两种写法；而不是把它理解成新的多模态生成模型。\n\n## 可以核对的事实\n\n- Mistral 官方新闻稿（November 30, 2026）：https://mistral.ai/news/mistral-multimodal-embed/\n- 官方账号介绍帖（2026-11-30T14:11:10Z）：https://x.com/MistralAI/status/2127405079850271079\n- Hugging Face 模型页：https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B\n- GitHub 仓库：https://github.com/mistralai/mistral-multimodal-embed\n"
+    },
+    {
+      "id": "nvidia-export-controls-compliance-2026-11-30",
+      "title": "NVIDIA 宣布扩大国家安全与出口管制合规计划：非美国 neo-cloud 须使用 Fleet Intelligence，并新设合规与安全高层职位",
+      "badge": "N",
+      "summary": "NVIDIA 于 11 月 30 日宣布扩大国家安全和出口管制合规计划，以加强对其技术销售、部署和访问的监督。官方写明：非美国 neo-cloud 提供方须使用 Fleet Intelligence，以便客户核验产品身份与位置、配合美国商务部工业与安全局（BIS）审计；该公司还将落实美国商务部新的远程访问规则，并新设首席合规官、首席安全官和全球情报 / 国家安全副总裁等职位。",
+      "publishedAt": "2026-11-30",
+      "sortAt": "2026-11-30T22:00:00+08:00",
+      "timeLabel": "2026-11-30 22:00",
+      "timePrecision": "datetime",
+      "timeNote": "NVIDIA 新闻室稿标注 November 30, 2026，页面本身未写时刻。同一新闻稿经 GlobeNewswire 发布，标注 November 30, 2026 09:00 ET，即北京时间 2026-11-30 22:00。本报按官方通稿发稿时刻写到分钟。CNBC 报道时间为 10:57 AM EST，晚于通稿，仅作转述。",
+      "source": "NVIDIA",
+      "confidence": "A",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "links": [
+        {
+          "label": "NVIDIA 新闻室",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+        },
+        {
+          "label": "GlobeNewswire 通稿",
+          "url": "https://www.globenewswire.com/news-release/2026/11/30/3411956/0/en/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs.html"
+        },
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+        }
+      ],
+      "detail": "## 它是什么\n\n这是 NVIDIA 的合规与治理公告，不是新芯片或新模型发布。它与此前媒体报道的「要求 neo-cloud 提交终端客户名单」属于同一主题下的官方措施披露，但本报只根据此次官方稿记录其自己宣布的要求，不把先前报道未在本稿出现的细节并入。\n\n## 它做什么\n\n据官方新闻稿可核对的表述：\n\n- 公司称将增强端到端合规计划、培训和运营，并与全球客户、合作伙伴以及销售、运营和财务团队更深入地结合。\n- 为应对可能的走私和转用（smuggling and diversion），NVIDIA 将要求非美国 Neocloud 提供方使用 Fleet Intelligence。官方称这是一种安全工具，使客户能够核验产品的身份和位置，供 BIS 审计使用。该工具于 2025 年推出，目前覆盖超过 10 万块在外部署的数据中心 GPU，且数量还在增加。NVIDIA 将继续在客户现场做发货后核查，以确认产品仍在允许的位置。\n- NVIDIA 正在全球落实美国商务部新的远程访问规则，并表示支持国会立法，为这些规则提供成文法授权。\n- 在董事会已设立「国家安全与出口管制监督委员会」的基础上，公司宣布新的高层角色：新设首席合规官（Chief Compliance Officer），向首席执行官和董事会汇报，负责包括出口管制与贸易合规在内的全公司合规，目前正在评估外部候选人；首席安全官（Chief Security Officer）将直接向首席执行官汇报；新设全球情报 / 国家安全（GINS）副总裁，向首席执行官汇报，领导国家安全相关团队，开展产品、服务和客户的国家安全风险评估，并与情报和国家安全机构沟通。\n- 官方还重申支持美国及盟友客户优先、优先获得先进芯片，并表示相信国会与行政当局能就「哪些芯片、以何种数量可出口到受关注国家」设定并调整限制。\n\n## 适合谁\n\n使用或运营非美国 neo-cloud、需要了解芯片位置核验和远程访问合规要求的云厂商与客户，以及关注出口管制如何影响算力供给的读者。普通开发者的 API 调用不因此稿而直接改变。\n\n## 为什么值得看\n\n这是 NVIDIA 就芯片流向、远程访问和合规组织作出的正式官方安排，可与近日关于 neo-cloud 客户名单、东南亚服务器停运等报道对照阅读。对读者更有用的是核对「非美国 neo-cloud 必须使用 Fleet Intelligence」和三个新高层职位这些已写明的措施；而不是把通稿理解成已经完成了对所有外部候选人的任命，或已经改变了某项具体的出口许可证结果。\n\n## 可以核对的事实\n\n- NVIDIA 新闻室（November 30, 2026）：https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs\n- GlobeNewswire 通稿（November 30, 2026 09:00 ET）：https://www.globenewswire.com/news-release/2026/11/30/3411956/0/en/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs.html\n- CNBC（10:57 AM EST, November 30, 2026）：https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html\n"
+    },
+    {
+      "id": "anthropic-amodei-pace-frontier-part-2-2026-11-30",
+      "title": "Anthropic CEO 发表《We Must Pace the Frontier, Part 2》：提出五项立法原则，并称已将下一代模型预训练至少推迟六周",
+      "badge": "N",
+      "summary": "Anthropic 首席执行官 Dario Amodei 于北京时间 11 月 30 日 21:34 发布文章《We Must Pace the Frontier, Part 2》，提出前沿 AI 立法的五项原则，并介绍 Anthropic 已采取的自愿措施。其中最具体的行动是：将下一代模型的预训练从 11 月推迟到 1 月，至少六周，主要是为了提高模型权重的安全防护和对齐质量；同时作为实验，在每个把能力推到新前沿的模型训练完成后的头 14 天，不把该模型用于提升未来模型能力的研究。",
+      "publishedAt": "2026-11-30",
+      "sortAt": "2026-11-30T21:34:21+08:00",
+      "timeLabel": "2026-11-30 21:34",
+      "timePrecision": "datetime",
+      "timeNote": "Dario Amodei 官方账号发帖时间为 2026-11-30T13:34:21.000Z，即北京时间 2026-11-30 21:34:21。文章页面只标注 November 2026，未另给日期。官方账号给出了精确时刻，故 timeLabel 写到分钟。Axios 于 11 月 30 日（周一）报道了同一篇文章。",
+      "source": "Anthropic / Dario Amodei",
+      "confidence": "A",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "links": [
+        {
+          "label": "Dario Amodei 文章",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        },
+        {
+          "label": "Dario Amodei 官方账号帖",
+          "url": "https://x.com/DarioAmodei/status/2127395811915145423"
+        },
+        {
+          "label": "Axios",
+          "url": "https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay"
+        }
+      ],
+      "detail": "## 它是什么\n\n这是 Amodei 对今秋前文《We Must Pace the Frontier》的续篇，属于政策与公司实践说明，不是新模型发布。文章区分了「立法应包含的原则」和「Anthropic 目前自愿试行的步骤」，并写明后者大多是实验或单项行动，而非已经固定的永久承诺，公司会快速迭代并视效果再正式化。\n\n## 它做什么\n\n据文章可核对的表述，五项立法原则是：\n\n- 风险评估要求：应覆盖模型的对外发布以及公司内部的训练与部署；每次开始训练或内部部署新的前沿模型时须完成风险评估（含对齐、监控和安全风险），并公开披露该模型导致的严重事件。\n- 测试与审计：须接受政府机构或其许可的第三方强制测试，针对生物、网络安全、失控等国家安全风险；政府应有权在不可接受的风险下阻止商业发布以及内部的前沿训练 / 部署，但须有明确的行政程序。测试还应包括对公司保护模型权重和算法秘密的红队评估。\n- 具有近似员工权限的嵌入式评估者：前沿公司应被要求向其开放大致相当于员工的访问权限，以独立评估安全实践。文章建议可借鉴银行监管。\n- 防止「完全递归自我改进（full RSI）」的速度限制：建议设置等待期，初步或可设为 60 到 90 天，并由合格机构酌情大幅延长；在此期间，能力显著更强的前沿模型不得用于增强未来前沿模型的能力。对齐、安全和安全测试可有例外，但须严格限定以防被钻空子。\n- 控制前沿节奏：立法可要求合格机构（文章举例 CAISSI）设定能力门槛与安全 / 安保要求，阻止达不到要求的训练或部署。Amodei 写明目前更倾向按能力门槛搭配安全要求来阻断，而不是只限制用于能力研发的算力。\n\n关于美国联邦立法，文章主张联邦法案应主要作为安全监管的「地板」而非「天花板」，各州在多数领域可制定更严规则；合规不应替代或削弱现有侵权责任。文章还敦促国会将两党的 MATCH、AI OVERWATCH 和 Chip Security 法案纳入国防授权法，以加强芯片和半导体设备管制。\n\nAnthropic 已采取或正在采取的自愿步骤包括：\n\n- 近期开始对内部训练和内部部署做风险评估，并将继续对前沿训练这样做；评估将分享给董事会、Long-Term Benefit Trust 和外部评估者，并争取在不向威胁行为者泄露危险细节的前提下向公众披露要点。目前由 Responsible Scaling Officer 批准这些报告，作为显著更强训练或部署的门禁。\n- 作为提高发布和内部部署安全标准的例子：近期暂停了新前沿模型的全面发布（推迟部分模型上线），以改进滥用分类器；还推迟了一款前沿模型的全面内部部署，限制其使用，同时继续测试并加强监控与控制。文章未点名这些模型。\n- 已开始向嵌入式评估者授予近似员工的访问权限，并将继续扩大评估者范围。\n- 作为防止 full RSI 的「第一步、较短实验」：在每个把能力推到新前沿的模型训练完成后的头 14 天，不把该模型用于旨在提升未来 AI 模型能力的研究；一旦认定可安全用于任何内部用途，仍可迅速将其用于安全、对齐等明确针对安全的工作。等待期可能随后延长，公司将公布调整。\n- 为训练下一代模型，公司认为当时的对齐和安全标准还不够，因此将下一代模型的预训练至少推迟六周，从 11 月改到 1 月，主要是为了提高模型权重的安全防护和对齐质量。文章写明：这不是因为已经发生安全或安保事件，或有可信迹象表明发生了此类事件，而是主动提高标准；若到 1 月仍不满意进展，将延长推迟。较小规模的内部研发并未暂停。\n- 为配合这次推迟，文章还写到：近几个月已把数十名技术人员（主要来自强化学习、预训练和推理等能力团队）长期调往对齐、安全、监控和保障项目，现在还要再调动 100 人以上，其中包括若干最资深的能力团队负责人；已建立高度受限的计算集群，并开始要求最敏感的前沿模型在其上做推理和训练，以使权重更难被窃取；已发现并修复公司内部系统中超过 18,000 个安全问题，并称这反映了 AI 驱动漏洞发现在行业中的普遍情况；正尽可能用内部自研软件替换第三方依赖；并在清理强化学习环境和预训练数据、以及在把重大算法进展纳入训练前先做对齐与可监控性评估。\n\n## 适合谁\n\n关注前沿实验室训练节奏、安全立法和递归自我改进治理的读者，以及需要判断 Anthropic 后续模型发布时间是否可能后移的开发者和客户。文章本身不提供新的 API 或产品功能。\n\n## 为什么值得看\n\n「至少推迟六周」和「训练完成后先等 14 天」是可核对的自愿约束，也是对「立法应如何给前沿设限」的具体演示。对读者更有用的是分清五项立法倡议和公司当前的实验性做法，以及文章明确写了「若 1 月仍不满意将再延长」「大多数步骤尚非永久承诺」；而不是把续篇理解成已经立法，或理解成 Anthropic 已永久停止训练。\n\n## 可以核对的事实\n\n- Dario Amodei 文章（页面标注 November 2026）：https://darioamodei.com/post/we-must-pace-the-frontier-part-2\n- Dario Amodei 官方账号帖（2026-11-30T13:34:21Z）：https://x.com/DarioAmodei/status/2127395811915145423\n- Axios（2026-11-30）：https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay\n"
+    },
+    {
+      "id": "nvidia-israel-ai-factories-2026-11-30",
+      "title": "NVIDIA 与合作伙伴宣布在以色列建设 AI 工厂：分阶段部署超过 20 万块 GPU，至 2030 年陆续上线",
+      "badge": "N",
+      "summary": "NVIDIA 于 11 月 30 日宣布，与 Crusoe、Highrise AI、Nebius 和 SDS AI 合作，在以色列部署 AI 工厂。官方写明，这些设施将使用超过 20 万块 NVIDIA GPU，并搭配 NVIDIA 的 CPU、网络和软件，分阶段在 2030 年前上线；建设已经开始，旨在为以色列的初创公司、企业和研究人员提供本地大规模训练与推理算力。",
+      "publishedAt": "2026-11-30",
+      "sortAt": "2026-11-30T08:00:00+08:00",
+      "timeLabel": "2026-11-30",
+      "timePrecision": "date",
+      "timeNote": "NVIDIA 新闻室稿标注 November 30, 2026，写明「NVIDIA today announced」，未公布精确时刻，故只写日期。sortAt 取 08:00 仅作日期精度条目的排序占位，不代表官方时刻。",
+      "source": "NVIDIA",
+      "confidence": "A",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+      "links": [
+        {
+          "label": "NVIDIA 新闻室",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout"
+        },
+        {
+          "label": "AP",
+          "url": "https://apnews.com/article/nvidia-israel-blackwell-ai-eb8da43ddb57206f53777f53a6b877fe"
+        }
+      ],
+      "detail": "## 它是什么\n\n这是一项国家级规模的 AI 基础设施规划公告，不是新芯片发布，也不是即刻全部交付。官方称之为 NVIDIA DSX AI 工厂，由 NVIDIA 的云合作伙伴和当地 AI 基础设施提供商建设与运营，用于在本地把能源和数据转化成可大规模使用的智能。\n\n## 它做什么\n\n据官方新闻稿可核对的表述：\n\n- 合作方向以色列部署超过 20 万块 NVIDIA GPU，分阶段至 2030 年上线。新闻摘要写明这些 GPU 为 NVIDIA Blackwell 和 Rubin；正文还写到将使用 NVIDIA Grace 与 Vera CPU、NVIDIA Spectrum-X Ethernet 与 NVIDIA Quantum-X800 InfiniBand 网络，以及 NVIDIA 软件，以支持大规模训练和推理。\n- 关于平台组合，正文还提到 NVIDIA Grace Blackwell 与 NVIDIA Vera Rubin 平台、NVIDIA Spectrum-6 Ethernet、NVIDIA Quantum-X800 InfiniBand 交换机、NVIDIA BlueField-4 DPU 和 NVIDIA ConnectX-9 SuperNIC，并由 NVIDIA DSX 全栈平台提供加速计算、网络、存储、软件、电力与冷却的协同设计。\n- 官方称建设已经开始（「already underway」），将显著扩大以色列的本地 AI 算力，服务研究人员、开发者、AI 实验室、初创公司和企业，应用方向包括网络安全、医疗与生命科学、机器人以及企业应用等。\n- 本稿未给出四家合作方各自的 GPU 数量、投资金额或首期上线时间。本报不补写。\n\n## 适合谁\n\n在以色列需要本地训练或推理算力的研究机构、初创公司和企业，以及关注全球 AI 工厂布局和芯片供给的读者。它不直接改变个人开发者现有的云 API 报价。\n\n## 为什么值得看\n\n「超过 20 万块 GPU、分阶段到 2030 年」是可核对的规划规模，也说明这是数年建设而非即日投产。对读者更有用的是核对合作方名单、GPU 与网络平台，以及官方已写明建设已经开始；而不是把它理解成 20 万块 GPU 已经全部就位。\n\n## 可以核对的事实\n\n- NVIDIA 新闻室（November 30, 2026）：https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout\n- AP：https://apnews.com/article/nvidia-israel-blackwell-ai-eb8da43ddb57206f53777f53a6b877fe\n"
+    },
+    {
+      "id": "bytedance-seed-audio-1-5-2026-11-30",
+      "title": "补录：字节跳动 Seed 发布音频创作模型 Seed Audio 1.5，新增视频参考与分轨输出，单次最长可生成 6 分钟",
+      "badge": "N",
+      "summary": "字节跳动 Seed 于 11 月 30 日正式发布新一代音频创作模型 Seed Audio 1.5。官方写明，该模型面向专业生产，重点增加视频模态参考和音频分轨输出，并将单次生成时长延长到最长 6 分钟，同时支持用时间戳控制语音、音效和环境声等要素。它还支持对视频中的语音做跨语种翻配，目前已支持 30 多个语种。昨日晚报未写入，现作为官方披露补录。",
+      "publishedAt": "2026-11-30",
+      "sortAt": "2026-11-30T08:00:00+08:00",
+      "timeLabel": "2026-11-30",
+      "timePrecision": "date",
+      "timeNote": "Seed 官网页面写明「2026 年 11 月 30 日 Seed Audio 1.5 正式发布」，未公布精确时刻，故只写日期。昨日晚报截稿时未写入，现作为官方披露补录。sortAt 取 08:00 仅作日期精度条目的排序占位，不代表官方时刻。与同日另一条日期精度条目相同时，本条排在其后。",
+      "source": "字节跳动 Seed",
+      "confidence": "A",
+      "url": "https://research.doubao.com/zh/seedaudio1_5",
+      "links": [
+        {
+          "label": "字节跳动 Seed 官网",
+          "url": "https://research.doubao.com/zh/seedaudio1_5"
+        },
+        {
+          "label": "每经网",
+          "url": "https://www.nbd.com.cn/articles/2026-11-30/4663473.html"
+        }
+      ],
+      "detail": "## 它是什么\n\n这是 Seed Audio 系列的一次模型更新，定位从「生成一段完整音频」转向更贴近专业后期所需的交付物。它不是对话语音助手，也不是基础语言模型发布。官方把 1.0 到 1.5 的变化概括为：让音频更好地服务画面和叙事，并能按制作要求持续调整。\n\n## 它做什么\n\n据 Seed 官网可核对的表述：\n\n- 全模态参考：新增视频模态参考，可直接依据视频画面生成与之匹配的对白、音效与音乐；还支持一次输入 6 个参考音频。官方称，文本、参考音频和参考视频被融合到统一条件空间，并在同一时间轴上做跨模态对齐。对视频中的语音，模型可做跨语种翻配，目前已支持 30 多个语种。\n- 分轨输出：可独立输出人声、音效和环境声等轨道，并按角色或声音类别进一步拆分。官方写明，它不像常见的固定预设分轨，而是把输入音频和文本指令融合为联合表征，从而按用户要求定位和提取相应声音及其组合，并尽量减少轨道之间的残留与串扰。\n- 时长与编排：单次最长支持 6 分钟音频生成，并可用时间戳控制语音、音效和环境声等全部音频要素，以便在同一上下文中安排人物、叙事和音乐，减少多段短音频拼接造成的边界不连续。\n- 官方评测（均为官方页面陈述，本报按原文转述、不外推）：在新增的视频条件生成上，模型在 TV2A 与 TAV2A 任务中保持较高可用率；在文本 / 音频参考的 T2A 与 TA2A 任务中，中文、英文和多语种效果较 Seed Audio 1.0 有明显提升；在 13 个高优先语种上，指令遵循和人声自然度较 1.0 均有提升。纯人声分轨可用率超过 96%；在更复杂的通用分轨中，官方称可用率和优良率明显高于其他对比模型。时间戳控制在 T2A、TA2A、TV2A 和 TAV2A 任务中可用率均超过 85%，优良率均超过 73%。视频翻配评测中，官方展示了与包括 11Labs 在内的其他模型的主观对比，并称在翻译质量、音频质量和音画同步上具有明显优势。页面未给出全部对比模型的完整名单或可独立复核的原始分。\n- 官方也写明现有局限：长时复杂音频仍可能出现少量指令遵循遗漏；低资源语种和口音的韵律自然度与文化表达仍需更多高质量数据；分轨仍可能有少量声音泄漏，复杂时间戳的精确遵循也需继续优化。\n\n## 适合谁\n\n做短视频、影视配声、跨语种翻配或需要分轨交付的音频和视频创作者。官方页面重点介绍模型能力，未在本稿说明公开体验入口、价格或地区限制。每经网称已接入即梦、剪映且 API 即将登陆火山引擎，但官方页面未见对应说明，本报仅作为媒体说法附录，不以 A 档产品可用性记录。\n\n## 为什么值得看\n\n视频参考、分轨和 6 分钟统一生成窗口，是对「只出一段混音」的明显扩展，更接近后期制作的工作方式。对读者更有用的是核对官方已经写明的能力和局限，并把产品入口视为待官方页面或开放平台确认的事项；而不是根据转载写成已经全面开放 API，或把官方评测数字理解成第三方复现结果。\n\n## 可以核对的事实\n\n- 字节跳动 Seed 官网（2026 年 11 月 30 日）：https://research.doubao.com/zh/seedaudio1_5\n- 每经网（2026-12-01 06:30:10）：https://www.nbd.com.cn/articles/2026-11-30/4663473.html\n"
+    }
+  ]
+}
