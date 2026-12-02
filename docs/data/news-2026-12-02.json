@@ -1,0 +1,221 @@
+{
+  "asOf": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "preview": 10,
+  "empty": false,
+  "emptyMessage": "今日暂无重要资讯，晚间 19:30 起每日更新",
+  "note": "2026-12-02 早报（北京时间）整理：新录入 7 条，按 sortAt 从新到旧排列。7 条为：Anthropic 推出 Claude for Apple Watch（可信度 A）、Amazon 发布开源权重模型 Ergo（可信度 A）、Meta 公布 Muse Charm 售价 299 美元并在美国开始订购（可信度 B）、Google DeepMind 开源 CellGemma（可信度 A）、OpenAI 与 AWS 扩大合作并将 Daybreak 模型放到 Amazon Bedrock（可信度 A）、AWS 推出 Greenlight 预览（可信度 A）、Claude Managed Agents 在 Amazon Bedrock 进入预览（可信度 A）。",
+  "items": [
+    {
+      "id": "anthropic-claude-apple-watch-2026-12-01",
+      "title": "Anthropic 推出 Claude for Apple Watch：可在手表上进行语音对话，官方帮助中心写明适用于所有计划（企业计划默认关闭）",
+      "publishedAt": "2026-12-01",
+      "sortAt": "2026-12-02T07:25:00+08:00",
+      "timeLabel": "2026-12-01",
+      "timePrecision": "date",
+      "timeNote": "Claude 官方帮助中心发布说明将「Claude for Apple Watch」列入 December 1, 2026 条目，并另有《Use Claude for Apple Watch》说明页；两页均只标注日期，未给出精确时刻。TechCrunch 稿标注 Posted 3:25 PM PST · December 1, 2026，即北京时间 2026-12-02 07:25。因官方未给出精确时刻，timeLabel 只写日期。sortAt 取 TechCrunch 标注时刻仅用于排序，不代表官方公布的钟点。",
+      "source": "Anthropic",
+      "confidence": "A",
+      "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
+      "links": [
+        {
+          "label": "官方帮助中心《Use Claude for Apple Watch》",
+          "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
+        },
+        {
+          "label": "Claude 发布说明（December 1, 2026）",
+          "url": "https://support.claude.com/en/articles/12138966-release-notes"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+        }
+      ],
+      "badge": "N",
+      "summary": "Anthropic 官方帮助中心在 12 月 1 日的发布说明中写入 Claude for Apple Watch，用户可在 Apple Watch 上与 Claude 进行语音对话。说明写明该功能适用于所有计划（Free、Pro、Max、Ultra、Team 和 Enterprise）；企业计划在发布时默认关闭，可由所有者打开。",
+      "detail": "## 它是什么\n\n这是 Claude 的官方 Apple Watch 应用，用于在手表上直接进行语音对话，而不是把手机应用镜像到手表上的非官方做法。它不是新的基础模型发布。官方要求使用 watchOS 26 或更高版本的 Apple Watch，以及已安装最新版 Claude for iOS 的配对 iPhone。\n\n## 它做什么\n\n据官方帮助中心可核对的表述：\n\n- 可开始新的语音对话，或继续最近的对话；屏幕会显示 Claude 正在听、思考或说话。\n- 对话中可静音、调节音量、结束对话，或在设置中更改语音、语言、语速或模型。\n- 手表在连接 Wi-Fi 或蜂窝网络时，可以在 iPhone 不在附近的情况下使用。\n- 约每 14 天，手表需要 iPhone 在附近以再次登录；添加新的 Apple Watch 后会收到邮件通知。\n- 当 Claude 需要许可才能使用工具（例如发送消息）时，手表会显示卡片，可选「允许一次」「始终允许」或「拒绝」；定位、日历和提醒只提供「允许一次」和「拒绝」。英文语音模式下，对部分已连接工具可以口头回答 yes 或 no。\n- Claude 可根据 iPhone 上 Settings > Connectors 的选择读取定位、日历和提醒；不能从手表创建或修改日历事件或提醒。定位在 Team 和 Enterprise 计划中不可用。企业计划默认关闭；不适用于 Claude for Intune，也不适用于已启用 HIPAA、使用客户管理加密密钥（CMEK）、为 FERPA 做了配置、关闭了 Chat，或屏蔽了 Claude Mobile 的组织。\n\n## 适合谁\n\n已有配对 iPhone、手表系统满足 watchOS 26 或更高版本，并希望在腕上用语音快速询问 Claude 的个人用户。企业用户需要所有者先打开该功能；受合规控制的组织可能无法使用。\n\n## 为什么值得看\n\n这是把 Claude 语音对话做到可独立联网的手表上的一次官方产品更新。对读者更有用的，是核对其系统要求、计划范围和企业默认关闭等限制，而不是把它理解成所有组织都会自动开通，或理解成一次新模型发布。\n\n## 可以核对的事实\n\n- 官方帮助中心《Use Claude for Apple Watch》：https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch\n- Claude 发布说明（December 1, 2026 条目）：https://support.claude.com/en/articles/12138966-release-notes\n- TechCrunch（标注 3:25 PM PST · December 1, 2026）：https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/\n\n---"
+    },
+    {
+      "id": "amazon-ergo-open-weights-2026-12-02",
+      "title": "Amazon 发布开源权重模型 Ergo：1.1 万亿总参数的混合专家模型，每 token 激活 550 亿，已在 Amazon Bedrock 上线并可在 Hugging Face 下载",
+      "publishedAt": "2026-12-02",
+      "sortAt": "2026-12-02T03:51:51+08:00",
+      "timeLabel": "2026-12-02 03:51",
+      "timePrecision": "datetime",
+      "timeNote": "AWS 官方账号 @awscloud 发帖时间为 2026-12-01T19:51:51Z，即北京时间 2026-12-02 03:51:51；Amazon 新闻账号 @amazonnews 随后于 2026-12-01T19:56:03Z 转发。官方介绍页与 AWS 新闻博客均标注 December 01, 2026 / 01 DEC 2026。官方账号给出了精确时刻，故 timeLabel 写到分钟。",
+      "source": "Amazon",
+      "confidence": "A",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "links": [
+        {
+          "label": "Amazon 官方介绍页",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "label": "AWS 新闻博客",
+          "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+        },
+        {
+          "label": "Bedrock 模型卡",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html"
+        },
+        {
+          "label": "Hugging Face 权重页",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo"
+        },
+        {
+          "label": "AWS 官方账号帖",
+          "url": "https://x.com/awscloud/status/2127853202699661765"
+        }
+      ],
+      "badge": "N",
+      "summary": "Amazon Frontier Model Research 于 12 月 1 日（北京时间 12 月 2 日 03:51 由 AWS 官方账号公布）介绍 Amazon Ergo，定位为面向软件工程和智能体工作流的开源权重模型。官方模型卡写明它是总参数 1.1 万亿的混合专家（MoE）Transformer，每个 token 激活 550 亿参数，上下文窗口为 1M tokens，最大输出 128K tokens。AWS 新闻博客写明该模型已在 Amazon Bedrock 正式可用（generally available）；权重可在 Hugging Face 下载。",
+      "detail": "## 它是什么\n\n这是 Amazon 发布的开源权重通用模型，不是封闭 API 的一次性演示。官方介绍页把它写成面向真实工作的智能体推理模型，强调可在自有硬件上运行，或用自有数据做定制。Bedrock 模型卡给出的模型标识为 Amazon Ergo-1.0，发布日期为 December 1, 2026，知识截止为 2026 年 5 月。它采用 Amazon Ergo Open-Weights License。\n\n## 它做什么\n\n据官方介绍页、AWS 新闻博客和 Bedrock 模型卡可核对的表述：\n\n- 架构与规格：1.1 万亿总参数的混合专家 Transformer，每 token 激活 550 亿参数；上下文 1M tokens，最大输出 128K tokens。\n- 在 Amazon Bedrock 上，官方写明输出速度超过每秒 400 个 token，按需定价为每百万输入 token 1.00 美元、每百万输出 token 3.00 美元（Global CRIS 标准档；文档另列出缓存读写价格，以及略高的 US CRIS 价格）。AWS 新闻博客和产品页还写明 Turbo 模式可达每秒 2,200 个输出 token，目前为限量预览，定价稍后公布。\n- Bedrock 上启用零数据留存（Zero Data Retention）和零操作员访问（Zero Operator Access）；输入输出模态为文本。模型卡写明不支持区域内推理（In-Region），可通过美国地理跨区域和全球跨区域推理配置使用，模型 ID 包括 `amazon.ergo-1.0`。\n- 权重在 Hugging Face 的 Amazon-FMR/Ergo 提供，并有 MXFP4、MXFP8 和 BF16 等变体。官方介绍页写明许可免费，可以运行、微调、修改和再分发，并用于商业产品，但须遵守可接受使用政策。许可证还规定：若将模型作为面向第三方的推理或微调服务（Model as a Service）提供，且许可方及其关联公司在任意连续 12 个月内总收入超过 2,000 万美元，须另行与 Amazon 签订书面协议；该条不适用于内部使用、研究，或把模型作为自身产品功能组件、而非对外模型服务的情形。\n- 评测方面，官方介绍页给出一组由 Amazon 自行或标注为独立公开榜单的分数，例如 DeepSWE pass@1 为 74.2、AutomationBench-AA 为 70.0（标注为独立公开榜单）、Terminal-Bench Science 0.1 pass@1 为 21.3。AWS 产品页写明，在其报告的七项编码基准上，Ergo 在美国开源权重模型中均排第一；在其比较的全部开源权重模型中，七项里有四项排第一。AWS 新闻博客称，在未进入训练的内部留出集上，Ergo 完成任务的速度比 Kimi K3.1 Pro 快 50%、成本低 10%；与 Opus 5.5 相比，完成任务的速度为 3.5 倍、成本为十分之一。上述对比均为 Amazon 自行公布，读者应以官方表格和脚注为准，不把它们写成第三方已经全面复现的结论。\n- 模型卡写明可与 Claude Code（需 LiteLLM 代理）、Codex、Kiro 和 OpenCode 等编程工具配合使用。AWS 新闻博客还提到，可用 Amazon SageMaker AI 做定制。\n\n## 适合谁\n\n需要在云上或自有硬件上运行编码与智能体任务，并希望控制权重和数据去向的开发者与企业团队。普通聊天用户不会因此自动获得一个新的消费级应用。若计划把它作为对外的模型推理或微调服务、且规模达到许可证规定的收入门槛，需要另签协议。\n\n## 为什么值得看\n\n这是亚马逊把一个面向编码和智能体、并同时提供 Bedrock 托管与可下载权重的大模型正式公开的一次发布。对读者更有用的，是记住可核对的规格（1.1T / 55B 激活、1M 上下文）、Bedrock 价格与速度，以及开源权重许可证中关于对外模型服务的限制，而不是把官方自测排名写成已经没有争议的「最强开源模型」。\n\n## 可以核对的事实\n\n- Amazon 官方介绍页（December 01, 2026）：https://www.aboutamazon.com/amazon-ergo\n- AWS 新闻博客（01 DEC 2026）：https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/\n- Bedrock 模型卡：https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html\n- 许可证文本：https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-license.html\n- Hugging Face：https://huggingface.co/Amazon-FMR/Ergo\n- AWS 官方账号帖（2026-12-01T19:51:51Z）：https://x.com/awscloud/status/2127853202699661765\n\n---"
+    },
+    {
+      "id": "meta-muse-charm-price-2026-12-01",
+      "title": "Meta 公布 Muse Charm 售价 299 美元，并开始在美国接受订购，附带 12 个月 Verizon 5G 服务",
+      "publishedAt": "2026-12-01",
+      "sortAt": "2026-12-02T01:42:00+08:00",
+      "timeLabel": "2026-12-01",
+      "timePrecision": "date",
+      "timeNote": "Meta 官方产品页展示售价 299 美元及订购说明，但页面未给出精确公布时刻。CNBC 稿标注 Published Tue, Dec 1 2026 12:42 PM EST，即北京时间 2026-12-02 01:42，并写明 Meta 于周二公布售价。因官方未给出精确时刻，timeLabel 只写日期。sortAt 取 CNBC 标注时刻仅用于排序，不代表官方公布的钟点。",
+      "source": "Meta",
+      "confidence": "B",
+      "url": "https://www.meta.com/muse-charm/",
+      "links": [
+        {
+          "label": "Meta 官方产品页",
+          "url": "https://www.meta.com/muse-charm/"
+        },
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
+        }
+      ],
+      "badge": "N",
+      "summary": "Meta 官方产品页现已列出 Muse Charm 售价 299 美元。该设备是为个人 AI 代理 Muse 制作的硬件，产品页写明仅在美国销售、须年满 18 岁，并包含 12 个月由 Verizon 提供的蜂窝服务（条款适用）。CNBC 报道称，公司于 12 月 1 日公布这一售价，并可通过 Muse 应用和网站订购。",
+      "detail": "## 它是什么\n\nMuse Charm 是 Meta 为 Muse 推出的可随身携带设备，不是新的基础模型。官方产品页把它写成可放入口袋或挂在钥匙链上、用语音与 Muse 交互的设备，具有语音控制、触屏、指纹传感器、Wi-Fi、蓝牙和 5G，以及最长约 24 小时的电池续航。CNBC 指出，该硬件已在 2026 年 9 月的 Connect 大会上由 Mark Zuckerberg 介绍，当时公司曾表示希望赶上假日季发货；本条只覆盖此次定价与订购信息。\n\n## 它做什么\n\n据 Meta 官方产品页可核对的表述：\n\n- 按一下即可呼叫 Muse，用于任务协助和记笔记；Muse 可在后台做研究、跟踪价格和安排日程。\n- 用户可选择名称、外观和声音；用指纹解锁，并控制应用访问、批准支出或发帖，以及查看活动记录。\n- 内置连接包括 Wi-Fi、蓝牙，以及 12 个月免费的 Verizon 5G 蜂窝服务（条款适用）；官方写明最长约 24 小时续航。\n- 仅限美国、须年满 18 岁。\n\nCNBC 还报道了官方页面未全部展开的硬件细节，包括正面 500 万像素和背面 900 万像素摄像头、约 2 英寸 OLED 屏幕，以及麦克风与扬声器；并引述 Meta 的说明：用户可主动打开麦克风和摄像头，它们不会始终开启，也不会主动录制。上述硬件细节以媒体报道为主，如与日后官方规格页不一致，应以官方为准。\n\n## 适合谁\n\n在美国、已使用或计划使用 Muse，并愿意额外购买专用硬件的用户。中国及其他地区目前无法按官方页面所述直接购买。已经可以在手机或智能眼镜上使用 Muse 的人，需要自行判断是否值得再买一块设备。\n\n## 为什么值得看\n\n这是 Meta 把 9 月展示的 AI 硬件推进到公开标价和订购的一步。对读者更有用的，是记住「美国售价 299 美元 + 12 个月 Verizon 5G + 仅限美国」，以及这不是今天才首次公开该产品，而不是把媒体报道中的摄像头规格都写成已经出现在官方规格表上的最终数据。\n\n## 可以核对的事实\n\n- Meta 官方产品页（含 299 美元售价与订购说明）：https://www.meta.com/muse-charm/\n- CNBC（Published Tue, Dec 1 2026 12:42 PM EST）：https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html\n\n---"
+    },
+    {
+      "id": "google-deepmind-cellgemma-2026-12-02",
+      "title": "Google DeepMind 开源 CellGemma：基于 Gemma 4 E4B 的细胞响应预测模型，用于在进入湿实验前虚拟筛选候选疗法",
+      "publishedAt": "2026-12-02",
+      "sortAt": "2026-12-02T01:01:57+08:00",
+      "timeLabel": "2026-12-02 01:01",
+      "timePrecision": "datetime",
+      "timeNote": "Google DeepMind 官方账号 @GoogleDeepMind 发帖时间为 2026-12-01T17:01:57Z，即北京时间 2026-12-02 01:01:57；@GoogleAI 同时段发帖，@Google 主账号于 2026-12-01T17:03:30Z、@googlegemma 于 2026-12-01T17:03 至 17:05 左右同步介绍。Google 官方博客标注日期为 Dec 01, 2026。官方账号给出了精确时刻，故 timeLabel 写到分钟。",
+      "source": "Google DeepMind",
+      "confidence": "A",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "links": [
+        {
+          "label": "Google 官方博客",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+        },
+        {
+          "label": "DeepMind 产品页",
+          "url": "https://deepmind.google/models/gemma/cellgemma/"
+        },
+        {
+          "label": "Hugging Face 权重页",
+          "url": "https://huggingface.co/google/cellgemma-e4b"
+        },
+        {
+          "label": "Google DeepMind 官方账号帖",
+          "url": "https://x.com/GoogleDeepMind/status/2127810443485851867"
+        }
+      ],
+      "badge": "N",
+      "summary": "Google DeepMind 于北京时间 12 月 2 日 01:01 通过官方账号宣布开源 CellGemma。官方博客写明，这是基于 Gemma 4 E4B 架构的开放基础模型，用于预测人体细胞对候选治疗的反应，帮助研究人员在进入湿实验之前虚拟筛选大量药物和基因靶点。模型以 Apache 2.0 许可发布，可在 Hugging Face、Google Colab 和 Google AI Studio 使用。",
+      "detail": "## 它是什么\n\n这是面向生物医学研究的开放模型，不是面向普通用户的聊天模型，也不是已经获批的临床诊疗工具。官方博客把它称为下一代开放基础模型，用于预测细胞对候选治疗的响应。它基于 Gemma 4 E4B，官方强调体积较小，可在单张现代工作站 GPU 上运行大规模虚拟筛选。\n\n## 它做什么\n\n据 Google 官方博客可核对的表述：\n\n- 训练数据超过 5.64 亿个细胞状态，可预测细胞对四类干预的反应：小分子药物、细胞因子、CRISPR 基因扰动，以及来自患者肿瘤数据集的真实治疗；也可对基因变化的组合建模。\n- 为近 20,000 个人类基因设置了专用 token，把细胞表示为由其活跃基因组成的「cell sentence」，并结合药物分子结构或基因/细胞因子的蛋白质网络等生物学上下文。\n- 官方称，其体积约为去年 270 亿参数模型的六分之一，捕获的「真实生物学信号」比简单统计平均值高出近 50%；并写明它是该研究中唯一在全部 32 项、用于衡量基因表达变化预测准确性的基准评估上超过群体平均值的模型。\n- 与学术合作者一起，团队用 CellGemma 做了超过 100 万次虚拟模拟，覆盖近 20,000 个人类基因的全基因组筛选和 15,000 种药物的化学筛选，寻找提高肿瘤抗原 GPNMB 表达的候选方案。官方写明，在 GPNMB 低表达或检测不到的甲状腺癌细胞系中，若干被优先排序的药物提高了 GPNMB 蛋白表达；在与靶向 GPNMB 的人类 CAR T 细胞共培养前用这些药物预处理，可清除肿瘤细胞，而单独使用 CAR T 细胞则不能。这是实验室概念验证，不是已经完成的临床试验结论。\n- 以 Apache 2.0 许可开放；官方提供预印本文《Predicting Transcriptional Responses to Diverse Perturbations with CellGemma》，并开放 Hugging Face 权重，以及 Google Colab 与 Google AI Studio 入口。官方还设置了研究合作意向表。\n\n## 适合谁\n\n从事肿瘤学、细胞扰动和药物筛选的学术与产业研究人员。普通用户和临床医生不应把它当成可以指导当前治疗决策的产品；官方把它放在研究与发现的语境中。\n\n## 为什么值得看\n\n这是把开放小模型用到细胞响应预测、并给出可核对实验室验证例子的一次发布。对读者更有用的，是区分「虚拟筛选 + 体外概念验证」和「已经可用于临床」，以及记住开放许可和可下载权重，而不是把官方基准表述理解成已经取代全部现有生物模型。\n\n## 可以核对的事实\n\n- Google 官方博客（Dec 01, 2026）：https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/\n- DeepMind 产品页：https://deepmind.google/models/gemma/cellgemma/\n- Hugging Face：https://huggingface.co/google/cellgemma-e4b\n- Google DeepMind 官方账号帖（2026-12-01T17:01:57Z）：https://x.com/GoogleDeepMind/status/2127810443485851867\n\n---"
+    },
+    {
+      "id": "anthropic-claude-managed-agents-bedrock-2026-12-01",
+      "title": "Anthropic 与 AWS 宣布 Claude Managed Agents 在 Amazon Bedrock 进入预览：由 AWS 运营，可用 IAM 控制访问",
+      "publishedAt": "2026-12-01",
+      "sortAt": "2026-12-02T00:00:00+08:00",
+      "timeLabel": "2026-12-01",
+      "timePrecision": "date",
+      "timeNote": "AWS What's New 标注 Posted on: Dec 1, 2026；Claude 平台发布说明在 December 1, 2026 条目中写入「We've launched Claude Managed Agents in beta on Amazon Bedrock」。两处均只标注日期，未给出精确时刻。因官方未给出精确时刻，timeLabel 只写日期。sortAt 取 2026-12-02T00:00:00+08:00 仅用于排序，不代表官方公布的钟点。",
+      "source": "Anthropic",
+      "confidence": "A",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+      "links": [
+        {
+          "label": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/"
+        },
+        {
+          "label": "Claude 平台发布说明",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+          "label": "Claude Managed Agents 概述",
+          "url": "https://platform.claude.com/docs/en/managed-agents/overview"
+        }
+      ],
+      "badge": "N",
+      "summary": "AWS 于 12 月 1 日宣布，Claude Managed Agents for Amazon Bedrock 进入预览。这是由 AWS 运营的托管服务，用于在客户已有的 AWS 环境中运行长期、多步骤的 Claude 智能体。Anthropic 平台发布说明同期确认，已在 Amazon Bedrock 上以 beta 形式推出 Claude Managed Agents，由 AWS 运营和计费，并用 AWS IAM 控制访问。",
+      "detail": "## 它是什么\n\n这是 Claude Managed Agents 在 Amazon Bedrock 上的预览上架，不是一次新的 Claude 基础模型发布。Anthropic 文档显示，Claude Managed Agents 作为一种托管智能体运行时此前已在 Anthropic 自己的平台上以 beta 提供；本条覆盖的是它在 Bedrock 上的推出。AWS 更新说明写明，服务由 AWS 运营，Anthropic 负责构建并针对 Claude 做了调优；智能体的工具和代码在客户自己的 AWS 账户中运行，输入输出数据留在 AWS 内。\n\n## 它做什么\n\n据 AWS What's New 可核对的表述：\n\n- 可构建长期运行的自主 Claude 智能体，进行规划、编写和运行代码、调用工具，并完成多步骤任务。\n- 数据静态加密；使用 AWS IAM 控制对每个智能体和会话的访问，并用 AWS CloudTrail 与 Amazon CloudWatch 做审计和追踪。\n- 该预览在北美、南美、欧洲和亚太的 14 个 AWS 区域提供。\n- Claude Managed Agents 本身不另行收费，用户只需支付智能体所使用的 Claude 模型和 AWS 资源费用。它是由 Anthropic 提供的第三方内容，使用条款与在 Bedrock 上使用 Anthropic 模型的条款相同。\n- 入口为 Amazon Bedrock 控制台或 Anthropic SDK。\n\n## 适合谁\n\n已经在 AWS 中使用 Claude、并希望在自己的账户和 IAM 体系里运行长期智能体任务的团队，例如遗留系统现代化、安全事件处置、研究实验或审计取证。尚未使用 AWS 的个人开发者，仍应查看 Anthropic 自有平台上的 Managed Agents 说明，而不要把本条理解成所有 Claude 用户都自动开通了这项 Bedrock 服务。\n\n## 为什么值得看\n\n它把 Claude 的托管智能体运行时放到了 AWS 的身份、审计和计费体系里。对读者更有用的，是记住「Bedrock 预览 + 工具在客户账户中运行 + 无额外托管费、仍支付模型和资源费用」，而不是把它写成今天才第一次出现 Claude Managed Agents 这个产品。\n\n## 可以核对的事实\n\n- AWS What's New（Posted on: Dec 1, 2026）：https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/\n- Claude 平台发布说明（December 1, 2026 条目）：https://platform.claude.com/docs/en/release-notes/overview\n- Claude Managed Agents 概述：https://platform.claude.com/docs/en/managed-agents/overview"
+    },
+    {
+      "id": "aws-greenlight-preview-2026-12-01",
+      "title": "AWS 推出 Greenlight 预览：用自动推理在智能体外部强制执行已批准规则，避免逐步人工审批",
+      "publishedAt": "2026-12-01",
+      "sortAt": "2026-12-02T00:00:00+08:00",
+      "timeLabel": "2026-12-01",
+      "timePrecision": "date",
+      "timeNote": "AWS What's New 标注 Posted on: Dec 1, 2026；aboutamazon.com 新闻稿标注 Published: December 01, 2026；AWS 新闻博客《AWS builds for more ambitious agents》同日介绍。官方页面只标注日期，未给出精确时刻。因官方未给出精确时刻，timeLabel 只写日期。sortAt 取 2026-12-02T00:00:00+08:00 仅用于排序，不代表官方公布的钟点。",
+      "source": "AWS",
+      "confidence": "A",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+      "links": [
+        {
+          "label": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/"
+        },
+        {
+          "label": "AWS 产品页",
+          "url": "https://aws.amazon.com/greenlight/"
+        },
+        {
+          "label": "aboutamazon.com 新闻稿",
+          "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents"
+        },
+        {
+          "label": "AWS 新闻博客",
+          "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+        }
+      ],
+      "badge": "N",
+      "summary": "AWS 于 12 月 1 日宣布 AWS Greenlight 进入预览。这是一项自动推理（automated reasoning）服务，用于给智能体起草、核验并在智能体外部强制执行规则，使组织在不必人工批准每一步的情况下，把更复杂的工作交给智能体。官方更新说明写明，它目前可作为 Kiro 的 power、以及 Claude Code 和 Codex 的插件使用，并把策略部署到 Amazon Bedrock AgentCore Gateway 和 Strands Box。",
+      "detail": "## 它是什么\n\n这是面向智能体治理的云服务预览，不是新的通用大模型。AWS 产品页写明：Greenlight 先以默认拒绝的方式启动智能体，未批准的工具和网络目的地不可访问；再从规程、安全标准、AWS Context graphs 和既有工具调用中找到相关规则，起草策略并用自动推理检查冲突和越权路径；用户批准后，在智能体的运行环境之外做确定性检查，违规的工具调用会在执行前被阻止。\n\n## 它做什么\n\n据 AWS What's New 和产品页可核对的表述：\n\n- 规则来源包括规章制度、流程，以及从智能体轨迹中推断出、但未被写下来的规则；官方还写明会为智能体提供只包含用户批准的工具和网络访问的安全默认设置。\n- 自动推理用于发现规则中的缺口和冲突，包括可能导致意外操作的权限组合。已批准规则在智能体外部强制执行，对每个动作做确定性检查。\n- 随着智能体增加工具和数据，Greenlight 可根据最新轨迹提议更新后的规则，供用户比较和批准。\n- 预览可用区域为：美国东部（弗吉尼亚北部）、美国东部（俄亥俄）、美国西部（俄勒冈）、欧洲（法兰克福）、欧洲（爱尔兰）、欧洲（斯德哥尔摩）和亚太（悉尼）。\n- AWS 同日的新闻博客还提到与智能体相关的其他能力，包括 Amazon Bedrock Gateway 限量预览、面向智能体的 AWS IAM，以及在受支持的 Anthropic 或 OpenAI 模型族内按复杂度做智能路由。这些是同一篇博客中的并列更新，本报以 Greenlight 作为本条的核心产品，不把其余条目都写成单独的今日头条。\n\n## 适合谁\n\n已经在 AWS 上运行或准备运行智能体，并需要把退款、权限和网络访问等规则写成可强制执行策略的平台与安全团队。普通个人开发者如果只用聊天界面，不会直接用到这项预览。\n\n## 为什么值得看\n\n它把 AWS 长期用于 IAM、VPC 等系统的自动推理，应用到智能体的运行时控制上。对读者更有用的，是记住「规则在智能体外部强制执行 + 仍须人工批准规则本身 + 目前为预览」，而不是把营销表述理解成智能体已经在数学上不可能出错。\n\n## 可以核对的事实\n\n- AWS What's New（Posted on: Dec 1, 2026）：https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/\n- AWS 产品页：https://aws.amazon.com/greenlight/\n- aboutamazon.com 新闻稿（December 01, 2026）：https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents\n- AWS 新闻博客：https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/\n\n---"
+    },
+    {
+      "id": "openai-aws-daybreak-bedrock-2026-12-01",
+      "title": "OpenAI 与 AWS 在 re:Invent 扩大合作：Daybreak 网络防御模型登上 Amazon Bedrock，并向符合条件的客户提供额度与联合驻场工程",
+      "publishedAt": "2026-12-01",
+      "sortAt": "2026-12-02T00:00:00+08:00",
+      "timeLabel": "2026-12-01",
+      "timePrecision": "date",
+      "timeNote": "OpenAI 官网文章标注日期为 December 1, 2026，标题为「OpenAI and AWS expand partnership at re:Invent」；AWS What's New 同步写明 Posted on: Dec 1, 2026。两页均只标注日期，未给出精确时刻。因官方未给出精确时刻，timeLabel 只写日期。检索表明该公告出现在 12 月 1 日 re:Invent 周期、晚于昨日晚报截稿；sortAt 取 2026-12-02T00:00:00+08:00 仅用于把它排在已有精确时刻的今日条目之前、昨日晚报条目之后，不代表官方公布的钟点。",
+      "source": "OpenAI",
+      "confidence": "A",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "links": [
+        {
+          "label": "OpenAI 官网文章",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+        },
+        {
+          "label": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/"
+        }
+      ],
+      "badge": "N",
+      "summary": "OpenAI 于 12 月 1 日发表文章，宣布在 AWS re:Invent 上扩大与 AWS 的合作：符合条件的客户可在 Amazon Bedrock 上使用 Daybreak 网络防御模型，并提供额度以及在客户环境中联合派驻工程师。AWS 同日的更新说明写明，Daybreak Red 的 GPT-6 Cyber，以及 Daybreak Blue 的 GPT-6 Sol 和 GPT-6 Luna，即日起向符合条件的客户开放。",
+      "detail": "## 它是什么\n\n这是 OpenAI 与 AWS 的一次企业合作与产品上架公告，不是新的消费级 ChatGPT 功能，也不是向所有开发者默认开放的模型。Daybreak 是 OpenAI 面向网络防御的计划。OpenAI 文章还提到，Amazon Bedrock Managed Agents for OpenAI 已进入公开预览，以及双方将联合提供驻场工程（forward deployed engineering）。\n\n## 它做什么\n\n据 OpenAI 官网文章和 AWS What's New 可核对的表述：\n\n- 符合条件的 AWS 客户现在可以通过 Daybreak Red 使用 GPT-6 Cyber，通过 Daybreak Blue 使用 GPT-6 Sol 和 GPT-6 Luna，用于发现可利用的应用缺陷并测试防御。OpenAI 写明 GPT-6.2 Cyber 即将登陆 Bedrock。\n- AWS 更新说明写明：Daybreak Blue 面向大多数安全团队的防御工作流，包括漏洞发现、安全代码审查、恶意软件分析和补丁验证；Daybreak Red 的 GPT-6 Cyber 是 GPT-6 Astra 的专用变体，面向更高级的授权任务。AWS 给出的评测是：GPT-6 Cyber 在 ExploitGym 上为 48.5%，相对 GPT-5.6 Cyber 的 32.1% 提高 51%（相对提升）。这些模型在 Bedrock 推理引擎上运行，并在芯片推理时强制执行零操作员访问（ZOA）。GPT-6 Cyber 还支持预览中的 Private Safety Processing（PSP）：Amazon Bedrock 为自动安全审查保留的输入输出，可留在客户自己的 S3 桶中并用客户的 KMS 密钥加密。\n- OpenAI 写明，将向基本服务行业中符合条件的 AWS 客户提供合计最高 2,500 万美元、由 OpenAI 出资的 AWS 额度；每位符合条件的客户可获得 50,000 美元，用于 Bedrock 上符合条件的 Daybreak 模型，额度于 2027 年 3 月 31 日到期。\n- OpenAI 还写明，将把 AWS Continuum 的代码漏洞发现与 Daybreak 连接，帮助判断哪些漏洞应优先处理，并在发布前测试修复；文章引用了 JPMorgan Chase、Robinhood 和 Notion 的安全负责人评论。\n- 双方推出联合工程计划：OpenAI 称，AWS 与 OpenAI 是首家共同派驻、在客户自有环境中交付驻场工程的云厂商与 AI 实验室组合；AWS、OpenAI 和 OpenAI Deployment Company 的驻场工程师将在客户的 AWS 环境中工作。\n- 使用这些模型需要先加入 OpenAI 的 Daybreak 访问，再通过 AWS 账户团队申请；并非 Bedrock 上的默认公开端点。\n\n## 适合谁\n\n已经或计划在 AWS 上做企业安全、红队和漏洞修复，并能够通过 Daybreak 资格审查的团队。普通 ChatGPT 用户不会因此直接在聊天界面里看到一个新的「Cyber 模型」开关。\n\n## 为什么值得看\n\n它把 OpenAI 的网络防御模型放到了 AWS 的企业环境里，并附带额度和驻场支持。对读者更有用的，是记住「须申请 Daybreak 访问 + 仅限符合条件的客户」，以及官方写明的额度到期日，而不是把 ExploitGym 分数理解成已经覆盖全部真实攻防场景。\n\n## 可以核对的事实\n\n- OpenAI 官网文章（December 1, 2026）：https://openai.com/index/openai-aws-reinvent-2026/\n- AWS What's New（Posted on: Dec 1, 2026）：https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/\n\n---"
+    }
+  ]
+}
