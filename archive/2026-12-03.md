@@ -96,7 +96,7 @@
 - 可达性：需海外账号 / 地区受限（运营方为美国特拉华注册公司；官方有繁中公告；大陆网络与登录可达性未知，以实际注册为准）
 
 #### OpenKodo · DeepSeek V4.1 Flash Eco 免费至今日 23:59（曼谷时间）（2026-12-03 20:30 新增，官方活动页已核实）
-- 内容：OpenKodo 限时免费最后一天：DeepSeek V4.1 Flash Eco 自 11 月 26 日起对所有 OpenKodo 账号免费，Go / Pro 订阅用户不限量；免费调用不扣套餐额度、不影响原有套餐余量。官方活动页：https://openkodo.dev/free
+- 内容：OpenKodo 限时免费最后一天：DeepSeek V4.1 Flash Eco 自 11 月 26 日起免费；官方活动页主文案写 Go / Pro 订阅用户免费，同页补充说明写所有账号免费、无需订阅，两处口径不一致，Go / Pro 不限量是双方一致的；免费调用不扣套餐额度、不影响原有套餐余量。官方活动页：https://openkodo.dev/free
 - 额度：免费调用 DeepSeek V4.1 Flash Eco；Go / Pro 用户公平使用上限为每 5 小时 500 次请求或 1000 万 Token；其他账号的限额官方页未单独写，以控制台为准
 - 截止：免费至 2026-12-03 23:59（曼谷时间，北京时间 2026-12-04 00:59），过期不补
 - 可达性：需海外账号（OpenKodo 为海外编码工具，大陆可达性未知；本次免费不对所有账号设订阅门槛，无需为此订阅）
@@ -383,16 +383,16 @@
 - 截止：2026-11-13 00:00 至 2026-12-07 00:00（北京时间）
 
 #### 字节 TRAE 中国版 · 匿名模型 Kuka-T 限免两周（2026-12-03 20:30 新增，官方已核实）
-- 内容：TRAE 中国版独家上线匿名模型 Kuka-T：12 月 3 日 12:00 至 12 月 17 日 12:00，在 TRAE 中使用 Kuka-T 完成的任务，所耗 Token 全由 TRAE 宝买单；全体用户可用，在 TRAE 中国版内选中 Kuka-T 即可体验。官方社区帖：https://forum.trae.cn/t/topic/608213
-- 额度：活动期内在限额内免费体验 Kuka-T；当日额度用完后当天无法继续使用该模型，次日 0 点恢复；每日限额的具体数值官方帖未写，以客户端内显示为准
+- 内容：TRAE 中国版独家上线匿名模型 Kuka-T：12 月 3 日 12:00 至 12 月 17 日 12:00，在 TRAE 中使用 Kuka-T 完成的任务，所耗 Token 全由 TRAE 宝买单；官方文档写明面向个人版全体用户开放，不区分新老用户、注册时间或是否付费，企业版不上线该模型、也不参与本次活动；在 TRAE 中国版内选中 Kuka-T 即可体验。官方文档：https://docs.trae.cn/ide_kuka-t-model-two-week-free-trial ；官方社区帖：https://forum.trae.cn/t/topic/608213
+- 额度：活动期内在每日限额内免费体验 Kuka-T，实际扣除 0 积分、不消耗套餐计费额度；每日使用次数有限、具体次数官方未公布，同一账号在不同设备、不同会话中共用每日次数；当日额度用完后当天无法继续使用该模型，次日 0 点恢复；付费仅影响排队优先级，不增加每日次数
 - 截止：2026-12-03 12:00 至 2026-12-17 12:00（北京时间）
-- 可达性：能直接领（国内产品，全体用户；须在 TRAE 中国版内使用）
+- 可达性：能直接领（国内产品，仅限个人版，全体个人用户；企业版不参加；须在 TRAE 中国版内使用）
 
-#### Pika · Fish Audio S3 Pro 语音合成免费至 12-31（2026-12-03 20:30 新增，多源交叉、官方未核实）
-- 内容：Pika 站内 Fish Audio 新款文本转语音模型 S3 Pro 免费使用至 2026-12-31：90+ 语言，语气与节奏可精细控制；注册登录 Pika 账号后在站内调用。官方 Pika 帖文未直接读到原文，以下依据两家独立资讯站同口径转述，官方页核实后去掉未核实标注。来源：https://saibodan.com/episodes/deals-2026-12-03 ；https://www.theaifield.com/p/chatgpt-dots-plus-plan
-- 额度：站内调用 S3 Pro 语音合成免费；官方帖未写每账号次数或额度上限，也未写是否需订阅或绑卡；Pika 定价页 Free 档文案称全模型可用、按 credits 消耗，实际消耗以账号内显示为准
-- 截止：2026-12-31（官方帖原文“free on Pika until Dec 31”）
-- 可达性：能直接领（注册 Pika 账号后在站内使用；大陆网络可达性以实际为准）
+#### Pika · Fish Audio S3 Pro 语音合成免费至 12-31（2026-12-03 20:30 新增，官方已核实）
+- 内容：Pika API 官方模型页与定价页页首均写：Fish Audio 新款文本转语音模型 S3 Pro 在 Pika 上免费至 2026 年 12 月 31 日（90+ 语言，语气与节奏可精细控制）；调用需 Pika API Key。注意：同一定价页的价目表仍列出默认价 $0.015 / 1K bytes，与页首免费口径冲突，是否实际按 $0 计费以控制台实际扣费为准。官方模型页：https://dev.pika.art/models/fish-audio/s3-pro/text-to-speech ；定价页：https://dev.pika.art/models/fish-audio/s3-pro/text-to-speech/pricing
+- 额度：官方页首写站内调用 S3 Pro 免费；官方未写每账号次数或额度上限，也未写是否需订阅或绑卡；与 Vercel AI Gateway 上的同模型免费通道是不同入口，不要混用
+- 截止：2026-12-31（官方页原文“Free on Pika through December 31, 2026”，未写精确时刻与时区）
+- 可达性：能直接领（注册 Pika 账号后调用；英文 API 产品，大陆网络可达性以实际为准）
 
 #### 阿里云云工开物 · 高校学生每年 300 元无门槛券（2026-12-03 20:30 新增，多源交叉、官方未核实）
 - 内容：阿里云高校用云支持计划“云工开物”：通过学生认证的中国高校在校生（专科、本科、硕士、博士、在职研究生），在学生认证期间每人每年可领一张 300 元无门槛优惠券，可抵阿里云公共云产品（含百炼等 AI 产品，以用券专区与结算页为准）；教师另享全量产品 5 折（属付费折扣，不单列）。官方计划页：https://university.aliyun.com ；阿里云开发者社区规则梳理：https://developer.aliyun.com/article/1792547
@@ -1098,20 +1098,20 @@
 - 截止：整个 12 月免费（官方未写精确时刻与时区，按 12 月结束理解，精确日末以官方后续说明或控制台为准）
 - 可达性：需海外账号（美元计价的英文产品；大陆网络可达性未知，以实际注册 / 调用为准）
 
-#### Perplexity Orchestrator API · DeepSeek V4.1 Flash / GLM-5.3 Flash 限时 $0 至 12-15（2026-12-03 20:30 新增，多源交叉、官方未核实）
-- 内容：Perplexity Orchestrator API（统一路由 API）中 `perplexity/deepseek-v4.1-flash` 与 `perplexity/glm-5.3-flash` 按 $0 计费至 2026-12-15；两家独立追踪站同口径转述 Perplexity 官方更新日志原文，官方日志页本次未直接读到，官方页核实后去掉未核实标注。来源：https://ailimitwatch.com/entries/2026-11-28-perplexity-perplexity-search-context-time-machine-tier-limits/ ；https://jls42.org/en/news/societe/perplexity/
-- 额度：两模型输入、输出均 $0；每组织每模型限流 100 万 Token/分钟、500 万 Token/小时；须有 Perplexity API 账号（免费调用本身不扣费）；Tier 0 即可调用
-- 截止：免费至 2026-12-15（官方更新日志口径；未写精确时刻与时区）
+#### Perplexity Orchestrator API · DeepSeek V4.1 Flash / GLM-5.3 Flash 限时 $0 至 12-15（2026-12-03 20:30 新增，官方已核实）
+- 内容：Perplexity Orchestrator API（统一路由 API）中 `perplexity/deepseek-v4.1-flash` 与 `perplexity/glm-5.3-flash` 按 $0 计费至 2026-12-15；官方 Changelog 与 Orchestrator 模型定价页口径一致。官方定价页：https://docs.perplexity.ai/docs/orchestrator/models ；官方 Changelog：https://docs.perplexity.ai/docs/resources/changelog
+- 额度：两模型输入、缓存输入、输出均 $0；每组织每模型限流 100 万 Token/分钟、500 万 Token/小时，超限返回 429 且不计费；两模型均为 Usage Tier 0；重要限制：注册赠金不能单独解锁 Orchestrator API，须向账户添加自行购买的 API credits 才能使用
+- 截止：$0 费率至 2026-12-15 之后结束（官方写 rates apply through December 15, 2026，未写精确时刻与时区）；结束后 glm-5.3-flash 恢复为输入 $0.15 / 输出 $0.50 / 缓存读取 $0.03（每百万 Token）
 - 限制：需海外账号（Perplexity API）；大陆可达性未知
 
-#### SubQ Savant · 新用户 $15 免费额度（前 10,000 名）（2026-12-03 20:30 新增，多源交叉、官方未核实）
-- 内容：Subquadratic 12 月 2 日发布的超长上下文推理模型 SubQ Savant 1.4（单请求最长 400 万 Token）：前 10,000 名注册用户得 $15 免费额度；注册后在控制台创建 API Key、经 OpenAI 兼容接口（api.subq.ai/v1）调用 `subq-savant-1.4`。官方 FAQ 只写促销额度可能按发放时条款过期，未见 $15 与前 10,000 名原文，以下依据创始人发帖与多家独立资讯站同口径转述，官方页核实后去掉未核实标注。官方站：https://subq.ai/ ；官方 FAQ：https://docs.subq.ai/using-the-api/savant-faq/
+#### SubQ Savant · 新用户 $15 免费额度（前 10,000 名）（2026-12-03 20:30 新增，官方已核实）
+- 内容：Subquadratic 12 月 2 日发布的超长上下文推理模型 SubQ Savant 1.4（单请求最长 400 万 Token）：公司创始人 Alexander Whedon 在官方账号发帖写明，前 10,000 名注册者可获 $15 免费 Token（按官方换算约 1.5 亿输入或 3000 万输出 Token）；注册后在控制台创建 API Key、经 OpenAI 兼容接口（api.subq.ai/v1）调用 `subq-savant-1.4`（或别名 `subq-savant-latest`）。官方 FAQ 只写促销额度可能按发放时条款过期。官方发布帖：https://x.com/alex_whedon/status/2128158992551587996 （北京时间 2026-12-03 00:06）；官方站：https://subq.ai/ ；官方 FAQ：https://docs.subq.ai/using-the-api/savant-faq/
 - 额度：$15 一次性额度（按官方价约合 1.5 亿输入 Token 或 3000 万输出 Token）；先到先得、仅限前 10,000 名注册；额度有效期以控制台显示为准；按量计费、无订阅，付费价输入 $0.10 / 输出 $0.50 每百万 Token
 - 截止：前 10,000 名领完即止（官方未写活动截止日）；单笔额度有效期以发放时条款为准
 - 限制：需海外账号；大陆可达性未知
 
 #### OpenKodo · DeepSeek V4.1 Flash Eco 免费至 12-03 23:59（曼谷时间）（2026-12-03 20:30 新增，官方活动页已核实）
-- 内容：OpenKodo 限时免费：DeepSeek V4.1 Flash Eco 自 11 月 26 日起对所有 OpenKodo 账号免费，Go / Pro 订阅用户不限量；今日为最后一天。官方活动页：https://openkodo.dev/free
+- 内容：OpenKodo 限时免费：DeepSeek V4.1 Flash Eco 自 11 月 26 日起免费；官方活动页主文案写 Go / Pro 订阅用户免费，同页补充说明写所有账号免费、无需订阅，两处口径不一致，Go / Pro 不限量是双方一致的；今日为最后一天。官方活动页：https://openkodo.dev/free
 - 额度：免费调用 DeepSeek V4.1 Flash Eco，不扣套餐额度、不影响原有套餐余量；Go / Pro 用户公平使用上限为每 5 小时 500 次请求或 1000 万 Token；其他账号的限额官方页未单独写，以控制台为准
 - 截止：免费至 2026-12-03 23:59（曼谷时间，北京时间 2026-12-04 00:59）
 - 限制：需海外账号；OpenKodo 为海外编码工具，大陆可达性未知；若为参加活动而开通付费订阅，请提前取消自动续费（本次免费不对所有账号设订阅门槛，无需为此订阅）
