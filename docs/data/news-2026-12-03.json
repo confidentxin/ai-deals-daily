@@ -1,0 +1,250 @@
+{
+  "asOf": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "preview": 10,
+  "empty": false,
+  "emptyMessage": "今日暂无重要资讯，晚间 19:30 起每日更新",
+  "note": "2026-12-03 早报（北京时间）整理：新录入 8 条，已按 sortAt 从新到旧排列。8 条为：OpenAI 与 SpaceX 达成新协议，将包括 Astra 在内的模型接入 Build（原 Cursor）（可信度 A）；OpenAI 与 Salesforce 扩大合作（可信度 A）；Perplexity 发布自主 AI 攻击事后报告（可信度 A）；Google 向 190 个国家和地区免费扩展 Gemini Tasks（可信度 A）；AWS 官方确认 AI Factories 可在客户数据中心提供 Claude 与 OpenAI 模型（可信度 A）；Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate（可信度 A）；后续核实 Bernie Sanders 已在参议院发表将 AI 视为国家紧急状态的讲话（可信度 A）；OpenAI 将 dots 纳入 ChatGPT Plus 并扩展至欧洲等地（可信度 A）。",
+  "items": [
+    {
+      "id": "openai-build-astra-agreement-2026-12-03",
+      "title": "OpenAI 与 SpaceX 达成新协议：将包括 Astra 在内的 OpenAI 模型接入 Build（原 Cursor）",
+      "publishedAt": "2026-12-03",
+      "sortAt": "2026-12-03T07:49:08+08:00",
+      "timeLabel": "2026-12-03 07:49",
+      "timePrecision": "datetime",
+      "timeNote": "OpenAI 官方账号 @OpenAI 发帖时间为 2026-12-02T23:49:08Z，即北京时间 2026-12-03 07:49:08。本报截稿时未见 OpenAI 官网就该协议发布的专门博文，精确时刻以官方账号帖为准。",
+      "source": "OpenAI",
+      "url": "https://x.com/OpenAI/status/2128275305320399293",
+      "links": [
+        {
+          "label": "OpenAI 官方账号帖",
+          "url": "https://x.com/OpenAI/status/2128275305320399293"
+        }
+      ],
+      "summary": "OpenAI 官方账号于北京时间 12 月 3 日 07:49 发帖称，OpenAI 与 SpaceX 的团队达成一项新协议，将包括 Astra 在内的 OpenAI 模型接入 Build（原 Cursor）。帖文写明，双方在技术上取得了重要进展，从而可以让这些模型继续用于开发者日常使用的工具。本报只依据该官方原帖，不采用未经官方页面核对的型号清单或商业条款转述。",
+      "detail": "## 它是什么\n\n这是 OpenAI 官方公布的一项与 SpaceX 的新协议，涉及把 OpenAI 模型接入已经更名为 Build 的编程工具（官方帖括号注明 formerly Cursor）。它不是新模型发布，也不是对 Build 更名的再公告。更名一事已见于 12 月 1 日早报，本条只覆盖今日这份模型接入协议。\n\n## 它做什么\n\n据 OpenAI 官方原帖可核对的表述：\n\n- 「the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor).」\n- 「Together, we've made important technical progress that will allow us to keep our models available in a tool developers use everyday.」\n\n官方帖没有写明协议签署日期、对价、适用套餐，也没有在帖中列出 Astra 以外的完整模型名单。本报不补充这些未给出的信息。\n\n## 适合谁\n\n在 Build（原 Cursor）中使用 OpenAI 模型的开发者，以及关注该工具模型供应的团队。具体如何切换或开通，应以 Build 产品内说明或后续官方文档为准。\n\n## 为什么值得看\n\n在该工具易主并更名之后，OpenAI 模型能否继续在其中使用，是开发者关心的实际问题。此次是 OpenAI 官方亲自说明已达成新协议，并把 Astra 点名为接入模型之一。在出现官网专页或 Build 官方更新日志之前，细节仍应以这篇原帖和产品内实际可选模型为准。\n\n## 可以核对的事实\n\n- OpenAI 官方账号帖（2026-12-02T23:49:08Z）：https://x.com/OpenAI/status/2128275305320399293",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "openai-salesforce-partnership-2026-12-02",
+      "title": "OpenAI 与 Salesforce 扩大合作：增强版 Salesforce 插件在 ChatGPT 与 dots 进入测试，Salesforce 将向其开发者与知识工作者提供 ChatGPT Enterprise 和 Codex",
+      "publishedAt": "2026-12-02",
+      "sortAt": "2026-12-03T05:12:32+08:00",
+      "timeLabel": "2026-12-03 05:12",
+      "timePrecision": "datetime",
+      "timeNote": "OpenAI 官方账号 @OpenAI 发帖时间为 2026-12-02T21:12:32Z，即北京时间 2026-12-03 05:12:32。OpenAI 官网文章与 Salesforce 新闻稿均标注日期为 December 2, 2026，未给出钟点。官方账号给出了精确时刻，故 timeLabel 写到分钟。",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+      "links": [
+        {
+          "label": "OpenAI 官网文章",
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership/"
+        },
+        {
+          "label": "OpenAI 官方账号帖",
+          "url": "https://x.com/OpenAI/status/2128235894683648028"
+        },
+        {
+          "label": "Salesforce 新闻稿",
+          "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/"
+        }
+      ],
+      "summary": "OpenAI 于北京时间 12 月 3 日 05:12 通过官方账号，并在官网发文，宣布与 Salesforce 扩大合作。增强版 Salesforce 插件现已在 ChatGPT 进入测试（beta），可把销售、营销和收入运营工作流带入 ChatGPT 与主动式智能体 dots；Salesforce 还将向其全体开发者与知识工作者提供 ChatGPT Enterprise 和 Codex，并计划用 GPT-Live 为 Slack Voice 提供语音能力，同时加入 OpenAI 的 Daybreak 安全项目。",
+      "detail": "## 它是什么\n\n这是 OpenAI 与 Salesforce 的一次合作扩展，不是新的基础模型发布。OpenAI 官网写明，双方自 2023 年起合作，OpenAI 模型已经用于 Agentforce、Fin、Listen Labs 和 Qualified。Salesforce 新闻稿将这次扩展称为 ChatGPTforce；本报以 OpenAI 官网表述为主要依据，并注明 Salesforce 使用的名称。\n\n## 它做什么\n\n据 OpenAI 官网可核对的表述：\n\n- 增强版 Salesforce 插件现处于 beta，面向已使用 Salesforce 的团队，在 Sales Cloud 之外增加 Marketing Cloud 和 Revenue Cloud 工作流，以及新的 Sales Cloud skills。\n- 团队可在 ChatGPT 中用语音讨论客户信息，并把持续进行的工作交给 dots；dots 可在 ChatGPT 或 Slack（含共享频道）中接受任务，利用 Salesforce 中的客户信息准备材料、执行任务并跟进。\n- 销售侧可回顾管线风险、准备会议、起草跟进并准备商机更新；营销侧可基于 Marketing Cloud 信息准备待审阅的定向活动并评估效果；收入运营侧可基于 Revenue Cloud 的产品和定价数据制作或修订报价，并走 Salesforce 既有审批流程。\n- ChatGPT 工作区管理员控制插件访问以及是否启用写入操作；Salesforce 仍按所连接账户的权限、业务规则和必经审批执行；用户在屏幕上审阅并批准拟议的记录更新。\n- Salesforce 将向其全体开发者与知识工作者提供 ChatGPT Enterprise 和 Codex。\n- Slack Voice 将由 OpenAI 的 GPT-Live 模型驱动，用于与 Slackbot 语音对话；Slack 还计划在这些模型于面向政府工作负载的 Bedrock 上可用后，在 GovSlack 的 Slackbot 中提供 OpenAI 模型选项。官网还写明，Fin Voice 已经使用 GPT-Live 处理客服电话，Qualified 的 Piper 销售智能体的语音也已由 GPT-Live 驱动。\n- Salesforce 将作为合作伙伴和客户加入 OpenAI 的 Daybreak 项目，其 Professional Services 团队也将使用 Daybreak，帮助客户加强 Salesforce 实施的安全性。\n- Tableau 插件现已可用；广告主还可使用 Salesforce Data 360，把线上和线下转化事件分享给 ChatGPT Ads。\n\nSalesforce 新闻稿写明，插件使用 Salesforce 新的 MCP 服务器连接 ChatGPT。OpenAI 官网写明，ChatGPT Business 和 Enterprise 管理员可在管理控制台的 Plugins 下向团队开放该插件。\n\n## 适合谁\n\n已经使用 Salesforce，并希望在 ChatGPT 或 dots 中处理销售、营销或收入运营工作的团队。实际能否使用取决于套餐和工作区设置；插件目前为 beta。\n\n## 为什么值得看\n\n这是把企业 CRM 工作流直接接入 ChatGPT 与主动式智能体的一次官方合作扩展，并且明确保留原有权限和审批。Slack Voice、Daybreak 以及 Salesforce 内部普及 ChatGPT Enterprise 与 Codex，说明合作同时覆盖产品能力和 Salesforce 自身的使用，但多项语音能力在官网措辞中仍是「将」提供，不宜理解成已经全部上线。\n\n## 可以核对的事实\n\n- OpenAI 官网文章（December 2, 2026）：https://openai.com/index/expanding-our-salesforce-partnership/\n- OpenAI 官方账号帖（2026-12-02T21:12:32Z）：https://x.com/OpenAI/status/2128235894683648028\n- Salesforce 新闻稿（December 2, 2026）：https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "perplexity-autonomous-attacker-2026-12-02",
+      "title": "Perplexity 发布事后报告：其 Computer 拦截一起试图窃取云凭证的自主 AI 攻击，官方称未访问到内部服务或客户数据",
+      "publishedAt": "2026-12-02",
+      "sortAt": "2026-12-03T03:18:39+08:00",
+      "timeLabel": "2026-12-03 03:18",
+      "timePrecision": "datetime",
+      "timeNote": "Perplexity 官方账号 @perplexity_ai 发帖时间为 2026-12-02T19:18:39Z，即北京时间 2026-12-03 03:18:39，并链向官方事后报告。TechCrunch 稿标注 11:29 AM PST · December 2, 2026，即北京时间 2026-12-03 03:29。官方账号给出了精确时刻，故 timeLabel 写到分钟。",
+      "source": "Perplexity",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "links": [
+        {
+          "label": "Perplexity 官方事后报告",
+          "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+        },
+        {
+          "label": "Perplexity 官方账号帖",
+          "url": "https://x.com/perplexity_ai/status/2128207233553186972"
+        },
+        {
+          "label": "官方账号续帖",
+          "url": "https://x.com/perplexity_ai/status/2128207250074558922"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+        }
+      ],
+      "summary": "Perplexity 官方账号于北京时间 12 月 3 日 03:18 发帖称，其 Computer 发现并拦截一起试图窃取云凭证的自主 AI 智能体攻击；所有探测均被阻断，攻击者未访问到内部服务或客户私有数据。官方续帖写明，11 月 2 日 Computer 曾在 13 分钟内标记约 48,000 次请求，并将数十个一次性账户关联到同一活动。公司还称，追到攻击者服务器后发现另有两家公司也遭到攻击。",
+      "detail": "## 它是什么\n\n这是 Perplexity 就其基础设施所遭遇攻击发布的官方事后说明，不是产品功能更新。官方把它定性为一起由自主 AI 智能体发起、以云凭证为目标的攻击，并公开了拦截结果和部分时间线。\n\n## 它做什么\n\n据 Perplexity 官方账号可核对的表述：\n\n- 「Computer caught an autonomous AI agent trying to steal cloud credentials from Perplexity.」\n- 官方称阻断了每一次尝试，并追到攻击者的服务器，在那里发现另有两家公司也正遭受攻击。\n- 续帖写明：11 月 2 日，Computer 标记了约 13 分钟内大约 48,000 次请求，并把数十个一次性账户关联到同一活动；URL 校验和授权检查阻断了每一次探测；攻击者未访问到内部服务、客户私有数据（官方续帖在此句后还写有未访问到的其他对象，完整措辞以官方博文为准）。\n\nTechCrunch 在 12 月 2 日的报道中写明，该文依据公司周三发布的详细事后报告，并补充转述：攻击发生在 11 月的第一周；攻击者试图提权以劫持公司的 Amazon Bedrock 账户；指挥服务器曾对公网暴露；攻击使用了名为 Cairn 的开源 harness；另外两家公司在报告中称为 Company A 与 Company B，目标是攻破可访问前沿模型的账户。这些细节来自 TechCrunch 对报告的转述，本报未能在截稿前打开官方博文逐句核对，阅读时请以官方报告原文为准。\n\n## 适合谁\n\n关注 AI 辅助攻击、云凭证安全和智能体防御的安全与平台团队。它对普通聊天产品用户没有即时的功能变化；官方说明的结论是本次探测被挡住，且未读到客户私有数据被访问。\n\n## 为什么值得看\n\n这是本窗口内少有的、由当事公司官方公开的安全事件复盘，而且明确提到攻击由自主 AI 智能体执行。对读者更有用的，是把它当成一份可核对的官方说明来读，而不是夸大成一次已经造成数据泄露的事故；官方账号明确写了探测被阻断、内部服务与客户私有数据未被访问。\n\n## 可以核对的事实\n\n- Perplexity 官方事后报告：https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker\n- Perplexity 官方账号帖（2026-12-02T19:18:39Z）：https://x.com/perplexity_ai/status/2128207233553186972\n- 官方账号续帖（2026-12-02T19:18:43Z）：https://x.com/perplexity_ai/status/2128207250074558922\n- TechCrunch（11:29 AM PST, December 2, 2026）：https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "google-gemini-tasks-190-countries-2026-12-03",
+      "title": "Google 宣布向 190 个国家和地区的更多符合条件用户免费开放 Gemini Tasks",
+      "publishedAt": "2026-12-03",
+      "sortAt": "2026-12-03T03:00:51+08:00",
+      "timeLabel": "2026-12-03 03:00",
+      "timePrecision": "datetime",
+      "timeNote": "Gemini 官方应用账号 @GeminiApp 发帖时间为 2026-12-02T19:00:51Z，即北京时间 2026-12-03 03:00:51；@Google 主账号随后转发。9to5Google 稿标注 Dec 2 2026 - 11:50 am PT，即北京时间 2026-12-03 03:50。官方账号给出了精确时刻，故 timeLabel 写到分钟。",
+      "source": "Google",
+      "url": "https://x.com/GeminiApp/status/2128202754875441383",
+      "links": [
+        {
+          "label": "Gemini 官方应用账号帖",
+          "url": "https://x.com/GeminiApp/status/2128202754875441383"
+        },
+        {
+          "label": "官方账号续帖",
+          "url": "https://x.com/GeminiApp/status/2128202877047046287"
+        },
+        {
+          "label": "9to5Google",
+          "url": "https://9to5google.com/2026/12/02/gemini-tasks-free-world/"
+        }
+      ],
+      "summary": "Google 的 Gemini 应用官方账号于北京时间 12 月 3 日 03:00 宣布，向 190 个国家和地区的数以亿计更多符合条件的用户免费开放 Gemini Tasks。官方写明，用户可在自己的指示下，让 Gemini 在后台完成任务，以节省时间和费用。这是对既有 Tasks 能力的覆盖面扩展，不是全新功能首次发布。",
+      "detail": "## 它是什么\n\nGemini Tasks 是 Gemini 应用里把任务交给助手在后台执行的能力。Google 曾在 2026 年 11 月 17 日的官方博客中，介绍过向美国、日本、韩国、加拿大、澳大利亚和印度等地免费推广的更新。今日这条是官方应用账号宣布，覆盖范围扩大到 190 个国家和地区的更多符合条件用户。不应把 11 月 17 日那篇旧博客当成今日的发布稿。\n\n## 它做什么\n\n据 @GeminiApp 官方原帖可核对的表述：\n\n- 正在免费向 190 个国家和地区的数以亿计更多符合条件用户扩展 Tasks。\n- 有了 Tasks，Gemini 可以在用户的指示下在后台把事情做完，帮助节省时间和费用。\n\n官方续帖指向「如何管理 Gemini 中的任务以及可用性」的说明，但本报未能从该短链还原出稳定的帮助中心地址并逐页核对完整地区清单。\n\n9to5Google 报道称，上次扩展是在六国推进之后，此次免费开放「across 190 countries and territories」；并称界面中 Task 会与 Chat 并列出现在提示框旁，最多可同时运行 15 个 Tasks，且「Gemini Tasks is not available in Europe with this launch」。欧洲是否被排除，官方原帖并未写明，本报未把它当作已核事实，请以 Google 官方可用性说明为准。\n\n## 适合谁\n\n已使用 Gemini 应用、希望把查询、监控或后台办事交给 Tasks 的普通用户。是否出现该入口，以账号所在地区和产品内实际开放情况为准。\n\n## 为什么值得看\n\n这是把已有的任务型助手能力推到更大免费用户群的官方宣布。对读者更有用的是记下「190 个国家和地区、免费、面向符合条件用户」，同时避免把尚未在官方原帖中写明的地区排除当成定论。\n\n## 可以核对的事实\n\n- Gemini 官方应用账号帖（2026-12-02T19:00:51Z）：https://x.com/GeminiApp/status/2128202754875441383\n- 官方账号续帖（2026-12-02T19:01:20Z）：https://x.com/GeminiApp/status/2128202877047046287\n- 9to5Google（Dec 2 2026 - 11:50 am PT）：https://9to5google.com/2026/12/02/gemini-tasks-free-world/\n- 请勿与 2026-11-17 的旧博客混淆：https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "aws-ai-factories-claude-openai-onprem-2026-12-02",
+      "title": "AWS 官方确认：AI Factories 已可通过 Amazon Bedrock 在客户自有数据中心提供 Anthropic Claude 与 OpenAI 模型",
+      "publishedAt": "2026-12-02",
+      "sortAt": "2026-12-03T02:25:51+08:00",
+      "timeLabel": "2026-12-03 02:25",
+      "timePrecision": "datetime",
+      "timeNote": "OpenAI 官方账号就客户可在自有数据中心通过 AWS AI Factories 运行其模型发帖的时间为 2026-12-02T18:25:51Z，即北京时间 2026-12-03 02:25:51。AWS What's New、Amazon 新闻室与 Anthropic 官方文章均只标注 December 2, 2026 / Dec 2, 2026，未给出钟点。昨日早报与晚报因当时未见写明「已在客户机房提供 Claude」的官方新闻稿或更新说明，未予采信。本窗口已核到上述官方页面与官方帖；因 AWS / Anthropic 页面无精确时刻，timeLabel 采用 OpenAI 官方账号给出的时刻，仅用于排序与展示，不代表 AWS 页面的上线钟点。",
+      "source": "AWS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+      "links": [
+        {
+          "label": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
+        },
+        {
+          "label": "Anthropic 官方文章",
+          "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories"
+        },
+        {
+          "label": "Amazon 新闻室",
+          "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
+        },
+        {
+          "label": "OpenAI 官方账号帖",
+          "url": "https://x.com/OpenAI/status/2128193948124619259"
+        }
+      ],
+      "summary": "AWS 在 What's New 中写明，AI Factories 现已通过 Amazon Bedrock 提供 Anthropic 的 Claude 模型以及 OpenAI 的模型，推理在客户自有数据中心进行。Anthropic 官方文章称「Claude via AWS AI Factories is now available」；OpenAI 官方账号亦确认客户可在自有数据中心、经 Amazon Bedrock 运行其模型。模型可用性因地区而异。这与昨日已报道的 Claude Managed Agents 预览是并行但不同的能力。",
+      "detail": "## 它是什么\n\nAWS AI Factories 是由 AWS 在客户数据中心内部署并运营的专用、全托管 AI 基础设施。此次官方确认的是：在该设施内，可通过与 AWS 区域相同的 Amazon Bedrock API，使用 Claude 与 OpenAI 模型，并把推理留在客户机房。客户提供场地、电力和制冷，AWS 负责部署和运营。Amazon 新闻室写明，这是 Claude 模型首次通过 AI Factories 在客户本地提供。\n\n## 它做什么\n\n据 AWS What's New、Anthropic 官方文章和 Amazon 新闻室可核对的表述：\n\n- 推理在客户自有数据中心的 AI 基础设施上完成，提示与输出留在客户环境。\n- AWS What's New 写明，AWS Nitro System 为 AWS Trainium 和 NVIDIA GPU 提供 zero operator access，限制旨在防止包括 AWS 运营人员和模型提供方在内的任何人访问敏感客户数据。Amazon 新闻室写的是 AWS Nitro v7，并称 Amazon Bedrock 在推理期间也支持 Zero Operator Access；模型提供方不能访问客户内容，AWS 和模型提供方都不会用客户内容训练模型。\n- Anthropic 写明，可通过 Amazon Bedrock 使用 Claude Opus、Claude Sonnet、Claude Haiku 模型；Claude Fable 模型的访问因地区而异；新模型在 AWS 区域上线后，也会在客户的 AI Factory 中以同样的 Bedrock 能力和 API 提供。也可把 Claude Code、Claude Cowork 以及日常对话体验配置为经由 Bedrock、在客户的 AI Factory 中做推理。Anthropic 的 Enterprise Frontier Safeguards（公开测试）将可用。\n- 客户与 AWS 共同约定运营人员国籍和安全许可。可用性仅限获批地区，需通过 Anthropic 或 AWS 客户团队申请。\n- Amazon 新闻室列举了考虑采用该方案的机构，包括土耳其 Akbank、巴西法律科技公司 Forlex，以及巴西 Petrobras 对可行性与经济性的评估。\n- OpenAI 官方账号写明：客户现在可以通过 Amazon Bedrock，在 AWS AI Factories 于自有数据中心运行其模型；AWS 建设并运营专用基础设施；推理留在客户安全边界内，团队可使用与 AWS 区域相同的 Amazon Bedrock API。\n\nAmazon 新闻室同时再次介绍了已在昨日早报出现的 Claude Managed Agents for Amazon Bedrock 预览，本条不把它当作新发布重复展开。\n\n## 适合谁\n\n因监管、安全和数据主权要求而必须把推理留在自有数据中心，又希望使用 Claude 或 OpenAI 模型的机构。这不是面向个人开发者的即时可用云 API 变更，价格与交付需经 AWS 评估，官方未在上述页面给出标准价目。\n\n## 为什么值得看\n\n昨日媒体已有相关报道，但当时未见写明已经提供的官方更新说明，故未予采信。本窗口出现了 AWS、Anthropic、Amazon 新闻室和 OpenAI 的官方表述，可以把「在客户机房、经 Bedrock 运行这些模型」写成已核实事项。需要同时记住：可用性因地区而异，且这是由 AWS 运营的专用部署，不是把模型权重任意下载到任意机房。\n\n## 可以核对的事实\n\n- AWS What's New（Posted on: Dec 2, 2026）：https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/\n- Anthropic 官方文章：https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories\n- Amazon 新闻室（Published: December 02, 2026）：https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents\n- OpenAI 官方账号帖（2026-12-02T18:25:51Z）：https://x.com/OpenAI/status/2128193948124619259",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "google-gemini-4-live-2026-12-03",
+      "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate：首包音频延迟降至 0.39 秒，实时翻译覆盖 70 多种语言",
+      "publishedAt": "2026-12-03",
+      "sortAt": "2026-12-03T01:14:46+08:00",
+      "timeLabel": "2026-12-03 01:14",
+      "timePrecision": "datetime",
+      "timeNote": "Sundar Pichai 账号 @sundarpichai 与 Google DeepMind 官方账号发帖时间为 2026-12-02T17:14:46Z，即北京时间 2026-12-03 01:14:46；@Google 主账号于 2026-12-02T17:14:54Z 发帖。Google 官方博客标注日期为 Dec 02, 2026。官方账号给出了精确时刻，故 timeLabel 写到分钟。",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "links": [
+        {
+          "label": "Google 官方博客",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        },
+        {
+          "label": "Sundar Pichai 账号帖",
+          "url": "https://x.com/sundarpichai/status/2128176058906399018"
+        },
+        {
+          "label": "Google DeepMind 官方账号帖",
+          "url": "https://x.com/GoogleDeepMind/status/2128176059686248660"
+        },
+        {
+          "label": "Google 官方账号帖",
+          "url": "https://x.com/Google/status/2128176089730257358"
+        }
+      ],
+      "summary": "Google 于北京时间 12 月 3 日 01:14 通过官方博客和官方账号，宣布推出 Gemini 4 Live 与 Gemini 4 Live Translate。官方写明，Gemini 4 Live 的首包音频时间降至 0.39 秒，较 Gemini 3.8 Live 加快 3 倍以上，并在高思考设置下把 Tau Voice v2 分数从 65.1% 提升到 79.6%；Gemini 4 Live Translate 将 70 多种语言的初始翻译等待时间几乎减半，并提供 2,000 多种预置语音。",
+      "detail": "## 它是什么\n\n这是 Google 在 Gemini 3.8 Live 与 Gemini 3.5 Live Translate 之后的新一代实时音频模型，分别面向实时对话和实时语音翻译。它们通过 Google AI Studio 和 Gemini Live API 向开发者提供，并正在写入 Google 的消费级产品。\n\n## 它做什么\n\n据 Google 官方博客可核对的表述：\n\n- Gemini 4 Live：首包音频时间从「上一世代超过 1 秒」降至 0.39 秒，较 Gemini 3.8 Live 加快 3 倍以上。开发者可调节思考级别，简单轮次保持更快响应，较难任务提高思考级别；需要多步工具调用时，模型会先向用户应答，并在后台并行完成工作。高思考设置下，Tau Voice v2 分数为 79.6%，上一世代 Gemini 3.8 Live 为 65.1%。博客还写明新增自定义语音复制、面向开发者的主动式视频，以及实时视觉回应。\n- Gemini 4 Live Translate：在 70 多种语言上把初始翻译开始时间几乎减半，官方写明从超过 3 秒降到不足 2 秒，并提高整体翻译准确度，同时提供自动回声抑制，以便在扬声器和可穿戴设备上更清晰地回放。\n- 开发者在 Google AI Studio 和 Gemini Live API 中还可使用 2,000 多种预置语音。自定义语音复制向 Gemini API 的 Tier 3 项目提供。\n- 可用性方面，官方写明 Gemini 4 Live「即日起」开始推出：面向所有人，用于 Gemini 应用中的 Gemini Live、Search Live，以及现可预购、12 月 10 日上市的内置 Gemini 智能眼镜；面向开发者，在 Antigravity、Google AI Studio 和 Gemini Live API 中以预览提供；面向企业，将通过 API 进入 Gemini for business。Gemini 4 Live Translate「即日起」开始推出：在全球 Android 与 iOS 的 Google 翻译应用中可用（可搭配任意耳机）；智能眼镜上的翻译先在美国和韩国推出；符合条件的 Google AI 订阅用户可在 Google Meet 语音翻译中使用；开发者可通过 Gemini Live API 和 Google AI Studio 使用；企业侧将通过 API 进入 Gemini for business，符合条件的 Workspace 订阅用户也将获得 Google Meet 语音翻译。\n- 每一路 Gemini 4 Live 与 Gemini 4 Live Translate 的音频流都带有不可感知的 SynthID 水印，以便检测 AI 生成语音。\n\n## 适合谁\n\n需要更低延迟语音对话或现场翻译的 Gemini 用户，以及想在 Gemini Live API、AI Studio 或 Antigravity 中接入实时语音的开发者。企业侧官网写的是「即将推出」，不宜当成已经在 Gemini for business 全量开放。\n\n## 为什么值得看\n\n这是本窗口内最明确的模型发布之一，官方给出了可核对的延迟、基准分数、语言范围和产品落点。对用户而言，变化会先出现在 Gemini 应用、搜索中的 Search Live，以及翻译应用和 Meet；对开发者而言，则可在 AI Studio 和 Live API 里试用，并按任务调节思考级别。\n\n## 可以核对的事实\n\n- Google 官方博客（Dec 02, 2026）：https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\n- Sundar Pichai 账号帖（2026-12-02T17:14:46Z）：https://x.com/sundarpichai/status/2128176058906399018\n- Google DeepMind 官方账号帖（2026-12-02T17:14:46Z）：https://x.com/GoogleDeepMind/status/2128176059686248660\n- Google 官方账号帖（2026-12-02T17:14:54Z）：https://x.com/Google/status/2128176089730257358",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "sanders-ai-national-emergency-speech-delivered-2026-12-02",
+      "title": "后续：美国联邦参议员 Bernie Sanders 已在参议院发表讲话，宣布将人工智能视为国家紧急状态，参议员办公室公布准备稿全文",
+      "publishedAt": "2026-12-02",
+      "sortAt": "2026-12-02T23:00:00+08:00",
+      "timeLabel": "2026-12-02",
+      "timePrecision": "date",
+      "timeNote": "参议员办公室新闻稿标注日期为 December 2, 2026，并写明「today delivered remarks on the floor of the U.S. Senate」，未给出精确时刻。昨日晚报依据 Axios 准备稿报道了讲话计划，截稿时美国东部仍为周三清晨，讲话可能尚未发表。因官方仍未给出钟点，timeLabel 只写日期。sortAt 取 2026-12-02T23:00:00+08:00 仅用于把本条排在昨日晚报「计划」条目之后，不代表讲话发表的钟点。",
+      "source": "Bernie Sanders 参议员办公室",
+      "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
+      "links": [
+        {
+          "label": "参议员办公室新闻稿与准备稿",
+          "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/"
+        },
+        {
+          "label": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech"
+        }
+      ],
+      "summary": "美国联邦参议员 Bernie Sanders 的办公室在 12 月 2 日新闻稿中写明，他已于当天在参议院发表讲话，宣布将人工智能视为国家紧急状态，并要求国会通过立法，暂停先进人工智能开发并禁止超级智能。新闻稿附有准备稿全文。昨日晚报依据 Axios 率先获得的准备稿，报道的是计划中的讲话；本条只补充「讲话已发表、正式文本已公布」这一后续，不重复展开昨日已写的背景。",
+      "detail": "## 它是什么\n\n这是对昨日晚报同一事件的后续核实：当事议员办公室确认讲话已经发表，并公布准备稿。它仍然不是行政机关签署的紧急状态，也不是已经通过的新法律。\n\n## 它做什么\n\n据参议员办公室新闻稿可核对的表述：\n\n- Sanders「today delivered remarks on the floor of the U.S. Senate」，主题是越来越多顶尖专家警告 AI 可能摆脱人类控制，以及国会有必要通过立法，暂停先进 AI 并禁止超级智能。\n- 新闻稿标题下的说明为「Demands a Pause on Advanced AI and a Ban on Superintelligence」。\n- 准备稿开篇把人工智能称为「a national emergency」，并要求国会立即采取果断行动。稿中还引用了办公室列出的民调与选举相关数字，以及多位研究者、企业负责人的已公开表态。这些引语和数字均出自准备稿，本报不把它们当成已获各方重新确认的新事实。\n\n## 适合谁\n\n关注美国 AI 监管和立法议程的读者。讲话本身不会立刻改变某个模型的可用范围或价格。\n\n## 为什么值得看\n\n昨日晚报已提示，后续应以参议院记录或议员办公室正式文本为准。现在正式文本已经发布，可以把事件从「据媒体获得的准备稿、计划发表」更新为「办公室确认已发表，并可直接阅读准备稿」。政策诉求与昨日报道一致，没有必要再当作一条全新议题重写。\n\n## 可以核对的事实\n\n- 参议员办公室新闻稿（December 2, 2026）：https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/\n- The Guardian：https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "openai-dots-chatgpt-plus-2026-12-02",
+      "title": "OpenAI 将 dots 纳入 ChatGPT Plus，并扩展至欧洲经济区、英国、瑞士等地；同时更新移动端，并推出活动视图与 Wallet 结账等能力",
+      "publishedAt": "2026-12-02",
+      "sortAt": "2026-12-02T22:39:16+08:00",
+      "timeLabel": "2026-12-02 22:39",
+      "timePrecision": "datetime",
+      "timeNote": "OpenAI 官方账号 @OpenAI 发帖时间为 2026-12-02T14:39:16Z，即北京时间 2026-12-02 22:39:16。OpenAI 官网文章标注日期为 December 2, 2026。TechCrunch 稿标注 6:35 AM PST · December 2, 2026，即北京时间 22:35；The Verge 稿标注 Dec 2, 2026, 2:30 PM UTC，即北京时间 22:30。官方账号给出了精确时刻，故 timeLabel 写到分钟。本条落在昨日晚报 19:30 截稿之后，故由本早报收录。",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "links": [
+        {
+          "label": "OpenAI 官网文章",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+        },
+        {
+          "label": "OpenAI 官方账号帖",
+          "url": "https://x.com/OpenAI/status/2128136924430991456"
+        },
+        {
+          "label": "OpenAI 帮助中心",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+        }
+      ],
+      "summary": "OpenAI 于北京时间 12 月 2 日 22:39 通过官方账号和官网宣布，dots 现已包含在 ChatGPT Plus、Pro、Business 和 Enterprise 方案中，并在全球推广，包括欧洲经济区、英国和瑞士。dots 是可承担持续性任务的主动式个人助手。官网同时介绍了更顺畅的网站登录与结账、即将推出的专属电子邮箱、用于查看后台任务的活动视图，以及面向 Plus、Pro 和 Business 用户的移动端改版。",
+      "detail": "## 它是什么\n\ndots 已于 2026 年 9 月推出，此前主要面向更高阶方案。此次是把这项主动式助手纳入 ChatGPT Plus，并把可用地区扩大到欧洲等地，同时补充若干产品能力。它不是新的基础模型发布。\n\n## 它做什么\n\n据 OpenAI 官网、官方账号和帮助中心可核对的表述：\n\n- 官网写明：正在向全球的 ChatGPT Plus 提供 dots，并在各方案中把可用性扩展到欧洲经济区（EEA）、英国和瑞士；dots 现已在 Plus、Pro、Business Standard 和 Business Premium 方案全球可用，并在 ChatGPT Enterprise 上默认开启。官方账号还点名包括欧盟、英国、冰岛、挪威、瑞士和列支敦士登，并写明「Rolling out now in ChatGPT」。\n- 帮助中心写明：ChatGPT Pro 和 Plus 向受支持地区 18 岁及以上用户提供 dots；Plus 为逐步推广。Business Standard 和 Premium 座席在受支持地区可用，取决于工作区资格。Enterprise、Edu 和 Healthcare 工作区在符合条件时可使用；带有阿联酋数据或推理驻留的工作区不可用。每位成员可创建一个个人 dot。设置入口为在桌面浏览器打开 chatgpt.com/dots；移动网页不支持。\n- 官网写明，自 9 月推出以来，驱动 dots 的模型家族有所扩展，助手在遵循指令、记忆工作方式和判断何时继续执行、何时先确认方面有所改进；在重要操作前仍会征求用户同意。\n- 在用户批准后，dot 可以使用保存在个人 1Password 保管库或 ChatGPT Password Manager 中的登录信息；也可以用与 American Express、Chase、Mastercard 和 Visa 合作推出的 ChatGPT Wallet 完成购买并代为结账。用户需审阅并批准每一笔购买，Wallet 不会把真实卡号同时暴露给 dot 和商户。Wallet 向美国的 ChatGPT Plus 和 Pro 用户提供。\n- 目前可在 ChatGPT 或 Slack 中使用 dot，可在 ChatGPT 或 Apple CarPlay 中呼叫；符合条件的 Pro 用户还可通过 iMessage 或 RCS 发短信。官网写明，dot「即将」拥有自己的电子邮箱；并在推进让 dot 在会议中提供帮助，包括做笔记、私下回答问题、在会议进行时主动提示问题并开始跟进。这些「即将」或「正在推进」的能力不应写成已经上线。\n- 可在 ChatGPT 应用中点开 dot 的资料，查看它在 ChatGPT、Slack 和短信中进行的工作，以及它在后台持续关注的事项，也可以查看近期结果并删除不再需要的任务。\n- 可连接 Google、Microsoft 或 iCloud 的邮箱和日历，以及 Google Drive；也可使用 ChatGPT 插件目录中的 10,000 余个插件。官网举例包括 OpenTable、Instacart、DoorDash、Walmart、Best Buy、Shop、Figma、HubSpot、Atlassian、Microsoft SharePoint 和 Google Drive。\n- 同时向所有 Plus、Pro 和 Business 用户推出更新后的移动体验，可把常用功能固定到标签栏，并经由新的 More 标签发现更多功能。\n- 定价方面，官网写明 dots 包含在 ChatGPT Plus、Pro 和 Business 方案中，并暂时提高了日常用量上限，该上限未来可能下调；若 dot 要在 Codex 或 ChatGPT Work 中创建或管理工作，仍计入相应方案的用量。Enterprise 团队可试用至 2027 年 1 月 13 日不加收费用，2027 年 1 月 14 日起开始对所有已启用的 dots 计费。\n\n## 适合谁\n\n已订阅 ChatGPT Plus 或更高方案、希望使用主动式助手处理持续任务的个人用户，以及希望在工作区中启用 dots 的企业管理员。免费用户能否使用，官网此文没有给出时间表。美国以外的 Wallet 结账、以及发短信呼叫等能力仍有资格限制。\n\n## 为什么值得看\n\n把原先主要面向高价方案的主动式助手下放到 Plus，并进入欧洲等地，是普通付费用户能直接感知的变化。需要同时看清楚：Plus 是逐步放开，须年满 18 岁；Wallet、短信和电子邮箱等能力并不是对所有地区、所有方案同时开放；企业免费试用有明确截止日期。\n\n## 可以核对的事实\n\n- OpenAI 官网文章（December 2, 2026）：https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/\n- OpenAI 官方账号帖（2026-12-02T14:39:16Z）：https://x.com/OpenAI/status/2128136924430991456\n- OpenAI 帮助中心：https://help.openai.com/en/articles/20001530-getting-started-with-your-dot\n- TechCrunch（6:35 AM PST, December 2, 2026）：https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/\n- The Verge（Dec 2, 2026, 2:30 PM UTC）：https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "confidence": "A",
+      "badge": "N"
+    }
+  ]
+}
