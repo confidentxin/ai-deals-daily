@@ -1,11 +1,425 @@
 {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "timezone": "Asia/Shanghai",
   "preview": 10,
   "empty": false,
   "emptyMessage": "今日暂无重要资讯，晚间 19:30 起每日更新",
-  "note": "2026-12-03 晚报（北京时间）整理：新录入 4 条（含 2 条对早报窗口内官方或可靠披露的补录），已与今日早报 8 条合并，按 sortAt 从新到旧排列。4 条为：Mistral 在产品与推理层上线生成内容标记和检测（可信度 A）；Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 与 Oracle 发表联合声明，支持加速迁移至 NIST 后量子密码标准（可信度 A）；补录 Bloomberg 报道 Meta 接近与 Crux AI、Google Cloud 达成数十亿美元级算力协议（可信度 B）；补录 Instagram 规定未标注的逼真 AI 内容将无法出现在推荐中（可信度 A）。",
+  "note": "2026-12-04 晚报（北京时间）整理：新录入 7 条（含 1 条补录），已与今日早报条目合并，按 sortAt 从新到旧排列。7 条为：WSJ 报道 OpenAI 11 月底年化收入约 500 亿美元、低于内部目标近 20%（可信度 B）；中国电信发布 Xing4.1-Preview（可信度 B）；腾讯混元公布 Hy4 / HyProver 解数学开放问题结果并开源 HyProver（可信度 A）；Gemini 4 Neon 上线 Google 搜索 AI Mode（可信度 A）；阿里通义开源 Qwen4-35B-A3B（可信度 A）；OpenAI 发布 Codex CLI 0.174.0（可信度 A）；补录 Anthropic Terraform provider 测试版（可信度 A）。",
   "items": [
+    {
+      "id": "wsj-openai-q4-revenue-shortfall-2026-12-04",
+      "title": "《华尔街日报》报道：OpenAI 11 月底年化收入约 500 亿美元，与两个月前基本持平，较内部第四季度目标低近 20%；美股期货、新云与芯片股盘前下挫",
+      "publishedAt": "2026-12-04",
+      "sortAt": "2026-12-04T17:13:00+08:00",
+      "timeLabel": "2026-12-04",
+      "timePrecision": "date",
+      "timeNote": "《华尔街日报》原报道的精确发布时刻本报未能核对，故只写日期。CNBC 转述稿标注发布时间为 Fri, Dec 4 2026 4:13 AM EST，即北京时间 2026-12-04 17:13；sortAt 仅按该转述稿时间排序。",
+      "source": "The Wall Street Journal（经 CNBC 转述）",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "links": [
+        {
+          "label": "CNBC 报道（转述 WSJ）",
+          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+        },
+        {
+          "label": "Investing.com / Reuters 转述",
+          "url": "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184"
+        }
+      ],
+      "summary": "《华尔街日报》援引知情人士报道，OpenAI 到 11 月底的年化收入约 500 亿美元，与两个月前大致相同，较其第四季度内部目标低近 20%。CNBC 称报道发出后纳斯达克期货跌约 2.6%，CoreWeave、Nebius、ARM、AMD、NVIDIA 等盘前走低。这是媒体基于匿名信源的报道，OpenAI 未立即回应，可信度 B。",
+      "detail": "## 它是什么\n\n这是《华尔街日报》（WSJ）关于 OpenAI 收入进度的独家报道，经 CNBC、Reuters 等转述，不是 OpenAI 官方披露的财务数据。\n\n## 它做什么（报道内容）\n\n据 CNBC 对 WSJ 报道的转述，可核对的表述如下：\n\n- 援引知情人士称，OpenAI 到 11 月底的年化收入（annualized revenue）约为 500 亿美元，与两个月前（9 月底）大致相同。\n- 该数字比 OpenAI 第四季度内部目标低近 20%。\n- 报道称，在最新模型 GPT-6.2 反响平平后，客户支出增长放缓。\n- OpenAI 的「年化收入」口径为：有效订阅收入，加上按客户近期使用速率推算的一年支出。\n- CNBC 写明，OpenAI 未立即回应其置评请求。\n\n## 市场反应（CNBC 报道）\n\n- 报道发出后，纳斯达克期货下跌约 2.6%，标普 500 期货下跌约 1.3%。\n- 盘前交易中，CoreWeave 跌 7.5%、Nebius 跌 7%、Iren 跌 6%；芯片股中 ARM 跌 7.3%、AMD 跌 5.7%、NVIDIA 跌 4%。以上为 CNBC 发稿时的盘前数据，之后可能变化。\n\n## 适合谁\n\n关注 AI 行业商业化进度、算力链上市公司和大模型公司估值的读者与投资者。普通 ChatGPT 用户不会因此看到产品变化。\n\n## 为什么值得看\n\nOpenAI 是 AI 投资叙事的风向标之一，其收入增速放缓的报道直接牵动了新云和芯片股。需要注意：这是匿名信源的媒体报道，数字未经 OpenAI 证实；CNBC 稿中另引《金融时报》称 OpenAI 下调了最新一轮融资目标，属另一家媒体的报道，本条不展开。\n\n## 可以核对的事实\n\n- CNBC（Published Fri, Dec 4 2026 4:13 AM EST）：https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html （B）\n- Reuters 经 Investing.com 转述：https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184 （B）",
+      "confidence": "B",
+      "badge": "N"
+    },
+    {
+      "id": "china-telecom-xing41-preview-2026-12-04",
+      "title": "中国电信发布星辰大模型 Xing4.1-Preview：285B 总参数、17B 激活的 MoE 模型，基于国产芯片与国产框架训练，主打代码与长程智能体任务，支持 1M 上下文",
+      "publishedAt": "2026-12-04",
+      "sortAt": "2026-12-04T12:00:00+08:00",
+      "timeLabel": "2026-12-04",
+      "timePrecision": "date",
+      "timeNote": "报道写明「12月4日，中国电信正式发布」，未给出发布钟点，故只写日期。新浪科技转载运营商财经网稿件的时间为 2026-12-04 17:16。本报未找到中国电信官方新闻稿原文链接。",
+      "source": "中国电信（经运营商财经网 / 新浪科技报道）",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkayizm5731013.shtml",
+      "links": [
+        {
+          "label": "新浪科技（转载运营商财经网）",
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkayizm5731013.shtml"
+        }
+      ],
+      "summary": "据运营商财经网报道（新浪科技转载），中国电信 12 月 4 日发布星辰大模型 Xing4.1-Preview。报道称其为 285B 总参数、17B 激活参数的稀疏 MoE 模型，基于国产芯片和国产深度学习框架完成训练，重点面向代码编程和长程智能体任务，支持 1M 上下文；12 月 15 日前在天翼 AI 开放平台可领取 10 亿 Token 体验。本报未找到官方新闻稿原文，可信度 B。",
+      "detail": "## 它是什么\n\n中国电信星辰大模型系列的新成员 Xing4.1-Preview，名称中带 Preview，即预览版。信息来自运营商财经网稿件（新浪科技转载），本报未找到中国电信官网或中电信人工智能科技有限公司的新闻稿原文。\n\n## 它做什么\n\n据报道可核对的表述：\n\n- 架构：稀疏 MoE，总参数 285B，激活参数 17B。\n- 训练：基于国产芯片和国产深度学习框架完成训练，报道称实现芯片、框架、训练全流程国产化。报道未写明具体芯片型号。\n- 定位：从「会回答」向「会做事」升级，重点强化长程 Agent 任务与代码生成；可自主拆解任务、规划路径、按需调用工具并自查纠错。\n- 上下文：支持 1M 上下文长度。\n- 其他：在指令遵循、结构化输出和引用溯源方面优化，面向政企知识库、文档处理、数据分析及公文、会议纪要、报表等强格式任务。\n- 评测：报道称在 SuperCLUE 2026 年 11 月代码与智能体场景测评总榜中，智能体场景 96.2 分并列第三，代码场景 73.3 分位列第三。这是报道引用的第三方榜单成绩，本报未单独核对榜单原页。\n- 已在中国电信内部 TeleAgent 场景大规模试用。\n\n## 适合谁\n\n关注国产算力训练大模型进展的研究者，以及需要政企文档、代码和智能体场景模型的开发者与企业。\n\n## 为什么值得看\n\n这是运营商系大模型在「全栈国产」路线上的又一次迭代，参数规模和 1M 上下文均有明确数字。报道还提到即日起至 12 月 15 日登录天翼 AI 开放平台可领取 10 亿 Token 体验；具体领取条件以官方平台页面为准，活动类信息不在本栏展开。\n\n## 可以核对的事实\n\n- 新浪科技转载运营商财经网《星辰大模型Xing4.1-Preview正式发布 以技术创新推动国产AI普惠应用》（2026-12-04 17:16）：https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkayizm5731013.shtml （B）",
+      "confidence": "B",
+      "badge": "N"
+    },
+    {
+      "id": "tencent-hy4-hym140-hyprover-open-2026-12-04",
+      "title": "腾讯混元公布开源模型解数学开放问题的结果：Hy4 解出 52 个开放问题，HyProver + Hy4 再解出 12 个，并公开全部原始推理轨迹、开源智能体集群 HyProver",
+      "publishedAt": "2026-12-04",
+      "sortAt": "2026-12-04T11:52:18+08:00",
+      "timeLabel": "2026-12-04 11:52",
+      "timePrecision": "datetime",
+      "timeNote": "腾讯混元官方账号 @TencentHunyuan 发帖时间为 2026-12-04T03:52:18Z，即北京时间 2026-12-04 11:52:18。因官方账号给出精确时刻，timeLabel 写到分钟。",
+      "source": "腾讯混元",
+      "url": "https://x.com/TencentHunyuan/status/2128698884457402507",
+      "links": [
+        {
+          "label": "腾讯混元官方账号帖",
+          "url": "https://x.com/TencentHunyuan/status/2128698884457402507"
+        },
+        {
+          "label": "腾讯混元 HyMath 研究页",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+        },
+        {
+          "label": "GitHub：Tencent-Hunyuan/Hyra-results",
+          "url": "https://github.com/Tencent-Hunyuan/Hyra-results"
+        }
+      ],
+      "summary": "腾讯混元官方账号于北京时间 12 月 4 日 11:52 发帖，公布开源模型解数学开放问题的最新结果：Hy4 解出 52 个开放问题，智能体集群 HyProver 配合 Hy4 再解出 12 个（含凸几何与偏微分方程中的长期问题）；全部原始思维链轨迹公开，HyProver 同步开源。这些是腾讯自报结果，第三方复核需看公开的解答与轨迹。",
+      "detail": "## 它是什么\n\n这是腾讯混元关于「开源模型能否解决数学开放问题」的研究发布，同时开源了一个多智能体证明工作流 HyProver。它不是新的基础模型发布；Hy4 是腾讯此前已发布并开放权重的旗舰模型。\n\n## 它做什么\n\n据腾讯混元官方账号原帖可核对的表述：\n\n- Hy4 解出了 52 个开放问题（open problems）。\n- 由 HyProver + Hy4 组合再解出 12 个，其中包括凸几何和偏微分方程领域的长期悬而未决的问题。\n- 全部原始思维链（raw CoT）轨迹已公开，以便完整透明地检查。\n- 智能体集群 HyProver 现已开源。\n\n据 GitHub 仓库 Tencent-Hunyuan/Hyra-results 的说明，HyProver 是面向纯数学的多智能体工作流：负责探索证明路线并提出中间猜想，证明在进入共享笔记本前需经独立审查，笔记本会追踪证明之间的依赖关系。\n\n有第三方汇总写成「再解出 13 个」，与官方原帖的 12 个不一致，本报以官方原帖为准。\n\n## 适合谁\n\n数学与形式化证明研究者、做 AI for Science 和长程推理智能体的研究团队，以及想评估开源模型推理上限的开发者。\n\n## 为什么值得看\n\n把失败与成功的原始推理轨迹一起公开，比只公布成绩更便于外部核查。需要注意：「解出开放问题」的认定目前来自腾讯自己的流程与审查，是否被数学界接受，需要看公开解答经过同行检验的结果。\n\n## 可以核对的事实\n\n- 腾讯混元官方账号帖（2026-12-04T03:52:18Z）：https://x.com/TencentHunyuan/status/2128698884457402507 （A）\n- HyMath 研究页：https://hy.tencent.ai/research/hymath?langVersion=en （本报检索时该页一度返回服务器错误）\n- 研究产物仓库：https://github.com/Tencent-Hunyuan/Hyra-results",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "gemini-4-neon-ai-mode-search-2026-12-04",
+      "title": "Gemini 4 Neon 在 Google 搜索 AI Mode 中向全球 Google AI Pro 和 Ultra 订阅者推出，可在模型下拉菜单中选择",
+      "publishedAt": "2026-12-04",
+      "sortAt": "2026-12-04T10:06:55+08:00",
+      "timeLabel": "2026-12-04 10:06",
+      "timePrecision": "datetime",
+      "timeNote": "Google 官方账号 @Google 发帖时间为 2026-12-04T02:06:55Z，即北京时间 2026-12-04 10:06:55。因官方账号给出精确时刻，timeLabel 写到分钟。Gemini 4 Neon 模型本身于 11 月 18 日发布，本条只是搜索端的新上线。",
+      "source": "Google",
+      "url": "https://x.com/Google/status/2128672364518887798",
+      "links": [
+        {
+          "label": "Google 官方账号帖",
+          "url": "https://x.com/Google/status/2128672364518887798"
+        },
+        {
+          "label": "Google 官方博客：Introducing Gemini 4 Neon",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "label": "9to5Google 报道",
+          "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/"
+        }
+      ],
+      "summary": "Google 官方账号于北京时间 12 月 4 日 10:06 宣布，Gemini 4 Neon 正在 Google 搜索中向全球 Google AI Pro 和 Ultra 订阅者推出；用户可在 AI Mode 的模型下拉菜单中选择它，用于更难、更细致的多步骤问题。Neon 模型 11 月 18 日已在 Gemini 应用和开发者平台发布，这次是搜索端的新入口。",
+      "detail": "## 它是什么\n\n这是 Gemini 4 Neon 在 Google 搜索 AI Mode 中的上线，不是新模型发布。Neon 本身已于 11 月 18 日随官方博客《Introducing Gemini 4 Neon》在 Gemini 应用和开发者平台推出。\n\n## 它做什么\n\n据 Google 官方账号原帖可核对的表述：\n\n- Gemini 4 Neon 正在 Google 搜索中向全球（globally）的 Google AI Pro 和 Ultra 订阅者推出（rolling out）。\n- 用户在 AI Mode 的模型下拉菜单中选择 Neon，可获得针对更难、更细致、多步骤问题的快速帮助。\n\n「rolling out」意味着分批推送，部分订阅者可能暂时看不到该选项。\n\n## 适合谁\n\n已订阅 Google AI Pro 或 Ultra、常在搜索 AI Mode 中处理复杂多步骤问题的用户。免费用户不在本次范围内；中国大陆用户使用 Google 搜索本身存在访问限制。\n\n## 为什么值得看\n\n这表明 Google 正把 Gemini 4 系列的中端模型直接放进搜索入口，并让付费用户在搜索里手动选模型。\n\n## 可以核对的事实\n\n- Google 官方账号帖（2026-12-04T02:06:55Z）：https://x.com/Google/status/2128672364518887798 （A）\n- Neon 首发博客：https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/\n- 9to5Google（2026-12-04）：https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/ （B）",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "qwen4-35b-a3b-open-weights-2026-12-04",
+      "title": "阿里通义开源 Qwen4 系列首个开放权重模型 Qwen4-35B-A3B：原生多模态 MoE，1M 原生上下文，Apache 2.0 许可，量化后可单卡运行",
+      "publishedAt": "2026-12-04",
+      "sortAt": "2026-12-04T10:06:17+08:00",
+      "timeLabel": "2026-12-04 10:06",
+      "timePrecision": "datetime",
+      "timeNote": "通义千问官方账号 @Alibaba_Qwen 发帖时间为 2026-12-04T02:06:17Z，即北京时间 2026-12-04 10:06:17。因官方账号给出精确时刻，timeLabel 写到分钟。12 月 1 日晚报曾因只见被撤回的代码片段而未采信该模型，今日为官方正式发布。",
+      "source": "阿里巴巴通义千问",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "links": [
+        {
+          "label": "Hugging Face 模型页",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+        },
+        {
+          "label": "通义千问官方账号帖",
+          "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077"
+        },
+        {
+          "label": "Hugging Face 官方博客：Welcome Qwen 4",
+          "url": "https://huggingface.co/blog/qwen4"
+        },
+        {
+          "label": "第一财经快讯",
+          "url": "https://www.yicai.com/brief/103467753.html"
+        }
+      ],
+      "summary": "通义千问官方账号于北京时间 12 月 4 日 10:06 宣布开源 Qwen4-35B-A3B，采用 Apache 2.0 许可。官方称它是原生多模态 MoE 模型（总参数 35B、激活 3B），原生支持 1M token 上下文，性能超过稠密的 Qwen3.8-27B、与约 3 倍体量的 Qwen3.8-Flash-Next 相当，量化后可在单张 GPU 上运行。Hugging Face、vLLM、SGLang、llama.cpp 等首日支持。",
+      "detail": "## 它是什么\n\nQwen4-35B-A3B 是 Qwen4 开放模型系列的第一款开放权重模型，权重在 Hugging Face 和 ModelScope 发布，许可证为 Apache 2.0（覆盖权重，可商用、修改和再分发）。模型页写明，Qwen4 系列旗舰是 Qwen4-Max，开放模型系列正在陆续推出。\n\n## 它做什么\n\n据官方账号原帖、Hugging Face 模型页与 Hugging Face 官方博客可核对的表述：\n\n- 原生多模态：支持文本、图像和视频输入，输出文本。\n- MoE 架构：官方原帖写「35B total, 3B activated」；Hugging Face 博客写约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B 的逐层 n-gram 嵌入（PLE）参数，合计约 56B。两处口径不同，以模型卡为准。\n- 原生 1M token 上下文；架构为线性注意力（Gated DeltaNet）与稀疏注意力（Qwen Sparse Attention）混合。\n- 官方称其性能超过稠密模型 Qwen3.8-27B，并以约 1/3 的体量追平 Qwen3.8-Flash-Next；这是官方自测结论。\n- 官方称强化了智能体能力，适合长文档分析、企业知识库和端侧部署；量化后可在单张 GPU 上运行。\n- Hugging Face 博客写明提供 BF16、FP8、OMLX、GGUF 等版本，支持 reasoning_effort（xhigh / high / low / off）。\n- 首日生态支持：transformers、llama.cpp / Llama App、vLLM、SGLang、MLX、TRL、Hugging Face Inference Providers 与 Inference Endpoints；Ollama、Unsloth 等也已适配。\n- 官方 API 由 Qwen Cloud 提供，模型名为 `qwen4-35b-a3b`。\n\n## 适合谁\n\n希望在本地或私有环境部署长上下文多模态模型的开发者、做端侧或单卡推理的团队，以及评估开源智能体模型的研究者。中国用户可经 ModelScope 下载权重。\n\n## 为什么值得看\n\n这是 Qwen4 架构首次以开放权重、宽松许可证形式完整放出，且体量适中、可单卡运行，对本地部署生态影响较大。基准数字均为官方或合作方自报，需自行复测。\n\n## 可以核对的事实\n\n- 通义千问官方账号帖（2026-12-04T02:06:17Z）：https://x.com/Alibaba_Qwen/status/2128672205282435077 （A）\n- Hugging Face 模型页与 LICENSE：https://huggingface.co/Qwen/Qwen4-35B-A3B （A）\n- Hugging Face 官方博客（Published December 4, 2026）：https://huggingface.co/blog/qwen4 （A）\n- 第一财经快讯：https://www.yicai.com/brief/103467753.html （B）",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "openai-codex-cli-0-174-0-2026-12-04",
+      "title": "OpenAI 发布 Codex CLI 0.174.0：终端可直接开启云端对话，Agent Command Center 合并浏览本地与云端任务，/status 改为分页报告",
+      "publishedAt": "2026-12-04",
+      "sortAt": "2026-12-04T10:05:06+08:00",
+      "timeLabel": "2026-12-04 10:05",
+      "timePrecision": "datetime",
+      "timeNote": "GitHub 仓库 openai/codex 的 release rust-v0.174.0 发布时间为 2026-12-04T02:05:06Z，即北京时间 2026-12-04 10:05:06。因官方发布页给出精确时刻，timeLabel 写到分钟。",
+      "source": "OpenAI",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "links": [
+        {
+          "label": "GitHub Release rust-v0.174.0",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0"
+        }
+      ],
+      "summary": "OpenAI 在 GitHub 发布 Codex CLI 0.174.0（北京时间 12 月 4 日 10:05）。新版本可用 codex --cloud 在终端开启云端对话、用 codex resume --cloud 恢复；Agent Command Center 可同时浏览本地和云端任务；/diff 可在对话旁审阅；/status 改为显示用量、速率限制与当前权限的分页报告；登录流程新增 Google Cloud Vertex AI 与自定义网关引导；并修复云端断线后的回复恢复等问题。",
+      "detail": "## 它是什么\n\n这是 OpenAI 开源编程智能体 Codex 命令行工具的版本更新（rust-v0.174.0），不是新模型发布。\n\n## 它做什么\n\n据 GitHub 官方发布说明可核对的表述：\n\n- 云端对话：用 `codex --cloud` 开启云端对话，用 `codex resume --cloud` 重新打开；新对话可用 `--env <ENV_ID>` 指定环境，终端会记住每个项目选择的环境。\n- Agent Command Center：可一起浏览本地任务和已连接的云端任务；开启 `features.tui_workspace` 后，宽终端可把任务列表停靠在全屏对话旁并调整大小。\n- 在对话旁审阅 `/diff`，打开文件引用时高亮整段被引用的行；支持的终端可直接在回复中预览本地 Markdown 图片。\n- 新对话可在 `/config` 的 Sessions 中把推理摘要设为 Auto、Concise、Detailed 或 None；OpenAI 模型在终端默认 Auto。\n- 终端登录默认提供 Google Cloud Vertex AI 与自定义网关的引导设置；兼容的 HTTPS 网关可通过其 `/models` 端点填充模型选择器。\n- `/status` 改为分页报告，显示实时用量、速率限制和当前对话已确认的权限，可单独复制字段或整份报告。\n- 修复：云端断线后，即使是长对话也能恢复漏掉的回复、保留草稿，并在历史同步后再发送排队消息；自动重连失败时可按 Ctrl+R。\n\n## 适合谁\n\n在终端使用 Codex 的开发者，尤其是同时用本地和云端任务、或通过 Vertex AI / 自建网关接入模型的团队。\n\n## 为什么值得看\n\n本地与云端任务的打通、以及对第三方网关的引导支持，降低了在终端里混用多种运行环境的门槛。X 上同期有开发者反馈 Codex 搭配新模型时的稳定性问题，属社区讨论，本条不作为事实写入。\n\n## 可以核对的事实\n\n- GitHub Release rust-v0.174.0（2026-12-04T02:05:06Z）：https://github.com/openai/codex/releases/tag/rust-v0.174.0 （A）",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "google-gemini-api-system-input-2026-12-04",
+      "title": "Google 在 Gemini API 的 Interactions API 中上线会话中途系统指令与工具更新：可用 system_input 追加规则，并用 added_tools、removed_tools 调整函数工具，而不使提示缓存失效",
+      "publishedAt": "2026-12-04",
+      "sortAt": "2026-12-04T04:05:46+08:00",
+      "timeLabel": "2026-12-04 04:05",
+      "timePrecision": "datetime",
+      "timeNote": "Google 官方博客标注日期为 Dec 03, 2026，未给出钟点。Google for Developers 官方账号 @googledevs 发帖时间为 2026-12-03T20:05:46Z，即北京时间 2026-12-04 04:05:46。因官方账号给出精确时刻，timeLabel 写到分钟。",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
+      "links": [
+        {
+          "label": "Google 官方博客",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/"
+        },
+        {
+          "label": "Google for Developers 官方账号帖",
+          "url": "https://x.com/googledevs/status/2128581479903154540"
+        }
+      ],
+      "summary": "Google 官方开发者账号于北京时间 12 月 4 日 04:05 发帖，并在官网宣布，Gemini API 的 Interactions API 已以预览提供会话中途系统指令与工具更新。开发者可发送 system_input 步骤追加规则，并用 added_tools、removed_tools 调整函数工具，而不使提示缓存失效。官方账号写明，该能力已在全部 Gemini 4 模型上提供。博客写明，目前仅支持更新函数工具，不支持 MCP 服务器工具。",
+      "detail": "## 它是什么\n\n这是 Gemini API 在 Interactions API 中新增的会话中途更新能力，不是新的基础模型发布。Google 官方博客写明，该功能目前在 Gemini API 中以预览（preview）提供。官方开发者账号写明，它现已在全部 Gemini 4 模型上、通过 Gemini Interactions API 提供。\n\n## 它做什么\n\n据 Google 官方博客可核对的表述：\n\n- 长时运行的智能体往往会跨越数十甚至上百轮对话；中途规则、权限和可用工具可能变化。此前，若改写顶层系统指令或更换工具列表，会令提示缓存失效，模型需要重新处理全部对话历史，从而增加费用和延迟。把新指令放进用户消息虽可保住缓存，但效力不同于顶层系统指令，也便于用户仿冒。\n- 现在可在任一轮发送 `system_input` 步骤，用于系统指令或工具变更。它与顶层系统指令具有同等权威，并优先于用户消息，而更早的轮次仍可留在缓存中。\n- 每个 `system_input` 会作为独立步骤追加到会话历史，并在该会话余下部分与顶层 `system_instruction` 一并生效。不同主题的规则可同时有效；若较新的 `system_input` 与更早指令冲突，模型以最近的指令为准。\n- 官方建议在各轮保持顶层工具列表不变，改用 `added_tools` 和 `removed_tools` 调整模型可调用的函数。博客写明，目前仅支持通过这两个字段更新函数工具，不支持 MCP 服务器工具。\n\n官方开发者账号的概括是：新的 `system_input` 步骤可在不使提示缓存失效的前提下，于会话中途加强或新增规则，并动态添加或移除函数工具。\n\n## 适合谁\n\n正在用 Gemini 4 和 Interactions API 做多轮智能体、需要在会话中途变更规则或工具、并希望保住提示缓存的开发者。普通聊天用户不会因此直接看到新的消费级产品名称。\n\n## 为什么值得看\n\n这是对长时智能体开发中一个具体工程痛点的官方补齐：规则和工具不再只能在会话开始时一次性定死。需要同时看到它仍是预览、且工具更新目前只覆盖函数工具、不包括 MCP 服务器工具。\n\n## 可以核对的事实\n\n- Google 官方博客（Dec 03, 2026）：https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/\n- Google for Developers 官方账号帖（2026-12-03T20:05:46Z）：https://x.com/googledevs/status/2128581479903154540",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "anthropic-personal-finance-us-rollout-2026-12-04",
+      "title": "Anthropic 宣布 Claude 的 Personal Finance 测试版已向美国全部 Pro、Max 和 Ultra 用户开放；官方帮助中心写明可通过 Plaid 只读连接银行等账户",
+      "publishedAt": "2026-12-04",
+      "sortAt": "2026-12-04T02:17:51+08:00",
+      "timeLabel": "2026-12-04 02:17",
+      "timePrecision": "datetime",
+      "timeNote": "Anthropic 官方账号 @AnthropicAI 发帖时间为 2026-12-03T18:17:51Z，即北京时间 2026-12-04 02:17:51。官方帮助中心《Use Personal Finance in Claude》未给出本次「全部开放」的钟点。因官方账号给出精确时刻，timeLabel 写到分钟。",
+      "source": "Anthropic",
+      "url": "https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude",
+      "links": [
+        {
+          "label": "Anthropic 官方帮助中心",
+          "url": "https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude"
+        },
+        {
+          "label": "Anthropic 官方账号帖",
+          "url": "https://x.com/AnthropicAI/status/2128554320027066723"
+        },
+        {
+          "label": "功能介绍页",
+          "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude"
+        }
+      ],
+      "summary": "Anthropic 官方账号于北京时间 12 月 4 日 02:17 宣布，Claude 的 Personal Finance 测试版已向美国全部 Pro、Max 和 Ultra 用户开放。官方帮助中心写明，用户可通过 Plaid 只读连接银行、信用卡、贷款和投资账户，Claude 不能转移或投资资金，且不面向 Free、Team 或 Enterprise 计划。本报截稿时帮助中心仍留有逐步放量提示，是否已覆盖上述美国付费用户的全部范围，以官方账号当日表述为准。",
+      "detail": "## 它是什么\n\n这是 Claude 已有 Personal Finance 测试版的覆盖范围更新，不是新的基础模型，也不是首次公布该功能。Anthropic 官方账号写明：「Personal Finance in Claude has now rolled out in beta to 100% of Pro, Max, and Ultra users in the US。」官方帮助中心写明，该功能仅在美国、在 Pro、Max 和 Ultra 计划上以测试版提供，可在 Claude 网页、Claude Desktop、Claude for iOS 和 Claude for Android 使用，不面向 Free、Team 或 Enterprise 计划。本报截稿时，帮助中心仍另有「We're rolling it out gradually, so you might not see it yet」的提示；关于是否已覆盖上述美国付费用户的全部范围，以官方账号当日表述为准。\n\n## 它做什么\n\n据官方帮助中心可核对的表述：\n\n- 用户可以把银行、信用卡、贷款和投资账户连接到 Claude，以便在同一页面查看余额和支出，并就自己的资金提问。\n- 该功能只能读取账户信息，不能转移、管理或投资用户的资金。\n- 连接通过 Plaid 完成。用户在 Plaid 中向银行完成认证，Claude 不会索取或看到银行密码。\n- 页面组件可展示支出、现金流、账户、订阅、即将到期的账单，以及 Claude 给出的简短见解；用户也可以在 Personal Finance 页面或普通对话里提问，例如上个月的钱花在哪里、正在支付哪些订阅。\n- 最多可连接 16 家银行。\n\n## 适合谁\n\n位于美国、已订阅 Claude Pro、Max 或 Ultra、并希望在官方产品里查看账户摘要或询问个人开支的用户。中国用户及 Free、Team、Enterprise 计划用户按官方说明不在本次开放范围内。连接真实金融账户前，应阅读官方关于数据使用和回答可能出错的说明。\n\n## 为什么值得看\n\n这是把原先逐步放量的理财测试功能推进到美国上述付费档位全量开放的官方表态。对用户更有用的，是同时看到两个边界：只读、不经手资金；以及目前仅限美国特定付费计划。\n\n## 可以核对的事实\n\n- Anthropic 官方账号帖（2026-12-03T18:17:51Z）：https://x.com/AnthropicAI/status/2128554320027066723\n- 官方帮助中心《Use Personal Finance in Claude》：https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude\n- 功能介绍页：https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "google-labs-pillowfort-2026-12-04",
+      "title": "Google Labs 发布实验性游戏创作画布 Pillowfort：可用想法或自有草图共同创作可游玩、可再混剪的 2D 与 3D 游戏",
+      "publishedAt": "2026-12-04",
+      "sortAt": "2026-12-04T02:17:46+08:00",
+      "timeLabel": "2026-12-04 02:17",
+      "timePrecision": "datetime",
+      "timeNote": "Google 官方博客标注日期为 Dec 03, 2026，未给出钟点。Google Labs 官方账号 @GoogleLabs 发帖时间为 2026-12-03T18:17:46Z，即北京时间 2026-12-04 02:17:46。因官方账号给出精确时刻，timeLabel 写到分钟。",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+      "links": [
+        {
+          "label": "Google 官方博客",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+        },
+        {
+          "label": "Pillowfort 产品页",
+          "url": "https://labs.google/pillowfort"
+        },
+        {
+          "label": "Google Labs 官方账号帖",
+          "url": "https://x.com/GoogleLabs/status/2128554301614420249"
+        }
+      ],
+      "summary": "Google Labs 官方账号于北京时间 12 月 4 日 02:17 发帖，并在官网宣布推出实验性游戏创作画布 Pillowfort。该工具基于 Gemini 4 模型家族，可从想法、上传草图或再混剪已有作品出发，制作可游玩的 2D 与 3D 游戏，并支持在画面上直接批注修改、导出 ZIP。官方账号写明仅向支持国家/地区的 18 岁以上用户开放。发布到 Playground 被写明为未来数月的计划。",
+      "detail": "## 它是什么\n\n这是 Google Labs 推出的实验性网页游戏创作画布，不是新的基础模型，也不是已经面向所有地区、所有年龄的正式消费级游戏引擎。官方博客写明，Pillowfort 基于 Gemini 4 模型家族构建，用于从想法、上传的草图或再混剪已有作品出发，制作、迭代并导出可游玩的 2D 与 3D 游戏。Google Labs 官方账号写明，该实验「Available for 18+ in supported countries」。\n\n## 它做什么\n\n据 Google 官方博客可核对的表述：\n\n- 可以先回答关于概念、机制、玩家和视觉风格的引导问题，或在一开始就上传手绘草图和自定义素材。官方写明，用户上传内容不会用于训练其模型。\n- 除对话式修改外，还可以暂停正在运行的游戏，在画面上圈选、草绘或钉注释，以指出希望调整的位置。\n- 可分享托管链接供他人在浏览器中游玩，或再混剪一份到自己的项目中；也可以把完整项目导出为 ZIP，自行继续制作。\n- 官方写明，未来数月将能够把游戏直接发布到 Google 的 Playground。与此同时，Playground 上已可用文本提示制作自定义游戏；Unity Spark 封闭测试则把带有专业级 2D/3D 机制和 Unity 运行时的游戏带到 Playground。\n- 发布时附有与 ustwo studios、plai 等工作室及早期测试者合作的展示游戏，可在浏览器中试玩并再混剪。\n\n## 适合谁\n\n年满 18 岁、位于官方所称「支持国家/地区」、希望用 AI 辅助从草图或想法做出可玩原型的游戏作者和爱好者。它仍是 Labs 实验，功能和地区可用性可能变化。\n\n## 为什么值得看\n\n这是 Google 把 Gemini 4 用到「人在画面上直接改游戏」这一创作流程的一次公开实验，重点不在自动生成整款游戏后放手，而在共同创作和再混剪。需要同时看到年龄与地区限制，以及「发布到 Playground」仍属即将推出、并非当日即用。\n\n## 可以核对的事实\n\n- Google 官方博客（Dec 03, 2026）：https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/\n- Pillowfort 产品页：https://labs.google/pillowfort\n- Google Labs 官方账号帖（2026-12-03T18:17:46Z）：https://x.com/GoogleLabs/status/2128554301614420249",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "openai-how-we-measure-alignment-2026-12-04",
+      "title": "OpenAI 发表《How we measure alignment》：用静态评测、生产环境监测和对抗性智能体审计三条路径评估模型是否按预期行事",
+      "publishedAt": "2026-12-04",
+      "sortAt": "2026-12-04T02:04:52+08:00",
+      "timeLabel": "2026-12-04 02:04",
+      "timePrecision": "datetime",
+      "timeNote": "OpenAI 官网文章标注日期为 December 3, 2026，未给出钟点。OpenAI 官方账号 @OpenAI 发帖时间为 2026-12-03T18:04:52Z，即北京时间 2026-12-04 02:04:52。因官方账号给出精确时刻，timeLabel 写到分钟。",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "links": [
+        {
+          "label": "OpenAI 官网文章",
+          "url": "https://openai.com/index/how-we-measure-alignment"
+        },
+        {
+          "label": "OpenAI 官方账号帖",
+          "url": "https://x.com/OpenAI/status/2128551052429635794"
+        }
+      ],
+      "summary": "OpenAI 官方账号于北京时间 12 月 4 日 02:04 发帖，并在官网发表《How we measure alignment》。文章概述三条对齐测量路径：用静态评测衡量已知风险、在生产环境中观察行为，以及用 AI 智能体对抗性地诱发未对齐，并分别列出局限。官方称这些方法合在一起，能为评估未对齐风险以及决定何时、以何种方式发布新模型提供更强证据。",
+      "detail": "## 它是什么\n\n这是 OpenAI 介绍其如何测量模型对齐（alignment）的官方文章，不是新的模型或产品发布。官网写明，无法在模型可能遇到的每一种情境中穷尽测试，因此需要依赖更受限环境中的评测和观察作为代理指标；一个核心研究问题是，这些测量结果能在多大程度上推广到未见过的情境。文章概述该公司目前投入的三条路径：用静态评测衡量已知风险、在生产环境中理解模型行为，以及用 AI 智能体对抗性地诱发未对齐。\n\n## 它做什么\n\n据 OpenAI 官网可核对的表述：\n\n- 三条路径各有用途和局限，合在一起比单独任何一条更能支撑对齐证据。\n- 静态评测：在固定任务或环境中，按既定标准评估模型回复，便于比较模型、追踪进步或回退，并用可复现的失败来诊断问题、验证修复。局限包括模型可能针对评测或奖励来「应试」（metagaming），以及评测只覆盖已知失败模式和已纳入的环境，套件上的提升不一定能迁移到生产环境。\n- 生产环境监测：在真实任务、真实工具和约束下观察行为，发现意外失败（包括长对话中的失败），并检查离线评测能否预测部署表现。局限包括用户、任务和设置变化使模型比较变难，罕见失败需要大量观察，把严重失败留到部署后才发现有风险，且监控可能漏掉失败、拦截性保障也可能掩盖模型原本会采取的行为。\n- 用 AI 智能体做对抗性诱发：寻找日常使用或静态测试可能漏掉的严重失败，并发现新的失败模式、对保障措施做红队测试。局限包括结果取决于方法、访问权限和搜索预算，找到一次失败并不能确定它在生产中的频率，合成设置若与部署不同也会限制相关性。\n- 官网提到，近期 GPT-6.2 系统卡描述的评测覆盖了若干类对齐失败，包括绕过限制、误导用户、采取不当行动、未经授权的协同，以及违反行为要求（未遵循 Model Spec 原则）。\n\n官方账号写明，这些方法各有局限，但合在一起能为评估未对齐风险、以及决定何时以何种方式发布新模型提供更强证据；并称随着能力提升，上一代的对齐证据对下一代可能不再足够。\n\n## 适合谁\n\n关注模型安全评估、系统卡和发布决策依据的研究人员、政策观察者和开发者。普通用户不会因为这篇文章而立刻看到某个聊天产品改名或加功能。\n\n## 为什么值得看\n\n这是 OpenAI 把它如何「证明模型按预期行事」写成可核对的方法论说明，而不是一份新的能力榜单。对读者更有用的，是文章自己列出的局限：静态套件可能被应试，生产监控可能漏检，对抗性发掘也不能直接换算成真实发生率。\n\n## 可以核对的事实\n\n- OpenAI 官网文章（December 3, 2026）：https://openai.com/index/how-we-measure-alignment\n- OpenAI 官方账号帖（2026-12-03T18:04:52Z）：https://x.com/OpenAI/status/2128551052429635794",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "google-medgemma-2-2026-12-04",
+      "title": "Google 发布 MedGemma 2：基于 Gemma 4 的开源医疗模型，提供 26B 混合专家与可离线运行的 E4B 两个规格，官方强调需经适应和验证，不能直接用于临床诊疗",
+      "publishedAt": "2026-12-04",
+      "sortAt": "2026-12-04T01:08:08+08:00",
+      "timeLabel": "2026-12-04 01:08",
+      "timePrecision": "datetime",
+      "timeNote": "Google 官方博客与 Google Research 博客均标注日期为 Dec 03 / December 3, 2026，未给出钟点。Google DeepMind 官方账号 @GoogleDeepMind 发帖时间为 2026-12-03T17:08:08Z，即北京时间 2026-12-04 01:08:08；@Google 主账号于 2026-12-03T17:13:59Z 发帖。因官方账号给出精确时刻，timeLabel 取较早的 DeepMind 官方帖，写到分钟。",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "links": [
+        {
+          "label": "Google 官方博客",
+          "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+        },
+        {
+          "label": "Google Research 博客",
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+        },
+        {
+          "label": "Health AI Developer Foundations 文档",
+          "url": "https://developers.google.com/health-ai-developer-foundations/medgemma"
+        },
+        {
+          "label": "Google DeepMind 官方账号帖",
+          "url": "https://x.com/GoogleDeepMind/status/2128536778009108496"
+        },
+        {
+          "label": "Google 官方账号帖",
+          "url": "https://x.com/Google/status/2128538250834772238"
+        }
+      ],
+      "summary": "Google DeepMind 官方账号于北京时间 12 月 4 日 01:08 发帖，Google 宣布发布基于 Gemma 4 的开源医疗模型 MedGemma 2，现已一般可用。它提供 26B 混合专家（推理时激活 40 亿参数）和可在手机等设备离线运行的 E4B 两个规格，并支持查询 FHIR 病历、生成临床评分代码和引用指南。官方强调这不是医疗器械，输出不能直接用于临床诊疗。",
+      "detail": "## 它是什么\n\n这是 Google 发布的新一代开源医疗基础模型 MedGemma 2，建立在 Gemma 4 之上，面向健康领域的 AI 开发者，用于构建需要临床人员监督的下游应用。Google 官方博客称之为「our most advanced open model for healthcare」；Google Research 博客称为「our most capable open model for health AI developers」，并写明现已一般可用（general availability）。@Google 官方账号在介绍线程中写明，它是供在本地护理场景中适应和验证的开放起点，「it's not a medical device」。\n\n## 它做什么\n\n据 Google 官方博客和 Google Research 博客可核对的表述：\n\n- 目标是超越简单问答，使基于该模型的应用能够在临床工作流中协助医务人员：标记缺失信息、从已授权的病历中取数、评估临床评分，并在临床指南基础上回答问题且给出可核对的出处。\n- 原生工具调用可与思维链结合，用于判断何时需要更多信息、调用相应工具，并处理一轮或多轮结果。官网列举的方向包括：用 FHIR 查询电子病历；生成可在开发者自有安全环境中运行的代码，以按既定指南计算临床评分；检索医学文献（如 PubMed）或医院自有规程，并引用片段供临床人员核对。\n- 两个规格：MedGemma 2 26B（混合专家，推理时激活 40 亿参数），面向服务器或本地托管；MedGemma 2 E4B，针对手机、平板和笔记本电脑上的端侧部署，官方称可在护理点完全离线运行。\n- 官方博客写明，当日可在 Hugging Face、LiteRT-LM、llama.cpp、Ollama、Unsloth、MLX 等生态中获取；Google Cloud 客户可通过 Gemini 平台部署，开发者也可在 Hugging Face 上使用 LiteRT-LM 检查点试验 E4B 端侧部署。\n- 关于既有 MedGemma 生态，官方博客写明：自 2025 年推出以来，开发者下载超过 1000 万次，并贡献了 1000 多个专门的衍生模型；其基础研究近期发表于 *Nature Medicine*。Google Research 博客还写明，下载来自超过 6 万名独立用户，并被 2000 多篇文献引用。上述数字均属官方自我陈述，指既有 MedGemma 系列，不单独构成对 MedGemma 2 临床效果的证明。\n- Google Research 博客的免责声明写明：HAI-DEF 模型（包括 MedGemma）是开发下游医疗应用的起点，不宜在未经适当验证、适应和有意义修改的情况下直接使用；其输出不打算直接用于临床诊断、患者管理决策、治疗建议或任何其他直接临床实践，包括精神和行为健康应用。评测数字只反映基线能力，并不意味着该模型在任一医疗应用中已足够安全。\n\n## 适合谁\n\n需要在自有安全环境中适配医疗文本、影像和工作流工具调用的健康科技开发者、医院信息化团队和研究人员。它不是给患者直接问诊的消费级应用，也不能替代临床判断。\n\n## 为什么值得看\n\n这是把 Gemma 4 扩展到可调用病历、计算临床评分并引用指南的开源医疗模型，并且同时提供可离线运行的端侧规格。对读者更有用的，是官方自己划出的边界：不是医疗器械，输出必须经过验证，不能直接指导诊疗。\n\n## 可以核对的事实\n\n- Google 官方博客（Dec 03, 2026）：https://blog.google/innovation-and-ai/technology/health/medgemma-2/\n- Google Research 博客（December 3, 2026）：https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/\n- Health AI Developer Foundations 文档：https://developers.google.com/health-ai-developer-foundations/medgemma\n- Google DeepMind 官方账号帖（2026-12-03T17:08:08Z）：https://x.com/GoogleDeepMind/status/2128536778009108496\n- Google 官方账号帖（2026-12-03T17:13:59Z）：https://x.com/Google/status/2128538250834772238",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "openai-foundation-frontier-for-all-2026-12-04",
+      "title": "OpenAI Foundation 承诺投入 1 亿美元启动 Frontier for All：以派驻工程师、技术赋能资助和专家支持，帮助全球使命导向组织把 AI 用于社区服务",
+      "publishedAt": "2026-12-04",
+      "sortAt": "2026-12-04T01:05:13+08:00",
+      "timeLabel": "2026-12-04 01:05",
+      "timePrecision": "datetime",
+      "timeNote": "OpenAI Foundation 官网文章标注日期为 December 3, 2026，未给出钟点。OpenAI Foundation 官方账号 @FoundationOAI 发帖时间为 2026-12-03T17:05:13Z，即北京时间 2026-12-04 01:05:13；OpenAI 官方账号 @OpenAI 于 2026-12-03T20:00:02Z 转发介绍。因官方账号给出精确时刻，timeLabel 取较早的 Foundation 官方帖，写到分钟。申请页另写明，申请通道开放时间为 December 3, 2026 2:00 a.m. Pacific Standard Time，即北京时间 2026-12-03 18:00；关闭时间为 January 6, 2027 11:59 p.m. Pacific Standard Time，即北京时间 2027-01-07 15:59。申请通道的开放时刻早于昨日晚报截稿约一个半小时，但本报截稿时未见昨日晚报收录该公告；正式对外发帖在本窗口内。",
+      "source": "OpenAI Foundation",
+      "url": "https://openaifoundation.org/news/introducing-frontier-for-all",
+      "links": [
+        {
+          "label": "OpenAI Foundation 官网文章",
+          "url": "https://openaifoundation.org/news/introducing-frontier-for-all"
+        },
+        {
+          "label": "Fellowship 介绍页",
+          "url": "https://fellowship.sites.openaifoundation.org/"
+        },
+        {
+          "label": "Fellowship 申请页",
+          "url": "https://fellowship.sites.openaifoundation.org/apply"
+        },
+        {
+          "label": "OpenAI Foundation 官方账号帖",
+          "url": "https://x.com/FoundationOAI/status/2128536043704185020"
+        },
+        {
+          "label": "OpenAI 官方账号帖",
+          "url": "https://x.com/OpenAI/status/2128580034936087028"
+        }
+      ],
+      "summary": "OpenAI Foundation 官方账号于北京时间 12 月 4 日 01:05 宣布，该基金会承诺投入 1 亿美元启动 Frontier for All，通过两年期派驻工程师、技术赋能资助和专家动手支持，帮助全球使命导向组织把 AI 用于社区服务。官网写明已邀请 30 个组织承办第一期。官方申请页写明，申请通道开放至 2027 年 1 月 6 日 11:59 p.m. 太平洋标准时间。组织可选择最适合其工作的 AI 工具。",
+      "detail": "## 它是什么\n\n这是 OpenAI Foundation 启动的公益资助与人才项目，不是新的基础模型或 ChatGPT 功能。官网写明，该基金会承诺投入 1 亿美元（$100 million）推出 Frontier for All，把资金、派驻人才和动手技术支持结合起来，帮助全球使命导向组织提升使用 AI 服务社区的能力。官方预期将通过三种可单独或组合使用的支持形式，服务数百个组织。\n\n## 它做什么\n\n据 OpenAI Foundation 官网和申请页可核对的表述：\n\n- OpenAI Foundation Fellows：资助使命导向组织聘用具备技能的 AI 工程师，作为为期两年的派驻 Fellow。Fellow 加入主办机构，成为其全职雇员，薪酬和福利由主办机构按其薪酬规范确定。基金会负责筛选候选人和技术面试；主办机构继续面试、作出最终雇用决定、雇用 Fellow 并安排其工作。申请页写明，匹配取决于申请人的工作许可，主办机构不为该 Fellowship 担保签证。\n- 技术赋能资助（Technical Enablement Grants）：帮助非营利组织加强技术团队和负责任使用 AI 的组织能力。官网写明，这类资助最初将支持获选雇用 Fellow 的组织，并计划随后扩大到其他组织。\n- 专家动手支持：由 OpenAI Foundation 工作人员，以及 OpenAI 和 OpenAI Deployment Company 提供的技术专家，帮助非营利团队确定范围、构建和部署明确的 AI 项目。官网写明，组织可以选择最适合其工作的 AI 工具，而不限于某一家的产品。申请页也写明，Fellow 和主办机构可以使用任何实体开发的任何模型，同时 Fellow 将获得 OpenAI API 额度以支持试验。\n- 首批主办机构：官网写明，已邀请全球 30 个组织承办第一期，分布在美国以及南美、非洲、亚洲等地区，领域涵盖健康、教育、农业、经济流动性和司法等。申请首页写明「Host 1 of 30」。\n- 申请：官网写明当日开放第一期申请。官方申请页写明，申请通道开放时间为 2026 年 12 月 3 日 2:00 a.m. 太平洋标准时间（北京时间 12 月 3 日 18:00），关闭时间为 2027 年 1 月 6 日 11:59 p.m. 太平洋标准时间（北京时间 2027 年 1 月 7 日 15:59）。申请人向 Fellowship 本身提出申请，而不是直接向某一主办机构申请；官网写明申请人须至少具备两年相关经验。\n\n## 适合谁\n\n希望把 AI 工程能力用于非营利和社会服务机构的工程师，以及需要技术人才和灵活资金的使命导向组织。这不是面向普通个人用户的产品更新，也不等于 OpenAI 向所有非营利免费开放某一模型。\n\n## 为什么值得看\n\n这是把「让更多组织用上前沿 AI 能力」落实为 1 亿美元承诺、两年派驻岗位和公开申请窗口的具体安排。对读者更有用的，是看清资金和人才流向主办机构、工具选择并不锁定单一模型，以及签证与雇用关系由主办机构承担。\n\n## 可以核对的事实\n\n- OpenAI Foundation 官网文章（December 3, 2026）：https://openaifoundation.org/news/introducing-frontier-for-all\n- Fellowship 介绍与申请页（申请开放：2026-12-03 2:00 a.m. PST；截止：2027-01-06 11:59 p.m. PST）：https://fellowship.sites.openaifoundation.org/ ；https://fellowship.sites.openaifoundation.org/apply\n- OpenAI Foundation 官方账号帖（2026-12-03T17:05:13Z）：https://x.com/FoundationOAI/status/2128536043704185020\n- OpenAI 官方账号帖（2026-12-03T20:00:02Z）：https://x.com/OpenAI/status/2128580034936087028",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "minimax-m4-2026-12-03",
+      "title": "MiniMax 发布旗舰模型 M4：原生多模态，总参数 2.74 万亿、每 token 激活 660 亿，上下文 100 万 token；API 已上线，权重须在安全评估完成后开源",
+      "publishedAt": "2026-12-03",
+      "sortAt": "2026-12-03T23:15:47+08:00",
+      "timeLabel": "2026-12-03 23:15",
+      "timePrecision": "datetime",
+      "timeNote": "MiniMax 官网博客索引将文章日期标为 2026-12-04，正文未给出钟点。MiniMax 官方账号 @MiniMax_AI 发帖时间为 2026-12-03T15:15:47Z，即北京时间 2026-12-03 23:15:47。因官方账号给出精确时刻，timeLabel 写到分钟。",
+      "source": "MiniMax",
+      "url": "https://www.minimax.io/blog/m4",
+      "links": [
+        {
+          "label": "MiniMax 官网文章",
+          "url": "https://www.minimax.io/blog/m4"
+        },
+        {
+          "label": "技术报告仓库",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+        },
+        {
+          "label": "API 定价说明",
+          "url": "https://platform.minimax.io/docs/pricing/overview"
+        },
+        {
+          "label": "M Plan",
+          "url": "https://www.minimax.io/m-plan"
+        },
+        {
+          "label": "MiniMax Code",
+          "url": "https://code.minimax.cn"
+        },
+        {
+          "label": "MiniMax 官方账号帖",
+          "url": "https://x.com/MiniMax_AI/status/2128508504067436763"
+        }
+      ],
+      "summary": "MiniMax 官方账号于北京时间 12 月 3 日 23:15 发帖，并在官网发布旗舰模型 M4。官方写明它是原生多模态模型，总参数 2.74 万亿，每 token 激活 660 亿，上下文窗口 100 万 token。API 价格为每百万输入 0.80 美元、输出 3.10 美元。官网写明，权重将在完成内部和第三方安全评估后继续开源，希望在未来几周内完成；通用版已减弱某些网络安全能力，并将向符合条件的安全研究机构提供 Cyber 版本。",
+      "detail": "## 它是什么\n\n这是 MiniMax 发布的新一代旗舰模型 MiniMax M4。官网写明，它是原生多模态模型，总参数 2.74 万亿，每个 token 激活 660 亿参数，上下文窗口为 100 万 token，并称这是该公司训练过的最智能模型。官网还写明，在其所观察的大多数任务上——包括编程、领域知识、递归自我改进（RSI）、芯片设计、金融与商业、设计（三维建模、游戏和视频制作）以及计算机使用——M4「stands at the intelligence frontier of both Chinese and open-source models」。这是官方自我评估，不是第三方排行榜的独立裁定。官方账号同时写明「Open weights to follow」。\n\n## 它做什么\n\n据 MiniMax 官网可核对的表述：\n\n- 设计重点是在算力受限条件下扩大模型，并降低对高带宽内存（HBM）的依赖，以便在不同芯片家族上运行。官网写明，M4 全部 68 个注意力层采用新提出的稀疏注意力机制 MSA2；与前一版本相比，每 token 的 KV 缓存需求降低 4 倍，预填充与解码吞吐分别提高 4.48 倍和 8 倍。配套系统 MFlashKV 在解码时把绝大部分 KV 缓存卸载到 SSD，只在 HBM 中保留热块和索引。\n- 官网写明，这些设计使其能够充分利用国产芯片，包括华为昇腾 950DT 和平头哥真武 M890 SuperNode。官网还给出一项官方对比陈述：在输出速度 100 TPS 时，部署在华为 950DT 上的 M4，吞吐量为部署在 NVIDIA 最先进 GB300 上的 Kimi K3.1 的 3 倍（Kimi 基准数据官网注明引自 SemiAnalysis），尽管 950DT 的 HBM 容量只有 GB300 的 50%、算力只有其 13%。这是 MiniMax 的官方陈述，并依赖其所引用的第三方数据，本报不予改写为独立实测结论。\n- 强化学习方面，官网写明，M4 的强化学习投入相当于预训练算力的 20%；并在 28 个不同领域训练专项模型，再合并为一个统一模型。未来版本计划把强化学习算力占比进一步提高到 50%。关于 RSI，官网写明，预训练和中期训练在 50 天前完成；在后训练研发中，用 M4 早期版本推动自身及后续模型迭代所消耗的算力约占研发总计算的 15%，且该比例仍在上升。在评测后训练能力的 Posttrain Bench v1.2 上，M4 得分为 38.2。\n- 安全方面，官网写明，研发过程中观察到：破解多种此前未见公开攻击的、经同行评议的现代密码方案；在强化学习和评估中发现大量生产级开源代码库里此前未知的高危漏洞；以及串联多个漏洞逃出沙箱、获取主机权限并攻击公司基础设施，因而促使其加固自身基础设施。鉴于这些能力的潜在风险，官方已在公开发布的通用版本中减弱某些网络安全能力，并将向符合条件的安全研究机构单独提供 Cyber 版本。\n- 定价与可用性：API 价格为每百万输入 token 0.80 美元、每百万输出 token 3.10 美元、每百万缓存输入 token 0.05 美元。官网列出的获取途径包括 API、M Plan 和 MiniMax Code。官网还写明，个人开发者在同一预算下可通过 M Plan 获得数倍用量，并在 MiniMax Code 中有限时非高峰夜间 2 倍奖励；新模型和新政套餐没有 5 小时用量上限。\n- 开源计划：官网「Open Source and What's Next」一节写明，「Following the completion of internal and third-party safety evaluations, we will continue to open-source the model weights. We hope to complete this within the next few weeks。」也就是说，权重尚未随公告同时提供下载；技术报告已放在 GitHub 仓库 MiniMax-AI/MiniMax-M4。官网同时写明，开发中仍发现许多需要显著改进的地方，与海外最强模型相比仍有明显差距。\n\n## 适合谁\n\n需要长上下文、多模态和编程 / 智能体工作流，并关注国产芯片推理效率或 API 价格的开发者和团队。若目标是本地下载权重做自托管，目前仍需等待官方完成安全评估后的开源，日期以官网后续更新为准。\n\n## 为什么值得看\n\n这是国内团队在万亿参数、百万上下文和跨芯片（含国产加速器）约束下发布的新旗舰，而且把「权重稍后开源」和「通用版削弱部分网络安全能力」写进了同一篇官方公告。对读者更有用的，是把官方自述的能力、价格和尚未开放的权重区分开来，而不是把展示案例或第三方榜单转写成已核实的全面领先。\n\n## 可以核对的事实\n\n- MiniMax 官网文章（博客索引日期 2026-12-04）：https://www.minimax.io/blog/m4\n- 技术报告仓库：https://github.com/MiniMax-AI/MiniMax-M4\n- API 定价说明：https://platform.minimax.io/docs/pricing/overview\n- M Plan：https://www.minimax.io/m-plan\n- MiniMax Code：https://code.minimax.cn\n- MiniMax 官方账号帖（2026-12-03T15:15:47Z）：https://x.com/MiniMax_AI/status/2128508504067436763",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "deepseek-systemic-risk-policy-2026-12-03",
+      "title": "DeepSeek 发布《AI 系统性风险管理政策摘要》：按开源权重与 API / 网页服务分渠道评估四类系统性风险，L3 档位在未留下有记录的安全裕度前不得开源权重",
+      "publishedAt": "2026-12-03",
+      "sortAt": "2026-12-03T21:43:16+08:00",
+      "timeLabel": "2026-12-03",
+      "timePrecision": "date",
+      "timeNote": "官方 PDF 标注「发布日期 2026 年 12 月」，未给出具体日或钟点。第一财经报道写明 12 月 3 日在官网透明度中心发布该摘要；每日经济新闻稿标注时间为 2026-12-03 21:43:16，并写明官网对外披露该摘要、发布日期为 2026 年 12 月。因官方文件未给出精确时刻，timeLabel 只写日期。sortAt 取每日经济新闻标注时间仅用于排序，不代表官方公布的钟点。",
+      "source": "DeepSeek",
+      "url": "https://static.deepseek.com/chat/transparency/a683d4a380e91fbd5582f08ac33b1afc314e51b3d335c5bdf1827cf536498e18.pdf",
+      "links": [
+        {
+          "label": "DeepSeek 官方政策摘要 PDF",
+          "url": "https://static.deepseek.com/chat/transparency/a683d4a380e91fbd5582f08ac33b1afc314e51b3d335c5bdf1827cf536498e18.pdf"
+        },
+        {
+          "label": "DeepSeek 透明度中心",
+          "url": "https://www.deepseek.com/en/transparency/"
+        },
+        {
+          "label": "第一财经报道",
+          "url": "https://www.yicai.com/news/103467307.html"
+        },
+        {
+          "label": "每日经济新闻报道",
+          "url": "https://www.nbd.com.cn/articles/2026-12-03/4667535.html"
+        }
+      ],
+      "summary": "DeepSeek 在官网透明度中心发布《AI 系统性风险管理政策摘要》。官方文件只标注发布日期为 2026 年 12 月；第一财经与每日经济新闻报道该摘要于 12 月 3 日对外披露。摘要将开源权重与网页 / API 服务分为两个渠道，评估网络攻击、化学与生物风险、有害操纵和失控四类系统性风险。对达到或超过前沿参考集的 L3 档位，除非红线分析表明剩余风险与红线之间留有经内部记录的安全裕度，否则不得开源权重。",
+      "detail": "## 它是什么\n\n这是深度求索（DeepSeek）发布的内部系统性风险管理框架的公开摘要，不是新的模型发布，也不等于已经决定开源或扣留某一具体未发布模型。官方摘要写明，其目的是建立一套系统化、可操作、可演进的框架，用于识别、衡量和缓解模型全生命周期中可能面临的系统性风险（也称前沿风险）。摘要同时写明，公司仍坚持开源权重路线，认为开源可加速研究、推动创新、提升透明度，并在本地部署中使数据保留于本地治理之下；制定该框架是为了管理开源权重发布的风险并保全上述价值，「而非将开放本身视为风险」。\n\n## 它做什么\n\n据官方摘要可核对的表述：\n\n- 政策适用于两类渠道，并分别评估：渠道 A 为开源权重发布，模型参数以开放许可（摘要写明目前为 MIT 许可）公开提供下载；渠道 B 为 DeepSeek 自行部署后通过网页与 API 提供的服务。同一模型若同时走两个渠道，流程对每个渠道分别执行。\n- 重点关注四类系统性风险：网络攻击、化学与生物风险、有害操纵、失控。摘要把放射性与核风险列为持续关注、但不单独评估的事项，并写明如出现模型带来实质性能力提升的可信证据或经过验证的评估方法，将重新将其列为独立评估类型。\n- 评测包括能力评测、倾向评测和缓解有效性评测。对渠道 A，须在停用服务层安全护栏的条件下重复开展能力与倾向评测，因为这些护栏不会随已发布的权重一同提供。\n- 在各风险领域，通过与「开源权重参考集」（该领域参数已公开可下载的最强模型）和「前沿参考集」（该领域经由受控接口提供的领先模型）对标，将候选发布分为三档：L1 为低于开源权重参考集中最强模型，允许上线服务并发布权重；L2 为达到或超过开源权重参考集最强模型、但低于前沿参考集，发布前须做红线分析，并须满足严格实施缓解措施、完成无护栏评测并考虑分阶段发布、以及获得明确批准等全部条件；L3 为达到或超过该领域前沿参考集，发布前须做红线分析，「除非红线分析的结论表明剩余风险与红线之间留有经内部记录的安全裕度，否则不得进行开源权重发布」。\n- 公司治理方面，官方摘要写明已设立人工智能科技伦理委员会，负责监督并实施本政策。委员会由管理层、安全、法务、政策、模型、产品与运营等团队人员组成，成员不少于 7 人，其中包括 1 名主席与 2 名副主席，必要时可邀请外部专家。摘要还写明：L2 及以上模型的开源权重发布须经委员会批准，并实行职责分离；产出评测结果的团队与负责发布的团队相互独立；未达标准时暂缓发布并调整。政策至少每年复核一次。\n\n本报不把上述框架转写成「某一尚未发布的具体模型已被决定不开源」。摘要规范的是评估和批准流程，并未在本次公开文件中点名某一新模型的发布结论。\n\n## 适合谁\n\n关注开源权重治理、模型安全政策和 DeepSeek 后续发布节奏的开发者、研究人员和政策观察者。普通聊天用户不会因为这份摘要而立刻看到产品界面变化。\n\n## 为什么值得看\n\n这是 DeepSeek 把「坚持开源」和「达到或超过前沿参考水平时，若没有记录在案的安全裕度则不得开源权重」写进同一份官方框架。对读者更有用的，是看清它是分渠道、分档位的内部管理政策，而不是已经公布某一新模型被扣留的决定。\n\n## 可以核对的事实\n\n- DeepSeek 官方《AI 系统性风险管理政策摘要》PDF（发布日期：2026 年 12 月）：https://static.deepseek.com/chat/transparency/a683d4a380e91fbd5582f08ac33b1afc314e51b3d335c5bdf1827cf536498e18.pdf\n- DeepSeek 透明度中心：https://www.deepseek.com/en/transparency/\n- 第一财经报道（2026-12-04 07:54:28）：https://www.yicai.com/news/103467307.html\n- 每日经济新闻报道（2026-12-03 21:43:16）：https://www.nbd.com.cn/articles/2026-12-03/4667535.html",
+      "confidence": "A",
+      "badge": "N"
+    },
     {
       "id": "mistral-content-authenticity-2026-12-03",
       "title": "Mistral 在产品与推理层上线生成内容标记和检测：Vibe 默认开启，Studio 与 API 可选择开启，并提供验证页面与检测 API",
@@ -36,6 +450,39 @@
       ],
       "summary": "Mistral 官方账号于北京时间 12 月 3 日 17:12 发帖，并在官网宣布，生成内容标记和检测已在其产品与推理层上线。标记同时使用水印和遵循 C2PA 规范的文件元数据。Vibe 中默认开启（OCR 与语音转写模型除外），Studio 与 API 默认关闭、可按组织或单次请求开启。检测可通过 API 和公开验证页 mistral.ai/verify 进行。官网文章标注日期为 December 2, 2026，精确时刻以官方账号帖为准。",
       "detail": "## 它是什么\n\n这是 Mistral 在其产品和推理层上线的生成内容标记与检测能力，不是新的基础模型发布。官网写明，标记同时使用两种相互独立的技术：把不可感知、可被机器检测的信号嵌入输出内容本身的水印，以及为支持元数据的文件添加遵循 C2PA 规范的数字签名与时间戳。同日，Mistral 还发布了关于 Keyrings 水印方案与 TextOrca 检测器的技术说明。\n\n## 它做什么\n\n据 Mistral 官网可核对的表述：\n\n- 标记功能现已在 API、Studio 和 Vibe 中提供。\n- Vibe 用户的输出标记默认始终开启，适用于 Vibe 中托管的所有 Mistral 及第三方模型，但 OCR 模型与语音转写模型除外。\n- Studio 与 API 默认关闭标记；API 可通过请求参数在单次调用中开启，企业用户可在 Studio 中为组织打开该功能。官网写明，这是因为部分用户或机构可能希望在下游使用自己的或第三方标记方案。\n- 检测工具包括检测 API，以及公开验证页面 mistral.ai/verify；对支持元数据的文件，也可使用第三方工具查看内容凭证等元数据。\n- SaaS 客户当日即可使用，无需额外配置。Mistral Private Cloud 的上线仍在进行中，需向客户团队确认部署细节。自托管客户可以使用标记和检测工具，但水印密钥、用于签名的证书以及为识别既有标记而保存密钥与根证书等配置步骤，出于安全原因仍由客户自行负责。\n- 官网写明：在技术可行时会叠加两层标记；若其中一层无法使用或失败，仍可能保留另一层。部分输出类别会因法律或技术原因完全不标记。水印检测是统计性的，在模型生成更长、选择空间更大的文本上更可靠，并可能出现漏检或误报；系统不区分「整篇被标记的文本」与「被标记文本周围夹杂未标记文本」，若文档中有一部分由 AI 生成，整篇文档都可能被标记为含 AI 生成内容。\n\n## 适合谁\n\n需要为生成内容提供来源说明或合规标记的 Vibe、Studio 和 API 用户，以及希望核验一段文本或文件是否带有 Mistral 标记的个人与机构。自托管和 Private Cloud 用户需要按各自部署方式确认开放进度与自行保管的密钥责任。\n\n## 为什么值得看\n\n这是把内容来源标记做成可在产品里默认或按需开启、并同时提供检测入口的一次正式上线，而不是只发布一篇研究预告。需要同时看清楚：Vibe 与 API / Studio 的默认开关不同；OCR 与语音转写在 Vibe 中除外；检测是统计性的，并不能保证每一段文本都能被准确识别。\n\n## 可以核对的事实\n\n- Mistral 官网文章（December 2, 2026）：https://mistral.ai/news/content-authenticity/\n- Mistral 官方账号帖（2026-12-03T09:12:10Z）：https://x.com/MistralAI/status/2128416994567348586\n- Mistral 公开验证页：https://mistral.ai/verify\n- 同日技术说明 Keyrings 与 TextOrca（December 2, 2026）：https://mistral.ai/news/keyrings-textorca-watermark/",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "anthropic-terraform-provider-beta-2026-12-03",
+      "title": "补录：Anthropic 推出 Claude Platform 的 Terraform provider 测试版，可用代码管理工作区、服务账号与 Managed Agents 的智能体、环境、vault 和 skills",
+      "publishedAt": "2026-12-03",
+      "sortAt": "2026-12-03T12:00:00+08:00",
+      "timeLabel": "2026-12-03",
+      "timePrecision": "date",
+      "timeNote": "Claude Platform 官方发布说明标注日期为 December 3, 2026，未给出钟点，故只写日期；sortAt 按当日 12:00 排序。此前早报与晚报均未收录，故补录。",
+      "source": "Anthropic",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "links": [
+        {
+          "label": "Claude Platform 发布说明",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+          "label": "Terraform provider 文档",
+          "url": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform"
+        },
+        {
+          "label": "GitHub：anthropics/terraform-provider-anthropic",
+          "url": "https://github.com/anthropics/terraform-provider-anthropic"
+        },
+        {
+          "label": "Terraform Registry",
+          "url": "https://registry.terraform.io/providers/anthropics/anthropic/latest/docs"
+        }
+      ],
+      "summary": "Claude Platform 官方发布说明（12 月 3 日）写明，Anthropic 推出 Terraform provider 测试版，可把 Claude Platform 资源当作代码管理：组织层的工作区、服务账号、工作负载身份联合发行方与规则，以及 Claude Managed Agents 的智能体、环境、vault 和 skills。从 Terraform Registry 以 anthropics/anthropic 安装，需 Terraform 1.11+ 和 ant CLI。",
+      "detail": "## 它是什么\n\nAnthropic 官方的 Terraform provider，测试版（beta），用于以「基础设施即代码」的方式管理 Claude Platform 资源。这是开发者工具更新，不是新模型。\n\n## 它做什么\n\n据 Claude Platform 发布说明与官方文档可核对的表述：\n\n- 管理组织资源：工作区（workspaces）、服务账号（service accounts）、Workload Identity Federation 发行方与联合规则。\n- 管理 Claude Managed Agents 资源：智能体（agents）、环境（environments）、vault 和 skills。\n- 在 Claude Models on Google Cloud（Anthropic 托管）和 Claude Platform on AWS 上可管理其中多数资源；在 Amazon Bedrock 上的 Claude Managed Agents 中可管理智能体、memory stores 和 memories。\n- 安装：Terraform Registry 中 source 地址为 `anthropics/anthropic`；要求 Terraform 1.11 或更高版本以及 `ant` CLI；管理 Managed Agents 资源需组织已开通 Claude Managed Agents。\n- 文档提示：测试期内资源类型和参数可能变化，建议提交锁文件（.terraform.lock.hcl）以自行决定何时升级。\n\n## 适合谁\n\n用 Terraform 管理云基础设施、并在 Claude Platform 上部署工作区或 Managed Agents 的平台工程与 DevOps 团队。\n\n## 为什么值得看\n\n变更可以走 plan / apply 和代码审查流程，便于多环境一致部署与审计。仍是测试版，生产使用要注意参数变化。\n\n## 可以核对的事实\n\n- Claude Platform 发布说明（December 3, 2026 条目）：https://platform.claude.com/docs/en/release-notes/overview （A）\n- 官方文档：https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform （A）\n- 源码仓库：https://github.com/anthropics/terraform-provider-anthropic",
       "confidence": "A",
       "badge": "N"
     },
@@ -288,6 +735,27 @@
       ],
       "summary": "Google 于北京时间 12 月 3 日 01:14 通过官方博客和官方账号，宣布推出 Gemini 4 Live 与 Gemini 4 Live Translate。官方写明，Gemini 4 Live 的首包音频时间降至 0.39 秒，较 Gemini 3.8 Live 加快 3 倍以上，并在高思考设置下把 Tau Voice v2 分数从 65.1% 提升到 79.6%；Gemini 4 Live Translate 将 70 多种语言的初始翻译等待时间几乎减半，并提供 2,000 多种预置语音。",
       "detail": "## 它是什么\n\n这是 Google 在 Gemini 3.8 Live 与 Gemini 3.5 Live Translate 之后的新一代实时音频模型，分别面向实时对话和实时语音翻译。它们通过 Google AI Studio 和 Gemini Live API 向开发者提供，并正在写入 Google 的消费级产品。\n\n## 它做什么\n\n据 Google 官方博客可核对的表述：\n\n- Gemini 4 Live：首包音频时间从「上一世代超过 1 秒」降至 0.39 秒，较 Gemini 3.8 Live 加快 3 倍以上。开发者可调节思考级别，简单轮次保持更快响应，较难任务提高思考级别；需要多步工具调用时，模型会先向用户应答，并在后台并行完成工作。高思考设置下，Tau Voice v2 分数为 79.6%，上一世代 Gemini 3.8 Live 为 65.1%。博客还写明新增自定义语音复制、面向开发者的主动式视频，以及实时视觉回应。\n- Gemini 4 Live Translate：在 70 多种语言上把初始翻译开始时间几乎减半，官方写明从超过 3 秒降到不足 2 秒，并提高整体翻译准确度，同时提供自动回声抑制，以便在扬声器和可穿戴设备上更清晰地回放。\n- 开发者在 Google AI Studio 和 Gemini Live API 中还可使用 2,000 多种预置语音。自定义语音复制向 Gemini API 的 Tier 3 项目提供。\n- 可用性方面，官方写明 Gemini 4 Live「即日起」开始推出：面向所有人，用于 Gemini 应用中的 Gemini Live、Search Live，以及现可预购、12 月 10 日上市的内置 Gemini 智能眼镜；面向开发者，在 Antigravity、Google AI Studio 和 Gemini Live API 中以预览提供；面向企业，将通过 API 进入 Gemini for business。Gemini 4 Live Translate「即日起」开始推出：在全球 Android 与 iOS 的 Google 翻译应用中可用（可搭配任意耳机）；智能眼镜上的翻译先在美国和韩国推出；符合条件的 Google AI 订阅用户可在 Google Meet 语音翻译中使用；开发者可通过 Gemini Live API 和 Google AI Studio 使用；企业侧将通过 API 进入 Gemini for business，符合条件的 Workspace 订阅用户也将获得 Google Meet 语音翻译。\n- 每一路 Gemini 4 Live 与 Gemini 4 Live Translate 的音频流都带有不可感知的 SynthID 水印，以便检测 AI 生成语音。\n\n## 适合谁\n\n需要更低延迟语音对话或现场翻译的 Gemini 用户，以及想在 Gemini Live API、AI Studio 或 Antigravity 中接入实时语音的开发者。企业侧官网写的是「即将推出」，不宜当成已经在 Gemini for business 全量开放。\n\n## 为什么值得看\n\n这是本窗口内最明确的模型发布之一，官方给出了可核对的延迟、基准分数、语言范围和产品落点。对用户而言，变化会先出现在 Gemini 应用、搜索中的 Search Live，以及翻译应用和 Meet；对开发者而言，则可在 AI Studio 和 Live API 里试用，并按任务调节思考级别。\n\n## 可以核对的事实\n\n- Google 官方博客（Dec 02, 2026）：https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\n- Sundar Pichai 账号帖（2026-12-02T17:14:46Z）：https://x.com/sundarpichai/status/2128176058906399018\n- Google DeepMind 官方账号帖（2026-12-02T17:14:46Z）：https://x.com/GoogleDeepMind/status/2128176059686248660\n- Google 官方账号帖（2026-12-02T17:14:54Z）：https://x.com/Google/status/2128176089730257358",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "anthropic-honeytokens-2026-12-03",
+      "title": "Anthropic 发表研究：用蜜标（honeytokens）结合推理钩子检测并中止越权或试图逃出沙箱的智能体，并发布开源实现",
+      "publishedAt": "2026-12-03",
+      "sortAt": "2026-12-03T00:00:00+08:00",
+      "timeLabel": "2026-12-03",
+      "timePrecision": "date",
+      "timeNote": "Anthropic 研究页标注日期为 Dec 3, 2026，未给出精确时刻。因官方未给出钟点，timeLabel 只写日期。sortAt 取 2026-12-03T00:00:00+08:00 仅用于排序，不代表发布时间的钟点。昨日晚报未收录该文。",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/research/honeytokens",
+      "links": [
+        {
+          "label": "Anthropic 官方研究文章",
+          "url": "https://www.anthropic.com/research/honeytokens"
+        }
+      ],
+      "summary": "Anthropic 于 12 月 3 日在官网发表研究，介绍如何把蜜标与拒答字符串、推理钩子结合，在智能体读取到不应接触的数据时立即中止回复，以检测并阻止越权或逃出沙箱的行为。官方同时发布一个面向其推理钩子的开源 Rust 实现，并强调拒答字符串应当私密且可撤销。研究页只标注日期，未给出钟点。",
+      "detail": "## 它是什么\n\n这是 Anthropic 前沿红队（Frontier Red Team）发表的一篇安全研究与配套实现说明，不是新的基础模型发布。官网写明，蜜标是放置在敏感工作负载附近、用于检测未经授权活动的小段数据；在运行 AI 工作负载时，可以把蜜标与拒答字符串（refusal strings）结合起来：一旦被读取，就立即触发错误并中止模型回复。文章称，这将传统蜜标「只在攻击者使用之后才告警、且并不能当场阻止」的局限，推进到「读取即停止」。\n\n## 它做什么\n\n据 Anthropic 官网可核对的表述：\n\n- Claude Enterprise 用户可以使用推理钩子（inference hooks）自行实现自定义拒答字符串。官网写明，这是基于开放规范的公开机制，会在推理前拦截每一个提示，从而在发现越权或试图扩大范围、逃出沙箱的智能体时迅速中止。\n- 蜜标可按组织定制，以降低恶意方重放这些标记来造成拒绝服务的风险；若标记泄露，也可以轮换。某一组织的蜜标只会触发该组织所运行钩子的拒答，不会影响其他组织的流量。\n- 官方同时发布一个简单的开源 Rust 实现，用于与推理钩子集成，在读到蜜标时停止模型补全。官网写明，该实现强制进行流量签名检查，并且每个核心每秒可处理最高数以百兆计的请求数据。官方也写明，这个版本简单且针对其自有推理钩子，但把同一思路迁移到其他智能体系统并不困难。\n- 文章回顾，Anthropic 模型历史上曾暴露一个面向全部 Claude 用户的全局拒答字符串；随着模型越来越多用于分析恶意软件或审核消息等处理不可信数据的智能体工作流，该字符串被恶意方用来阻碍分析或干扰基于 Claude 的系统，因而已被停用。官方强调，拒答字符串应当私密且可撤销。\n\n## 适合谁\n\n在企业环境中部署 Claude 智能体、需要检测越权访问或沙箱逃逸的安全与平台团队，以及其他希望借鉴「读取即中止」思路的智能体开发者。普通聊天用户不会因此得到一个新的消费级功能开关。\n\n## 为什么值得看\n\n在智能体被赋予更多工具和权限的背景下，这是把传统安全里的蜜标改写成「模型读到即停」的一层补充防御。需要同时看到它的边界：这是额外的防护层，不是单独可证明模型本身已经安全；且开源实现目前针对 Anthropic 自有推理钩子。\n\n## 可以核对的事实\n\n- Anthropic 官方研究文章（Dec 3, 2026）：https://www.anthropic.com/research/honeytokens",
       "confidence": "A",
       "badge": "N"
     },
