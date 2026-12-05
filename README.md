@@ -14,10 +14,10 @@
 - [已过期归档](#archived)
 - [说明](#notes)
 
-## 今日版：2026-12-04
+## 今日版：2026-12-05
 
-- 核实时间：2026-12-04 20:30（北京时间）
-- 新增：1 条；补录：0 条；急报：0 条；过期：2 条
+- 核实时间：2026-12-05 20:30（北京时间）
+- 新增：2 条；补录：0 条；急报：0 条；过期：3 条
 - 历史版本见 [`archive/`](archive/)。
 
 <a name="urgent"></a>
@@ -393,6 +393,11 @@
 - 截止：即日起至 2026-12-06 23:59（北京时间），仅限 TRAE 中国版新注册用户
 - 可达性：能直接领（国内产品，新注册用户；**无需绑卡、免费账号可用**以官方公告与客户端显示为准，公告未提绑卡）
 
+#### Runable · 免费档每天 1,500 credits（2026-12-05 20:30 新增，官方定价页已核实）
+- 内容：AI 工作台 Runable：免费档每天给 1,500 credits，可做网站与应用搭建、幻灯片、图片、文档与研究，含 Notetaker 与 Flow 工具、3000+ 插件。官方定价页：https://runable.com/pricing
+- 额度：免费档每天 1,500 credits，当日重置、不结转；每月免费上限 15,000 credits（官方 FAQ 口径，经聚合站转述）；视频生成不在免费档，需 Pro / Max 付费档；免费档官方定价页写明“无需订阅”，绑卡要求官方定价页未提
+- 截止：长期免费档（官方未写结束日）；每日额度当日有效
+
 <a name="overseas"></a>
 ### 进行中：需要海外账号 / 地区受限
 
@@ -461,12 +466,6 @@
 - 额度：新账号 10–88 credits（因国家而异，注册后可见），无需绑卡；无水印、credits 不过期、可商用；生成前请核对本次生成的费用显示，官网首页提示“生成前查看费用”。官网：https://www.aivideofree.com/
 - 截止：长期（官方未给截止日）
 - 限制：海外站点（新加坡团队）；大陆可达性未知，免费额度因国家而异，以注册页显示为准
-
-#### Kiro（AWS）· Kiroween 2026 黑客松参与者赠 credit（2026-11-03 20:30 新增，Devpost 官方资源页已核实）
-- 内容：报名参加 Kiroween 2026 黑客松并提交 Kiro 用户 ID，可申请一次性 4000 Kiro Credits，在投稿期内使用；须有 Kiro 账号并在 Devpost 注册，官方称 48 个工作小时内审核发放。官方资源页：https://kiroween.devpost.com/resources
-- 额度：4000 Credits，一次性发放、不补发；仅限黑客松参与者，非面向所有用户；绑卡要求官方资源页未提
-- 截止：申请已于 2026-12-01 12:00（PT，北京时间 12-02 04:00）截止（2026-12-02 20:30 更新：申请窗口已过）；兑换码须在 2026-12-04 前兑换，兑换后 Credits 至 2026-12-31 23:59（PT）过期
-- 限制：需 Kiro 账号与 Devpost 注册；美元定价产品，大陆可达性以账号实际为准
 
 #### OpenRouter · Crouton Alpha 隐身模型（2026-11-04 20:30 新增，官方模型页已核实）
 - 内容：匿名第三方提供方在 OpenRouter 上线的隐身推理模型 `stealth/crouton-alpha`，面向高频重复的 Agent 子任务、工具调用与文档分析；支持文本、图像、视频、文件与音频输入，返回文本，支持工具调用与结构化输出。官方模型页：https://openrouter.ai/stealth/crouton-alpha
@@ -546,11 +545,11 @@
 - 截止：月度额度（自 2026 年 9 月 23 日起上线）；长期机制，以官方页为准
 - 限制：需海外 Google 服务；中国大陆资格以实际可用为准
 
-#### Devin · SWE-2 / SWE-2 Flash / SWE-2.1 免费规则更新（2026-12-01 20:30 更新：SWE-2.1 自助套餐限免至 12-08 PT；SWE-2 自助套餐限免窗口已结束，官方博客与文档已核实）
-- 内容：Cognition 官方博客 2026-11-04 发布：SWE-2 的轻量版编码模型 SWE-2 Flash（基于 Thinking Machines Inkling-Small，276B 总参 / 12B 激活），在 Devin Desktop 和 Devin CLI 内免费使用；仅限这两个客户端入口，无独立 API、无公开权重。2026-11-12 官方博客更新：SWE-2 在 Desktop / CLI 对 Teams / Pro / Max 付费套餐转为永久免费权益；Teams 新增 Free mode，每用户 2 个并发免费 SWE-2 云端会话；SWE-2 Flash 在 Free 档可用 Medium，High / Max 需付费档。官方博客：https://cognition.com/blog/swe-2-flash ；Teams 博客：https://devin.ai/blog/devin-teams-plan ；2026-11-24 官方博客发布 SWE-2.1：自助套餐（Pro / Max / Teams）在 Desktop 与 CLI 内免费使用，不含 SWE-2.1 Ultrafast，不适用于 Devin 云端会话。官方博客：https://cognition.com/blog/swe-2-1 ；官方文档：https://docs.devin.ai/desktop/models
+#### Devin · SWE-2 / SWE-2 Flash / SWE-2.1 免费规则更新（2026-12-05 20:30 更新：SWE-2 Flash 免费窗口已结束；SWE-2.1 自助套餐限免至 12-08 PT，官方博客与文档已核实）
+- 内容：Cognition 官方博客 2026-11-04 发布：SWE-2 的轻量版编码模型 SWE-2 Flash（基于 Thinking Machines Inkling-Small，276B 总参 / 12B 激活），在 Devin Desktop 和 Devin CLI 内免费使用；仅限这两个客户端入口，无独立 API、无公开权重。2026-11-12 官方博客更新：SWE-2 在 Desktop / CLI 对 Teams / Pro / Max 付费套餐转为永久免费权益；Teams 新增 Free mode，每用户 2 个并发免费 SWE-2 云端会话。2026-11-24 官方博客发布 SWE-2.1：自助套餐（Pro / Max / Teams）在 Desktop 与 CLI 内免费使用，不含 SWE-2.1 Ultrafast，不适用于 Devin 云端会话。2026-12-05 20:30 更新：SWE-2 Flash 免费窗口已结束，见“已过期归档”区。官方博客：https://cognition.com/blog/swe-2-flash ；Teams 博客：https://devin.ai/blog/devin-teams-plan ；SWE-2.1 官方博客：https://cognition.com/blog/swe-2-1 ；官方文档：https://docs.devin.ai/desktop/models
 - 额度：免费使用，官方未公布每日次数或 Token 数字；SWE-2 Flash 免费期后官方文档写 $0.10 输入 / $0.50 输出每百万 Token（本次官方文档页未直接读到该价目，以文档页为准）；官方页未写需绑卡
-- 截止：SWE-2.1 自助套餐限免至 2026-12-08（太平洋时间，约北京时间 12 月 9 日下午；官方博客与文档已核实），12 月 9 日起按 $0.50 输入 / $2.50 输出 / $0.05 缓存读取每百万 Token 计费至 2027-01-30；SWE-2 Flash 免费至 2026-12-04 18:00 UTC（北京时间 2026-12-05 02:00）；SWE-2 自助套餐限免窗口已于 11 月 30 日结束，付费套餐（Teams / Pro / Max）内 Desktop / CLI 的 SWE-2 仍为永久免费权益
-- 限制：需海外账号（Devin）；海外服务，账号、网络与数据合规请自行确认，公司代码勿乱传；SWE-2 永久免费限付费套餐，免费档仅 SWE-2 Flash Medium 与 Teams Free mode 的 2 个并发会话；SWE-2.1 限免仅限已有付费自助套餐，Free 套餐是否包含官方文档未写明，不要写免费注册即领
+- 截止：SWE-2.1 自助套餐限免至 2026-12-08（太平洋时间，约北京时间 12 月 9 日下午；官方博客与文档已核实），12 月 9 日起按 $0.50 输入 / $2.50 输出 / $0.05 缓存读取每百万 Token 计费至 2027-01-30；SWE-2 Flash 免费窗口已于 2026-12-04 18:00 UTC（北京时间 2026-12-05 02:00）结束；SWE-2 自助套餐限免窗口已于 11 月 30 日结束，付费套餐（Teams / Pro / Max）内 Desktop / CLI 的 SWE-2 仍为永久免费权益
+- 限制：需海外账号（Devin）；海外服务，账号、网络与数据合规请自行确认，公司代码勿乱传；SWE-2 永久免费限付费套餐，Teams Free mode 的 2 个并发会话仍为免费权益；SWE-2.1 限免仅限已有付费自助套餐，Free 套餐是否包含官方文档未写明，不要写免费注册即领
 
 #### Nous Portal · LongCat-2.5 免费一周（2026-11-09 20:30 新增，免费状态官方 Portal 页已核实；截止约 11 月 13 日为多源推断）
 - 内容：美团 LongCat-2.5（1.6T 总参、约 48B 激活、1M 上下文）在 Nous Portal 内免费使用一周；Portal 首页明确列出“LongCat-2.5:Free FREE”，即按 $0 计价的免费路由，无 Token 总量额度。2026-11-14 20:30 复核官方 Portal 页仍标 FREE、仍可免费调用。官方 Portal：https://portal.nousresearch.com/
@@ -1038,10 +1037,10 @@
 - 截止：官方未公布兑换截止日；免费期自兑换起 1 个月
 - 限制：仅限欧洲用户（官方未公布国家名单，以兑换页实际资格为准）；需海外账号；大陆用户不可按该条款领取
 
-#### Openference · GLM-5.3-Flash / DeepSeek V4.1 Flash / OFL-26B 免费路由（2026-11-30 20:30 新增，官方免费模型页已核实）
-- 内容：第三方推理网关 Openference 免费模型页列出 3 条限时免费路由，调用按 $0 计费、不占套餐额度、不扣信用余额；仅支持流式调用（须 `stream: true`，否则返回 400）。官方免费模型页：https://openference.com/free-ai-api ；文档：https://docs.openference.com/billing/plans
-- 额度：三条模型输入、输出均为 $0：GLM-5.3-Flash-Free（1M 上下文，含视觉与工具调用）、DeepSeek-V4.1-Flash-1017-Free（1M，含视觉与工具调用）、OFL-26B-Uncensored-Free（192K，无视觉、有工具调用）；无套餐账号须账户至少有 $1 信用余额作门槛（免费调用不扣该余额），已订阅 Minion / Boss / Teams 则无此要求；另有公平使用限制（并发与每日额度），超限返回 429，具体每日次数官方未公布，以接口与仪表盘为准
-- 截止：官方按 UTC、含最后一个免费日：GLM-5.3-Flash-Free 至 2026-12-04 23:59:59 UTC（北京时间 2026-12-05 07:59:59）；另两条至 2026-12-31 23:59:59 UTC（北京时间 2027-01-01 07:59:59）
+#### Openference · DeepSeek V4.1 Flash / Inkling-2-Mini / Qwen4-35B 免费路由（2026-12-05 20:30 更新：GLM 通道已结束，DeepSeek 延期至 2027-01-31，新增 Qwen4 通道，官方免费模型页已核实）
+- 内容：第三方推理网关 Openference 免费模型页列出 3 条限时免费路由，调用按 $0 计费、不占套餐额度、不扣信用余额；仅支持流式调用（须 `stream: true`，否则返回 400）。2026-12-05 20:30 直读官方免费模型页复核：GLM-5.3-Flash-Free 已标“Already over”（最后免费日 2026-12-04），DeepSeek 通道延期至 2027-01-31，OFL-26B 通道更名为 Inkling-2-Mini-Uncensored-Free，新增 Qwen4-35B-A3B-Uncensored-Free。官方免费模型页：https://openference.com/free-ai-api ；文档：https://docs.openference.com/billing/plans
+- 额度：三条模型输入、输出均为 $0：DeepSeek-V4.1-Flash-1017-Free（1M 上下文，含视觉与工具调用）、Inkling-2-Mini-Uncensored-Free（256K，含视觉与工具调用）、Qwen4-35B-A3B-Uncensored-Free（256K，含视觉与工具调用）；无套餐账号须账户至少有 $1 信用余额作门槛（免费调用不扣该余额），已订阅 Minion / Boss / Teams 则无此要求；另有公平使用限制（并发与每日额度），超限返回 429，具体每日次数官方未公布，以接口与仪表盘为准
+- 截止：官方按 UTC、含最后一个免费日：DeepSeek-V4.1-Flash-1017-Free 至 2027-01-31；Inkling-2-Mini-Uncensored-Free 至 2026-12-31；Qwen4-35B-A3B-Uncensored-Free 至 2026-12-11；GLM-5.3-Flash-Free 已于 2026-12-04 结束
 - 限制：需海外账号；英文站点、美元计价；无套餐须先准备至少 $1 余额；大陆注册与支付可达性以实际为准
 
 #### 腾讯 WorkBuddy · DeepSeek V4.1 Flash 免费 12 月 1–14 日（2026-12-01 20:30 新增，官方账号已核实）
@@ -1116,14 +1115,22 @@
 - 额度：AI Gateway 内两模型免费调用；官方 changelog 未写每人额度数字；自家 `s3-pro-free` 按公平使用限制、无低延迟与数据保障，适合评估与开发、非实时场景；此前免费模型 `s2.1-pro-free` 已于 11 月 30 日下线，旧调用会按付费模型计费，不要再用
 - 截止：AI Gateway 免费至 2026-12-31（官方未注年份，按 2026 年理解）；自家 `s3-pro-free` 截止未知（官方文档未写结束日）
 - 限制：需海外账号（Vercel / Fish Audio）；大陆可达性未知
+
+#### Manus · 免费档每日 300 credits + 校园计划（2026-12-05 20:30 新增，多源交叉、官方未核实）
+- 内容：通用 AI Agent Manus：免费档 $0，含 1,000 starter credits 与每天刷新 300 免费 credits；校园计划面向合作院校在读学生、校友与教职工，.edu 邮箱验证后即得同额 credits，推荐新学生另得奖励。官方校园规则页已确认计划存在与资格（学生 / 校友 / 教职工、年满 18 岁、须在合作院校名单内），额度数字本次未在官方规则页读到原文，口径来自两家聚合渠道一致转述，官方页核实后去掉未核实标注。官方校园规则页：https://manus.im/edu/rules ；官方站：https://manus.im/
+- 额度：免费档：1,000 starter credits + 每天 300 credits（每日刷新）；校园计划同额，另有推荐奖励（官方规则写奖励数额可能调整，以官方页为准）；额度按 Agent 任务消耗，免费档可用模型与限速以账号内显示为准；无需绑卡（各来源未提）
+- 截止：长期免费档与校园计划（官方未写结束日）；每日 300 credits 当日刷新、不结转
+- 限制：校园计划仅限合作院校在读学生、校友与教职工，须 .edu 邮箱验证、学校须在合作名单内；免费档注册需邮箱账号，大陆可达性以实际为准
 <a name="expiring"></a>
 ### 即将到期：3–5 天内
 
+- 华为云码道 CodeArts · 小红书 Skill 创新赛送积分至 12 月 5 日 23:59:59（今晚截止）。
 - 字节 TRAE 中国版 · 新注册用户免费体验 MiniMax-M4 至 12 月 6 日 23:59。
-- Kiro（AWS）· Kiroween 黑客松兑换码须在 12 月 4 日前兑换（申请已截止）。
-- Devin · SWE-2 Flash 免费至 12 月 4 日 18:00 UTC（北京时间 12 月 5 日 02:00）。
-- Openference · GLM-5.3-Flash-Free 免费至 12 月 4 日（UTC，北京时间 12 月 5 日 07:59）。
 - 字节 TRAE 国内版 · 邀请好友得积分至 12 月 7 日 00:00。
+- Devin · SWE-2.1 自助套餐限免至 12 月 8 日（太平洋时间，约北京时间 12 月 9 日下午）。
+- 月之暗面 Kimi · Kimi for Science 首期申请截止 12 月 8 日。
+- 无问 AI · 兑换码限期包至 12 月 9 日 11:51 清零。
+- QA.tech · MCP 兑换码 PHMCP 额外 50 credits 至 12 月 9 日。
 - OpenCode · Hy4 flash Free 约至 11 月 29 日（OpenCode X 口径；2026-12-02 20:30 再次复核官方模型页仍标免费，继续观察）。
 - Perplexity Decider v1.3 / Decider Flash v1.3 `:free` 约至 11 月 19 日（2026-11-21 20:30 复核官方模型页仍标免费、仍可免费调用，估计未兑现，继续观察）。
 
@@ -1212,8 +1219,19 @@
 #### 阿里 千问办公 · 新注册 2,000 积分 + 每日登录 100 积分（声称）
 - 原因：仅一家聚合站（赛博鸡蛋 2026-12-03）称阿里云权益中心官方卡片仍在架“千问办公 免费体验”：新注册 2,000 积分、每日登录送 100 积分，卡片未写截止日；官方权益页本次未直接读到原文，未确认前不进正文。来源：https://saibodan.com/episodes/deals-2026-12-03
 
+#### AgentRouter · 新用户 $50 API 额度（声称，第三方代理网关、非原厂商免费）
+- 原因：聚合站 2026-12-05 称经邀请链接注册得 $50 API 额度、无需绑卡，可调 Claude Opus 5、GPT-6.1 Sol 等；但 AgentRouter 是社区运营的第三方代理网关（单 Key 转发多家厂商模型），不是原厂商授权免费，额度按其内部汇率结算（约 4 倍标准价），另有每日签到 $25 的说法未核实；按不碰中转站 / 共享 Key 的口径，不进正文。官方站：https://agentrouter.org/
+
 <a name="archived"></a>
 ### 已过期归档
+
+#### Kiro（AWS）· Kiroween 2026 黑客松参与者赠 credit
+- 内容：报名参加 Kiroween 2026 黑客松并提交 Kiro 用户 ID，可申请一次性 4000 Kiro Credits；须有 Kiro 账号并在 Devpost 注册。官方资源页：https://kiroween.devpost.com/resources
+- 截止：申请已于 2026-12-01 12:00（PT）截止，兑换码须在 2026-12-04 前兑换，已到期；2026-12-05 20:30 晚间汇总时移入归档；已兑换的 Credits 至 2026-12-31 23:59（PT）过期
+
+#### Devin · SWE-2 Flash 免费窗口
+- 内容：SWE-2 Flash 在 Devin Desktop 和 Devin CLI 内免费使用；仅限这两个客户端入口，无独立 API。官方博客：https://cognition.com/blog/swe-2-flash
+- 截止：免费至 2026-12-04 18:00 UTC（北京时间 2026-12-05 02:00）已到期；2026-12-05 20:30 晚间汇总时移入归档；SWE-2.1 自助套餐限免至 12 月 8 日（太平洋时间）仍在进行，见「进行中：需要海外账号 / 地区受限」区
 
 #### Caveduck / 鴨答鴨答 · Hot Time 指定 Gemini 模型限时免费
 - 内容：2026-12-03 20:00–22:59（北京时间）3 小时内，角色对话使用指定 Gemini 模型不消耗翅膀。官方公告：https://caveduck.io/zh-Hant/notice/518
