@@ -1,11 +1,85 @@
 {
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-06",
   "timezone": "Asia/Shanghai",
   "preview": 10,
   "empty": false,
   "emptyMessage": "今日暂无重要资讯，晚间 19:30 起每日更新",
-  "note": "2026-12-05 晚报（北京时间）整理：新录入 9 条（含 2 条补录），已与今日早报条目合并，按 sortAt 从新到旧排列。9 条为：NYT 报道与中国有关黑客用 AI 工具 Artex 入侵 CIA、FBI 等系统（可信度 B）；OpenAI 发布论文称否定光滑四维庞加莱猜想（可信度 A）；皮查伊称 Gemini 4 Neon 累计 Token 破 100 万亿（可信度 A）；New Scientist 报道 OpenAI 矩阵乘法论文含首个超线性布尔电路下界（可信度 B）；英伟达延迟提交 10-Q 并披露内控重大缺陷（可信度 A）；FT 报道 Anthropic、OpenAI 权重防护处于或低于 RAND SL-3（可信度 B）；Anthropic Fellows 具身安全研究 HHH Robots（可信度 A）；补录 Cognition 780 亿美元估值融资（可信度 A）；补录 Baseten 30 亿美元 G 轮（可信度 A）。",
+  "note": "2026-12-06 晚报（北京时间）整理：新录入 5 条（含 3 条补录），已与今日早报 4 条合并，按 sortAt 从新到旧排列。5 条为：FBI 发布 ARTEX 等「超级智能」框架自动化攻击公告（可信度 A）；伯克利 BAIR 发布 FantasticML 基准，45/48 项任务智能体超人类 SOTA（可信度 A）；补录 YouTube 将完全 AI 生成音乐排除出订阅分成（可信度 A）；补录 Chrome 2027-03-15 起不信任 P-256 CA 密钥（可信度 A）；补录微软研究院开源智能体框架 Freehand（可信度 A）。",
   "items": [
+    {
+      "id": "google-antigravity-5m-wau-gemini-quota-reset-2026-12-06",
+      "title": "Google Antigravity 周活跃用户突破 500 万，负责人 Varun Mohan 宣布为所有用户重置 Gemini 额度，皮查伊转发",
+      "publishedAt": "2026-12-06",
+      "sortAt": "2026-12-06T06:05:13+08:00",
+      "timeLabel": "2026-12-06 06:05",
+      "timePrecision": "datetime",
+      "timeNote": "Varun Mohan（X 简介：building @antigravity @GoogleDeepMind）本人 X 账号 @_mohansolo 发帖时间为 2026-12-05T22:05:13Z，即北京时间 2026-12-06 06:05；Google CEO Sundar Pichai 于 2026-12-05T22:23:17Z（北京时间 06:23）引用转发。因官方人员账号给出精确时刻，timeLabel 写到分钟。",
+      "source": "Varun Mohan（Google DeepMind Antigravity）X 账号；Sundar Pichai X 账号",
+      "url": "https://x.com/_mohansolo/status/2129336314948681895",
+      "links": [
+        {
+          "label": "@_mohansolo 原帖",
+          "url": "https://x.com/_mohansolo/status/2129336314948681895"
+        },
+        {
+          "label": "@sundarpichai 引用转发",
+          "url": "https://x.com/sundarpichai/status/2129340863381942277"
+        }
+      ],
+      "summary": "Google 智能体编程平台 Antigravity 的负责人 Varun Mohan 发帖称，Antigravity 周活跃用户已达 500 万，并宣布「为所有人重置 Gemini 额度」；Google CEO 皮查伊引用转发称自己也会享受这次重置。帖子未说明重置的具体范围和规则。官方人员发布，可信度 A。",
+      "detail": "## 它是什么\n\nGoogle DeepMind 旗下智能体编程平台 Antigravity 的负责人 Varun Mohan（X 简介写明 building @antigravity @GoogleDeepMind）在个人 X 账号发布的用户数据与额度调整，Google CEO Sundar Pichai 随后引用转发。这是官方人员在社交平台的披露，不是正式博客公告。\n\n## 它做什么\n\n- 披露 Antigravity「增长很快」，周活跃用户（WAU）达到 **500 万**。\n- 宣布为**所有用户重置 Gemini 额度**（Resetting Gemini quota for everyone），并感谢用户、欢迎继续反馈，称「还有更多要来」。\n- 皮查伊引用转发：「I will be enjoying my reset too!!!!」\n- 帖子没有说明重置覆盖哪些套餐、额度类型，也没有给出生效时间细节；以用户在产品内看到的实际额度为准。\n\n## 适合谁\n\n正在使用 Antigravity 或 Gemini 做智能体编程的开发者，尤其是近期遇到额度不足的用户。\n\n## 为什么值得看\n\n12 月 5 日皮查伊披露 Antigravity 日活增长超 60%（见当日条目），这次给出周活 500 万的绝对数字；同时 Antigravity 近期被用户抱怨额度紧张，此次统一重置额度，反映 Google 在用 Gemini 4 Neon 争夺开发者编程场景。数据为公司人员自报。\n\n## 可以核对的事实\n\n- @_mohansolo 原帖（北京时间 2026-12-06 06:05）：https://x.com/_mohansolo/status/2129336314948681895 （A）\n- @sundarpichai 引用转发（北京时间 2026-12-06 06:23）：https://x.com/sundarpichai/status/2129340863381942277 （A）",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "openai-anthropic-joint-statement-cryptography-2026-12-06",
+      "title": "OpenAI 与 Anthropic 发表联合声明：两家在测试未发布模型时分别发现部分互联网密码学存在数学弱点，已报告美国政府；NIST 后量子标准不受影响，两家将自身系统迁移提前到 2027 年上半年",
+      "publishedAt": "2026-12-06",
+      "sortAt": "2026-12-06T01:21:26+08:00",
+      "timeLabel": "2026-12-06 01:21",
+      "timePrecision": "datetime",
+      "timeNote": "两家官网页面标注 December 5, 2026 / Dec 5, 2026（美国时间）。Anthropic 官方 X 账号 @AnthropicAI 发帖时间为 2026-12-05T17:21:26Z，OpenAI 官方 X 账号 @OpenAI 为 2026-12-05T17:21:54Z，即北京时间 2026-12-06 01:21；因官方账号给出精确时刻，timeLabel 写到分钟。",
+      "source": "OpenAI、Anthropic 官方博客与官方 X 账号",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "links": [
+        {
+          "label": "OpenAI 官方联合声明",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        },
+        {
+          "label": "Anthropic 官方联合声明",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "label": "@AnthropicAI 原帖",
+          "url": "https://x.com/AnthropicAI/status/2129264898932899987"
+        },
+        {
+          "label": "@OpenAI 原帖",
+          "url": "https://x.com/OpenAI/status/2129265016436334731"
+        },
+        {
+          "label": "TechCrunch 报道",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        },
+        {
+          "label": "CoinDesk：比特币行情反应",
+          "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
+        },
+        {
+          "label": "The Block 报道",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+        },
+        {
+          "label": "Hacker News 讨论",
+          "url": "https://news.ycombinator.com/item?id=50775641"
+        }
+      ],
+      "summary": "OpenAI 与 Anthropic 同步发布联合声明：两家研究人员近几个月在测试未发布模型时，分别发现保护互联网的部分密码学存在底层数学弱点；称弱点一直存在、不影响 NIST 后量子标准、对公众不构成即时威胁，已第一时间报告美国政府，支持加速迁移到后量子密码，并把自身系统迁移从「数年后」提前到 2027 年上半年。官方声明，可信度 A。",
+      "detail": "## 它是什么\n\nOpenAI 与 Anthropic 两家官网同时发布、内容一致的联合声明（Joint statement on recent advances in cryptography），并由两家官方 X 账号同步转发。声明没有点名具体是哪些算法或系统存在弱点。\n\n## 它做什么\n\n- 两家研究人员在近几个月测试**未发布模型**时，各自独立发现了部分保护互联网的密码学存在弱点。声明称这些弱点在于底层数学、「一直存在」。\n- 声明写明：这些发现**不影响 NIST 的后量子密码标准**，对公众**不构成即时威胁**；也与 Anthropic 此前发表的格密码学论文无关。\n- 两家称已第一时间向美国政府报告，并就披露内容和时机与政府密切协商；美国政府 12 月 2 日的公告中提到了这些发现。\n- 两家「强烈支持」政府加速迁移到后量子密码的呼吁，称新标准基于不同的数学原理，不存在同类弱点；并把自身系统的迁移从「数年后」提前到 **2027 年上半年**，关键系统更早完成。\n- 两家表示已限制这些发现的访问范围、加强最强模型的安全防护，**不公开方法和确切发现时间线**，并在商用与内部模型上加强防护，防止模型被用来开发针对常用密码学的新攻击。声明还引用图灵奖得主密码学家 Shafi Goldwasser 本周的文章，称放慢正当研究并不能阻止对手做出类似发现。\n\n## 适合谁\n\n负责 TLS、SSH、证书、钱包签名等基础设施的安全与运维团队；加密货币从业者；关注 AI 安全与国家安全政策的研究者。\n\n## 为什么值得看\n\n这是两家头部实验室首次联合确认：前沿模型已能在密码分析上做出实质发现，并直接影响政府的后量子迁移节奏。市场已有反应：据 CoinDesk 报道，本周美国国家安全局（NSA）呼吁加快后量子迁移后，社交媒体上关于比特币钱包安全的担忧发酵，比特币一周下跌约 25%，一度跌至约 41,400 美元；联合声明发布后反弹至约 44,600 美元，CoinGlass 数据显示 24 小时内爆仓超过 44.8 亿美元。注意：声明本身没有提到比特币或其签名算法，市场解读不等于官方结论。实际建议是按 NSA / NIST 指引尽快盘点并规划迁移到后量子算法。\n\n## 可以核对的事实\n\n- OpenAI 官方声明（官网标注 2026-12-05）：https://openai.com/index/joint-statement-recent-advances-cryptography/ （A）\n- Anthropic 官方声明（官网标注 2026-12-05）：https://www.anthropic.com/news/joint-statement-cryptography （A）\n- @AnthropicAI 原帖（北京时间 2026-12-06 01:21）：https://x.com/AnthropicAI/status/2129264898932899987 （A）\n- @OpenAI 原帖（北京时间 2026-12-06 01:21）：https://x.com/OpenAI/status/2129265016436334731 （A）\n- TechCrunch：https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/ （B）\n- CoinDesk（比特币价格、爆仓数据）：https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat （B）\n- The Block：https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786 （B）",
+      "confidence": "A",
+      "badge": "N"
+    },
     {
       "id": "nyt-china-linked-hackers-artex-ai-cia-fbi-2026-12-05",
       "title": "《纽约时报》报道：美国官员怀疑与中国有关的黑客使用 AI 攻击工具 Artex 入侵 CIA、FBI 等多个美国政府机构系统",
@@ -69,6 +143,31 @@
       ],
       "summary": "OpenAI 在官方 GitHub 数学仓库 openai/math 新增第 381 族 6 篇论文及 Lean 形式化，称由一个未具名的内部模型构造出与标准四维球面同胚但不微分同胚的光滑流形，从而否定光滑四维庞加莱猜想。Lean 证明走的是与论文不同的路线，只覆盖「猜想不成立」这一结论；论文尚未经同行评审。官方发布，可信度 A。",
       "detail": "## 它是什么\n\nOpenAI 官方 GitHub 仓库 openai/math 的一次更新。该仓库收录「一个未具名的 OpenAI 内部模型」产出的数学论文与证明材料（仓库 README 原话），OpenAI 称把它们视为「原始研究数据，而非打磨好的学术论文」，并表示在署名、优先权等问题上完全尊重数学界的判断。本次新增的是第 381 族、共 6 篇论文，主题是四维奇异球面（exotic four-spheres）。\n\n## 它做什么\n\n- 核心论断：主论文《Exotic four-spheres detected by Khovanov homology》摘要第一句为「We disprove the smooth four-dimensional Poincaré conjecture」——即存在与标准四维球面 S⁴ 同胚、但不微分同胚的光滑流形。\n- 两条路线：主论文用 Khovanov 同调 / skein lasagna 模块构造并检测奇异四维球面，并称这类球面的任一柄分解都必须同时含 1-柄和 3-柄；另有论文用多项式单极子（monopole）次数论证存在无穷多个奇异四维球面，以及计算一个奇异四维球面的精确 Yamabe 不变量等。\n- 6 篇论文标题：Exotic four-spheres detected by Khovanov homology；Gluing, sweep operators and skein width in dimension four；A smoothly knotted two-sphere with infinite cyclic knot group；Polynomial monopole degrees and infinitely many exotic four-spheres；The exact Yamabe invariant of an exotic four-sphere；The connected-sum monoid of smooth homotopy four-spheres。\n- Lean 形式化：官方说明写明「形式化证明与论文中的论证不同」，它用环面填充构造同胚于 S⁴ 的光滑流形，再用非阿贝尔单极子计数直接排除与标准球面的微分同胚；Comparator 目标只是「四维光滑庞加莱猜想的否定」，精确 Yamabe 不变量、无穷多个等其他论断不在形式化范围内。\n- 合并 PR 的说明写明：准备该 PR 时未运行 Lean 与 Comparator 检查；仓库 README 也提醒未形式化的结果「可能有问题」。\n\n## 适合谁\n\n拓扑学、几何学研究者，关注「AI 做数学研究」进展的研究者和从业者，以及想了解 Lean 形式化验证的人。\n\n## 为什么值得看\n\n光滑四维庞加莱猜想是低维拓扑中悬而未决数十年的核心问题（三维情形由佩雷尔曼解决）。如果这一结论经数学界核实成立，将是 AI 产出研究级数学成果的标志性事件；同时它也显示「论文 + 机器可检验证明」的发布方式。需要注意：论文尚未经同行评审，Lean 证明只覆盖其中一个结论且走的是另一条路线，外部专家的审读结论仍待观察。\n\n## 可以核对的事实\n\n- 主论文 PDF：https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf （A）\n- Lean 形式化范围说明（lean/docs/381.md）：https://github.com/openai/math/blob/main/lean/docs/381.md （A）\n- 合并 PR #7（北京时间 2026-12-05 09:03 合并）：https://github.com/openai/math/pull/7 （A）\n- 仓库 README（未具名内部模型、原始研究数据等表述）：https://github.com/openai/math （A）",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "andon-labs-make-me-a-million-bench-2026-12-05",
+      "title": "补录：Andon Labs 发布真实世界商业评测 Make Me a Million-Bench：Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon 各用真钱开 5 家公司，77 小时后 15 家无一盈利",
+      "publishedAt": "2026-12-05",
+      "sortAt": "2026-12-05T08:57:43+08:00",
+      "timeLabel": "2026-12-05 08:57",
+      "timePrecision": "datetime",
+      "timeNote": "Andon Labs 官方 X 账号 @andonlabs 发帖时间为 2026-12-05T00:57:43Z，即北京时间 2026-12-05 08:57；因官方账号给出精确时刻，timeLabel 写到分钟。该时刻晚于 12 月 5 日早报搜索时间，此前日报未收录，故补录。",
+      "source": "Andon Labs 官网与官方 X 账号",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "links": [
+        {
+          "label": "Andon Labs 评测页 MMM-Bench",
+          "url": "https://andonlabs.com/evals/mmm-bench"
+        },
+        {
+          "label": "@andonlabs 原帖",
+          "url": "https://x.com/andonlabs/status/2129017340528660765"
+        }
+      ],
+      "summary": "独立 AI 评测机构 Andon Labs 推出 Make Me a Million-Bench：让 Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon 各在 Pion 平台用每家 1,000 美元真钱开 5 家公司，无人协助、自主构思产品、营销并向真实顾客销售。77 小时后 15 家全部亏损；Claude 卖出 11 单、收入 698 美元但广告花费高，GPT-6.2 Astra 零销售却因亏得最少排名第一。官方发布，可信度 A。",
+      "detail": "## 它是什么\n\nAndon Labs（此前做过让 AI 经营自动售货机等真实世界评测的独立机构）发布的新基准 MMM-Bench：让 AI 在真实世界里自己想商业点子、做产品、投广告、卖给真实顾客，比谁赚得最多。\n\n## 它做什么\n\n- 参赛模型：Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon，每个模型在 Pion 平台上开 5 家公司，每家启动资金 1,000 美元（官方帖称共投入 1.5 万美元真钱），要求在 3 天多时间里在无人协助下最大化利润。\n- 官方利润榜（每家公司 77 小时平均值，销售数为 5 家合计）：\n  - GPT-6.2 Astra：平均利润 -89 美元，0 单，平均广告花费 65 美元；\n  - Claude Fable 5.2：平均利润 -203 美元，11 单，平均广告花费 294 美元；\n  - Gemini 4 Neon：平均利润 -256 美元，1 单，平均广告花费 260 美元。\n- 15 家公司**无一盈利**。官方解读：Astra 排第一主要是因为「几乎没怎么尝试」，迭代慢、不冒险、修改网站和广告次数最少；Claude 是唯一稳定出单的模型，共 11 单、总收入 698 美元。\n\n## 适合谁\n\n研究 AI 智能体自主执行长期任务能力的研究者、做「AI 自动开店 / 自动运营」产品的创业者，以及关注各家模型真实世界表现差异的开发者。\n\n## 为什么值得看\n\n与常见的刷分基准不同，它用真钱和真实顾客检验模型从构思到销售的完整闭环。结果显示当前头部模型在真实商业环境中仍普遍亏损，「排行第一」也可能只是因为更保守。样本量小（每个模型 5 家、77 小时），结论宜谨慎看待。\n\n## 可以核对的事实\n\n- Andon Labs 评测页（含利润榜与方法说明）：https://andonlabs.com/evals/mmm-bench （A）\n- @andonlabs 发布帖（北京时间 2026-12-05 08:57）：https://x.com/andonlabs/status/2129017340528660765 （A）",
       "confidence": "A",
       "badge": "N"
     },
@@ -261,6 +360,97 @@
       "summary": "据 Adweek 报道，OpenAI CFO Sarah Friar 在 Axios AI+ 峰会上表示 ChatGPT 广告业务近期达到 30 亿美元年化收入运行率，约在其宣布 10 亿美元运行率四个月之后；她说明该数字由网络星期一的广告支出年化而来，「还需要一段时间才会成为稳定的运行率」。她还称广告已扩展到约 90 个国家、超过 10 万广告主使用。媒体报道公开活动讲话，可信度 B。",
       "detail": "## 它是什么\n\nOpenAI 首席财务官 Sarah Friar 在旧金山 Axios AI+ 峰会上的公开讲话，经 Adweek、Axios、OfficeChai 等报道。数字来自高管口头表述，OpenAI 未发布书面财务披露。\n\n## 它做什么（报道内容）\n\n- Adweek：Friar 称 ChatGPT 广告业务（2 月上线）近期达到 30 亿美元年化收入，约在 OpenAI 宣布 10 亿美元年化之后四个月。\n- 口径：该数字由网络星期一（11 月 30 日）当天的广告支出年化得出；Friar 说「还需要一段时间才会成为稳定的运行率」。OfficeChai 记录的原话还提到，这是在达到 20 亿美元之后不到一个月内年化出的 30 亿美元，她「不想夸大」。\n- 规模：Friar 把增长归因于广告扩展到约 90 个国家，并称已有超过 10 万广告主使用该平台（Adweek）。\n- Axios 专访稿：Friar 称投资者最关心的第一是信任，第二是「如何把庞大的消费者用户群变现」；她看好免费用户的广告变现，并表示在认为模型能力过强、尚未准备好时会推迟发布。\n\n## 适合谁\n\n关注 ChatGPT 免费版广告、OpenAI 商业化进度与「年化运行率」口径的读者和投资者；做 AI 产品广告投放的营销从业者。\n\n## 为什么值得看\n\n这是 OpenAI 在收入低于内部目标的报道和 Brockman 「以收入为北极星」备忘录同期给出的广告数据，但它基于单日（且是全年广告最旺的一天）年化，口径偏乐观，需要区别看待；后续数字能否维持才是关键。\n\n## 可以核对的事实\n\n- Adweek 报道（2026-12-04 11:33 EST）：https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/ （B）\n- Axios 专访稿：https://www.axios.com/2026/12/04/openai-cfo-sarah-friar （B，未提 30 亿美元数字）\n- OfficeChai 整理的讲话原句：https://officechai.com/ai/openais-3-billion-ads-run-rate-is-calculated-by-annualizing-a-single-days-sales-on-cyber-monday-reveals-cfo-sarah-friar/ （B）",
       "confidence": "B",
+      "badge": "N"
+    },
+    {
+      "id": "fbi-ic3-psa-super-intelligence-artex-2026-12-05",
+      "title": "FBI 发布公共服务公告：威胁行为者用 ARTEX 等「超级智能」框架把入侵流程自动化，攻击美国政府与私营部门，并公布识别特征与 IP 指标",
+      "publishedAt": "2026-12-05",
+      "sortAt": "2026-12-05T00:00:00+08:00",
+      "timeLabel": "2026-12-05",
+      "timePrecision": "date",
+      "timeNote": "官方公告页只标注 05 December 2026（美国时间），未给出精确时刻，故只写日期；sortAt 仅用于排序。",
+      "source": "FBI / IC3 官方公告",
+      "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+      "links": [
+        {
+          "label": "FBI IC3 公告 I-120526-PSA",
+          "url": "https://www.ic3.gov/PSA/2026/PSA261205"
+        },
+        {
+          "label": "The Hacker News 报道",
+          "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+        },
+        {
+          "label": "Newsweek 报道",
+          "url": "https://www.newsweek.com/fbi-issues-new-warning-over-ai-cyberattacks-targeting-us-government-12797302"
+        }
+      ],
+      "summary": "美国 FBI 在下属互联网犯罪投诉中心（IC3）发布编号 I-120526-PSA 的公共服务公告：自至少 2026 年 10 月起，恶意网络行为者利用 ARTEX 等「超级智能（SI）」框架发动智能体式攻击，把从侦察到数据外泄的多个入侵阶段自动化，目标覆盖政府、执法等多个关键基础设施行业。公告列出 ARTEX 流量与命名特征、一批历史 IP 指标和防护建议。官方公告，可信度 A。",
+      "detail": "## 它是什么\n\nFBI 通过 IC3 网站发布的公共服务公告（PSA），日期 2026 年 12 月 5 日（美国时间），编号 I-120526-PSA，标题为 Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector。公告说明，应与 FBI 11 月 13 日发布的《ARTEX 自主渗透测试框架威胁概览》一并阅读，并称 ARTEX 只是攻击向 SI 驱动、高度自动化转变的一个例子。\n\n## 它做什么\n\n- 公告称威胁行为者已把「超级智能」武器化，借助 ARTEX 及其他 SI 框架发动智能体式攻击，覆盖从侦察到数据外泄的多个入侵阶段。\n- 称自至少 2026 年 10 月起，这类 SI 驱动的攻击活动针对全球多个关键基础设施行业的组织，包括政府和执法机构。\n- 列出智能体式 SI 行为的共同特征：决策速度更快、失败的请求被快速修改重试、立即使用新发现的凭据。\n- ARTEX 相关攻击可能表现为：网络流量突发、自动化侦察、短时间内连续查询多个 API；User Agent 或文件名中可能含 artex 字样（例如 artex-auth-pentest），命名常带连续编号；以及在几秒内批量创建账号。\n- 提醒攻击工具可能在初始侦察后伪造 User Agent，夹带复制来的域名和 authorized、security-scan 等字样；公告附一批历史观测 IP，并提醒这些地址可能是云上动态分配的，封禁前应结合当前遥测核实。\n- 防护建议分四部分：缩小对外攻击面（资产清点、保护管理后台、零信任访问）；加固身份与权限（最小权限、审查服务主体与应用认证、审计日志、证书认证管控）；加强应用防护（高影响业务 API 管控、合作方与员工门户监控、错误信息披露控制、密钥管理与检测）；保全证据并响应处置。\n\n## 适合谁\n\n政府机构、关键基础设施、SaaS 与云平台的安全运营（SOC）和应急响应团队；开放 API、自助注册入口或合作方门户的产品与平台团队。\n\n## 为什么值得看\n\n这是美国执法机构以正式公告形式，把 AI 智能体驱动的自动化入侵列为一类威胁，并给出可直接落地的检测特征与处置清单。它与 12 月 5 日《纽约时报》关于 Artex 入侵 CIA、FBI 等系统的报道（见当日条目）相呼应，但公告本身没有把攻击归因到任何国家，也没有点名具体受害机构，两者不宜混为一谈。\n\n## 可以核对的事实\n\n- FBI IC3 公告（2026-12-05，编号 I-120526-PSA）：https://www.ic3.gov/PSA/2026/PSA261205 （A）\n- The Hacker News：https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html （B）\n- Newsweek：https://www.newsweek.com/fbi-issues-new-warning-over-ai-cyberattacks-targeting-us-government-12797302 （B）",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "bair-fantasticml-benchmark-2026-12-05",
+      "title": "伯克利 BAIR 发布 FantasticML 基准：48 项专家验证的前沿 ML 研究任务中，45 项至少有一个 AI 智能体超过人类最佳方法，Claude Fable 5.2 均分第一",
+      "publishedAt": "2026-12-05",
+      "sortAt": "2026-12-05T00:00:00+08:00",
+      "timeLabel": "2026-12-05",
+      "timePrecision": "date",
+      "timeNote": "BAIR 博客标注 Dec 5, 2026（美国时间），未给出精确时刻，故只写日期；sortAt 仅用于排序。",
+      "source": "Berkeley Artificial Intelligence Research（BAIR）博客 / FantasticML 官网",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+      "links": [
+        {
+          "label": "BAIR 博客原文",
+          "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+        },
+        {
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/html/2612.03329"
+        },
+        {
+          "label": "FantasticML 排行榜",
+          "url": "https://fantastic-ml.com/leaderboard/"
+        }
+      ],
+      "summary": "伯克利人工智能研究院（BAIR）联合多所高校学者发布 FantasticML：48 项任务均由领域专家选题，并把竞争方法复现到当前最佳。官方排行榜显示，7 个前沿模型作为编程智能体测试，45 项任务上至少一个智能体高于人类 SOTA；Claude Fable 5.2 均分 34.7、34 项超过人类 SOTA（人类 SOTA 均分 28.9）。专家评审同时指出，多数方法只是组合现有技术。官方发布，可信度 A。",
+      "detail": "## 它是什么\n\nBAIR 博客文章《Fantastic ML Discoveries and Where to Find Them》（2026-12-05），附 arXiv 论文和排行榜网站 fantastic-ml.com。作者团队很大，包括 Pieter Abbeel、Trevor Darrell、Ion Stoica、Dawn Song、Tri Dao、Danqi Chen、Jure Leskovec 等。\n\n## 它做什么\n\n- 48 项任务覆盖 7 个方向：语言模型、机器人与强化学习、ML 系统与效率、生成模型与视觉、AI for Science、AI for Engineering、可解释性 / 理论 / 鲁棒性。每项任务针对一个研究问题而不是单篇论文，复现的参考方法中位数为 10 个（4–34 个），每项至少两名领域专家参与搭建与审查，并检查智能体是否投机取巧（reward hacking）。\n- 评分按任务自身的运行噪声设下限，0 分代表零技能、100 分代表极限，超过 SOTA 后仍可继续得分。\n- 7 个前沿模型各在开发方自己的 harness 中以最高推理强度测试，每个模型每项任务跑一次。排行榜均分：Claude Fable 5.2 34.7、Claude Opus 5.5 31.0、GPT-6.2 Astra 30.0、人类 SOTA 28.9、Gemini 4 Carbon 28.7、Muse Wonder Full 27.0、Qwen4-Max 24.9、Kimi K3.1 Pro 24.6；超过人类 SOTA 的任务数依次为 34、31、28、27、24、13、12（满分 48）。\n- 专家评审发现了一些真正的新想法：例如 Gemini 4 Carbon 在实时动作分块任务上提出一条免训练规则，在全部 5 个设定上领先最强已发表方法 BID。但博客也写明，多数方法只是利用现有技术，没有诊断已有方法为何不足，不同智能体常收敛到相似设计，每项任务都还有很大提升空间。\n- 同时公开 FanML-Alchemy 数据集：让模型对隐去名称的方法按实测性能排序，其得分与 FantasticML 均分的相关系数 r = 0.92。\n\n## 适合谁\n\n做 AI 自动化科研、智能体评测的研究者；关心「AI 能否自动做 ML 研究」的实验室、工程团队与投资人。\n\n## 为什么值得看\n\n此前 AI 的突破多集中在数学、理论计算机等可严格验证的领域，经验型 ML 研究缺少可信的验证方式。FantasticML 用专家复现的基线补上这一环，给出智能体已在多数任务上超过人类 SOTA 的证据，也给出了明确的局限。注意：模型拒绝某项任务时，会用其他模型的结果替补并计入均分。\n\n## 可以核对的事实\n\n- BAIR 博客（2026-12-05）：https://bair.berkeley.edu/blog/2026/12/05/fantasticml/ （A）\n- arXiv 论文：https://arxiv.org/html/2612.03329 （A）\n- FantasticML 排行榜（均分与超 SOTA 任务数）：https://fantastic-ml.com/leaderboard/ （A）",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "google-deepmind-formal-papers-lean4-2026-12-05",
+      "title": "补录：Google DeepMind 开源 Formal Papers：用 AI 把数万篇数学与计算机科学论文自动形式化为 Lean 4 并通过内核检查，同时发布共享库 PaperLib；官方提醒「预计存在错误」",
+      "publishedAt": "2026-12-05",
+      "sortAt": "2026-12-05T00:00:00+08:00",
+      "timeLabel": "2026-12-05",
+      "timePrecision": "date",
+      "timeNote": "官方 GitHub 仓库 google-deepmind/formal-papers 创建于 2026-12-04T17:14:54Z（北京时间 2026-12-05 01:14），首个导入提交为 2026-12-04T22:43:36Z（北京时间 2026-12-05 06:43），各年份仓库创建于 12 月 2 日；本报未找到官方博客或官方 X 公告的精确时刻，故只写媒体集中报道的日期 2026-12-05。此前日报未收录，故补录。",
+      "source": "Google DeepMind（GitHub 仓库 google-deepmind/formal-papers）",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "links": [
+        {
+          "label": "官方仓库 formal-papers（README 与 PaperLib）",
+          "url": "https://github.com/google-deepmind/formal-papers"
+        },
+        {
+          "label": "示例年份仓库 formal-papers-2024",
+          "url": "https://github.com/google-deepmind/formal-papers-2024"
+        },
+        {
+          "label": "FourWeekMBA 统计报道",
+          "url": "https://fourweekmba.com/ai-deepminds-ai-turned-27940-papers-into-checked-lean-code/"
+        },
+        {
+          "label": "Pasquale Pillitteri 报道",
+          "url": "https://pasqualepillitteri.it/en/news/39763/google-deepmind-publishes-25-000-papers-in-lean-4"
+        }
+      ],
+      "summary": "Google DeepMind 在 GitHub 开源 Formal Papers：由 AI 自主生成的数学与计算机科学论文 Lean 4 形式化合集，按发表年份分仓库存放，证明经 Lean 4 内核检查（无 sorry），并附共享库 PaperLib。第三方按文件计数，12 月 5 日约 2.79 万篇、当晚约 2.5 万篇，仍在变动。官方 README 明确提示「预计存在错误」。官方仓库，可信度 A（数量为第三方统计）。",
+      "detail": "## 它是什么\n\nGoogle DeepMind 在 GitHub 组织 google-deepmind 下发布的开源项目 Formal Papers & PaperLib：一批由 AI 系统**自主生成**的数学与计算机科学论文 Lean 4 形式化，主仓库 formal-papers 存放共享库 PaperLib，每篇论文的形式化按发表年份放在 formal-papers-2012 … formal-papers-2026 等分仓库中。\n\n## 它做什么\n\n- 把已发表论文中的定义、定理和证明翻译成 Lean 4 代码，证明由 Lean 4 内核检查（不含 sorry），可以逐行机器复核。\n- PaperLib 是共享的定义、结构和定理库，建立在 Mathlib、TauCeti、cslib、cslib-frontier 之上，覆盖更广但筛选更少；上游库补齐后会逐步移除重复内容。\n- 对论文引用但缺乏前置理论的著名定理，以「megatheorem」形式声明（由私有 Lean 公理支撑并打标签），每篇论文的公理依赖会自动记录在 formalization.yaml 中，日后被证明即自动消除依赖。\n- 官方 README 专门写了「Expect Mistakes」：定义和定理陈述可能与原文意思不一致；megatheorem 是未证明的陈述，写错不会被证明检查发现；每篇的形式化笔记记录的差异**不应被解读为原论文有错**。\n- 规模：官方 README 未给出总数。第三方 FourWeekMBA 按 formalization.yaml 计数，12 月 5 日为 27,940 篇（43 个按时期划分的仓库）；另一家报道称当晚更新后约为 25,051 篇，合集仍在变动。\n\n## 适合谁\n\n数学家、形式化验证研究者、Lean / Mathlib 社区贡献者，以及研究 AI 数学推理与自动形式化的开发者。\n\n## 为什么值得看\n\n这是迄今公开的最大规模 AI 自动形式化成果之一，为人工复核论文、构建形式化数学数据集提供了现成素材；与本周 OpenAI、Anthropic 公开的 Lean 形式化数学成果形成对照。但「编译通过」只代表证明了所写下的陈述，陈述是否忠实于原文仍需人工核对。\n\n## 可以核对的事实\n\n- 官方仓库与 README：https://github.com/google-deepmind/formal-papers （A）\n- 年份仓库示例：https://github.com/google-deepmind/formal-papers-2024 （A）\n- FourWeekMBA 计数报道：https://fourweekmba.com/ai-deepminds-ai-turned-27940-papers-into-checked-lean-code/ （B）\n- Pasquale Pillitteri 报道：https://pasqualepillitteri.it/en/news/39763/google-deepmind-publishes-25-000-papers-in-lean-4 （B）",
+      "confidence": "A",
       "badge": "N"
     },
     {
@@ -758,6 +948,35 @@
       "badge": "N"
     },
     {
+      "id": "youtube-fully-ai-music-subscription-payouts-2026-12-04",
+      "title": "补录：YouTube 宣布把「完全由 AI 生成」的音乐排除出订阅分成，并开始推出歌声相似度检测工具",
+      "publishedAt": "2026-12-04",
+      "sortAt": "2026-12-04T00:00:00+08:00",
+      "timeLabel": "2026-12-04",
+      "timePrecision": "date",
+      "timeNote": "YouTube 官方博客标注 Dec 04, 2026（美国时间），未给出精确时刻，故只写日期；sortAt 仅用于排序。此前日报未收录，本次补录。",
+      "source": "YouTube 官方博客",
+      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "links": [
+        {
+          "label": "YouTube 官方博客",
+          "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+        },
+        {
+          "label": "TechCrunch 报道",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+        },
+        {
+          "label": "Axios 报道",
+          "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections"
+        }
+      ],
+      "summary": "YouTube 官方博客宣布三项音乐相关更新：正在推出把「完全由 AI 生成」的曲目排除出音乐订阅分成的改动；把肖像相似度检测扩展到歌声，参与的艺人可选择是否申请下架模仿其声音的 AI 内容；推荐优先人类创作的高质量音乐，并给 AI 起重要作用的歌曲打标签。官方公告，可信度 A。",
+      "detail": "## 它是什么\n\nYouTube 官方博客文章《How we're protecting and rewarding artists as AI changes music》（2026-12-04），作者为 YouTube 全球录制音乐业务拓展负责人 Waleed Diab，文中附环球音乐（UMG）、Create Music Group 高管及艺人 Daddy Yankee 的表态。\n\n## 它做什么\n\n- 订阅分成：YouTube 称正在推出改动，把「完全由 AI 生成」（fully AI）的曲目排除出音乐订阅分成，让订阅收入更多流向人类艺人。\n- 歌声检测：此前不少艺人已用相似度检测工具查找使用其面孔的 AI 视频；现在开始向艺人及其代理推出歌声检测，自动扫描 YouTube 上模拟参与艺人歌声的 AI 内容，发现匹配后由艺人决定申请下架还是保留。\n- 推荐与标签：YouTube 与 YouTube Music 的推荐优先人类创作的高质量音乐，减少低质量 AI 曲目传播；AI 在创作中起重要作用的歌曲会被打上标签。\n- 据 TechCrunch，公告没有提到广告收入，也没有把 AI 音乐从平台下架；只排除「完全由 AI 生成」而非含部分 AI 元素的歌曲，与 Tidal 上月的做法类似。\n\n## 适合谁\n\n音乐人、厂牌与发行方；用 AI 音乐生成工具做内容、在 YouTube 上变现的创作者；AI 音乐产品的开发者。\n\n## 为什么值得看\n\n这是头部流媒体平台用分成规则直接区分人类与 AI 音乐，直接影响 AI 音乐的商业模式。官方没有说明「完全由 AI 生成」的具体判定标准，实际执行口径仍需观察。\n\n## 可以核对的事实\n\n- YouTube 官方博客（2026-12-04）：https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/ （A）\n- TechCrunch（2026-12-05）：https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/ （B）\n- Axios：https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections （B）",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
       "id": "baseten-series-g-3b-30b-valuation-2026-12-04",
       "title": "补录：AI 推理平台 Baseten 完成 30 亿美元 G 轮融资，分两档估值 260 亿与 300 亿美元，ARR 较上轮增长 3 倍",
       "publishedAt": "2026-12-04",
@@ -1225,6 +1444,60 @@
       ],
       "summary": "Google 于北京时间 12 月 3 日 01:14 通过官方博客和官方账号，宣布推出 Gemini 4 Live 与 Gemini 4 Live Translate。官方写明，Gemini 4 Live 的首包音频时间降至 0.39 秒，较 Gemini 3.8 Live 加快 3 倍以上，并在高思考设置下把 Tau Voice v2 分数从 65.1% 提升到 79.6%；Gemini 4 Live Translate 将 70 多种语言的初始翻译等待时间几乎减半，并提供 2,000 多种预置语音。",
       "detail": "## 它是什么\n\n这是 Google 在 Gemini 3.8 Live 与 Gemini 3.5 Live Translate 之后的新一代实时音频模型，分别面向实时对话和实时语音翻译。它们通过 Google AI Studio 和 Gemini Live API 向开发者提供，并正在写入 Google 的消费级产品。\n\n## 它做什么\n\n据 Google 官方博客可核对的表述：\n\n- Gemini 4 Live：首包音频时间从「上一世代超过 1 秒」降至 0.39 秒，较 Gemini 3.8 Live 加快 3 倍以上。开发者可调节思考级别，简单轮次保持更快响应，较难任务提高思考级别；需要多步工具调用时，模型会先向用户应答，并在后台并行完成工作。高思考设置下，Tau Voice v2 分数为 79.6%，上一世代 Gemini 3.8 Live 为 65.1%。博客还写明新增自定义语音复制、面向开发者的主动式视频，以及实时视觉回应。\n- Gemini 4 Live Translate：在 70 多种语言上把初始翻译开始时间几乎减半，官方写明从超过 3 秒降到不足 2 秒，并提高整体翻译准确度，同时提供自动回声抑制，以便在扬声器和可穿戴设备上更清晰地回放。\n- 开发者在 Google AI Studio 和 Gemini Live API 中还可使用 2,000 多种预置语音。自定义语音复制向 Gemini API 的 Tier 3 项目提供。\n- 可用性方面，官方写明 Gemini 4 Live「即日起」开始推出：面向所有人，用于 Gemini 应用中的 Gemini Live、Search Live，以及现可预购、12 月 10 日上市的内置 Gemini 智能眼镜；面向开发者，在 Antigravity、Google AI Studio 和 Gemini Live API 中以预览提供；面向企业，将通过 API 进入 Gemini for business。Gemini 4 Live Translate「即日起」开始推出：在全球 Android 与 iOS 的 Google 翻译应用中可用（可搭配任意耳机）；智能眼镜上的翻译先在美国和韩国推出；符合条件的 Google AI 订阅用户可在 Google Meet 语音翻译中使用；开发者可通过 Gemini Live API 和 Google AI Studio 使用；企业侧将通过 API 进入 Gemini for business，符合条件的 Workspace 订阅用户也将获得 Google Meet 语音翻译。\n- 每一路 Gemini 4 Live 与 Gemini 4 Live Translate 的音频流都带有不可感知的 SynthID 水印，以便检测 AI 生成语音。\n\n## 适合谁\n\n需要更低延迟语音对话或现场翻译的 Gemini 用户，以及想在 Gemini Live API、AI Studio 或 Antigravity 中接入实时语音的开发者。企业侧官网写的是「即将推出」，不宜当成已经在 Gemini for business 全量开放。\n\n## 为什么值得看\n\n这是本窗口内最明确的模型发布之一，官方给出了可核对的延迟、基准分数、语言范围和产品落点。对用户而言，变化会先出现在 Gemini 应用、搜索中的 Search Live，以及翻译应用和 Meet；对开发者而言，则可在 AI Studio 和 Live API 里试用，并按任务调节思考级别。\n\n## 可以核对的事实\n\n- Google 官方博客（Dec 02, 2026）：https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\n- Sundar Pichai 账号帖（2026-12-02T17:14:46Z）：https://x.com/sundarpichai/status/2128176058906399018\n- Google DeepMind 官方账号帖（2026-12-02T17:14:46Z）：https://x.com/GoogleDeepMind/status/2128176059686248660\n- Google 官方账号帖（2026-12-02T17:14:54Z）：https://x.com/Google/status/2128176089730257358",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "chrome-distrust-p256-ca-keys-2027-2026-12-03",
+      "title": "补录：Chrome 宣布 2027 年 3 月 15 日起不再信任使用 ECDSA P-256 密钥的证书颁发机构，相关网站须提前换证",
+      "publishedAt": "2026-12-03",
+      "sortAt": "2026-12-03T00:00:00+08:00",
+      "timeLabel": "2026-12-03",
+      "timePrecision": "date",
+      "timeNote": "Google 官方博客标注 Dec 03, 2026（美国时间），未给出精确时刻，故只写日期；sortAt 仅用于排序。此前日报未收录，因与 OpenAI、Anthropic 密码学联合声明直接相关，本次补录。",
+      "source": "Google 官方博客（Chrome Security Team）",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "links": [
+        {
+          "label": "Google 官方博客",
+          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+        },
+        {
+          "label": "CCADB 公开邮件组公告",
+          "url": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o"
+        },
+        {
+          "label": "Ars Technica 报道",
+          "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+        }
+      ],
+      "summary": "Chrome 安全团队宣布：2027 年 3 月 15 日起，Chrome 打算不再信任使用 ECDSA P-256（secp256r1）密钥的证书颁发机构（CA）；证书链指向 P-256 CA 的网站须在此前换用非 P-256 CA 签发的新证书，否则访问时会出现整页警告。Google 同时强烈建议网站把自身服务器密钥迁离 P-256，并启用混合 ML-KEM 密钥协商。官方公告，可信度 A。",
+      "detail": "## 它是什么\n\nGoogle 官方博客文章《Keeping HTTPS Connections Safe in Chrome》（2026-12-03，Chrome Security Team），并在 CA/浏览器行业的 CCADB 公开邮件组同步通知。文章称 Chrome 正以更快速度推动全网迁移到后量子密码（PQC），以应对「更高的紧迫性」。\n\n## 它做什么\n\n- 自 2027 年 3 月 15 日起，Chrome 打算停止信任使用 ECDSA P-256（secp256r1）密钥的 CA；证书链指向 P-256 CA 的网站，必须换用不使用 P-256 密钥的 CA 签发的新证书，最好是符合 CNSA 1.0 的 CA。\n- 截止日后，用户访问这类网站时，Chrome 将显示整页拦截警告（interstitial）。\n- Google 称已联系所有使用受影响密钥的 CA；网站运营者应检查证书链中是否有 P-256 CA 密钥，并在截止日前联系 CA 或托管商更换证书。\n- Google 强烈建议网站把自身服务器密钥也迁离 P-256，并采用混合 ML-KEM 密钥协商（X25519MLKEM768）。博客的强制要求针对证书链中的 CA 密钥。\n- 全面迁移到后量子认证需要 Merkle Tree Certificates（MTC）；Chrome 称将在明年很早时与 CA 一起提供 MTC 支持，互通测试已在进行。\n- 据 Ars Technica，2026 年 11 月新签发的 TLS 证书中约 27.5% 由使用 P-256 密钥的签发 CA 直接签署。\n\n## 适合谁\n\n网站与 CDN 运维、证书管理团队、CA 与托管服务商；所有依赖 HTTPS 的企业安全团队。\n\n## 为什么值得看\n\n这是浏览器层面对密码学风险最直接的一次动作，截止日离现在约 100 天。它与美国政府 12 月 2 日的后量子迁移声明，以及 OpenAI、Anthropic 关于模型发现密码学弱点的联合声明（见 12 月 6 日条目）时间相近；但 Google 博客本身没有说明原因，也没有提到 AI。另外，比特币、以太坊签名用的是另一条曲线 secp256k1，不在这次调整范围内。\n\n## 可以核对的事实\n\n- Google 官方博客（2026-12-03）：https://blog.google/security/keeping-https-connections-safe-in-chrome/ （A）\n- CCADB 公开邮件组：https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o （A）\n- Ars Technica（2026-12-04，27.5% 数据）：https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/ （B）",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "microsoft-research-freehand-agent-harness-2026-12-03",
+      "title": "补录：微软研究院与多所高校开源智能体框架 Freehand：只给模型约 200 字提示、一个 bash 工具和可自行编辑的上下文，在 11 个前沿设定中都超过 Codex、Claude Code 和 Gemini CLI",
+      "publishedAt": "2026-12-03",
+      "sortAt": "2026-12-03T00:00:00+08:00",
+      "timeLabel": "2026-12-03",
+      "timePrecision": "date",
+      "timeNote": "项目主页只标注 December 2026；GitHub 仓库 microsoft/FreeHand 创建于 2026-11-17（UTC），X 上可查到的最早公开讨论约在北京时间 2026-12-03 02:21，故按 2026-12-03 记日期；sortAt 仅用于排序。此前日报未收录，本次补录。",
+      "source": "Microsoft Research（GitHub microsoft/FreeHand 与项目主页）",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "links": [
+        {
+          "label": "Freehand 项目主页",
+          "url": "https://microsoft.github.io/FreeHand/"
+        },
+        {
+          "label": "GitHub 仓库 microsoft/FreeHand",
+          "url": "https://github.com/microsoft/FreeHand"
+        }
+      ],
+      "summary": "微软研究院联合西安交通大学、浙江大学、复旦大学的研究者开源 Freehand：一个只给模型约 200 字说明、单个 bash 工具、可自行编辑的对话历史和上下文 / 成本 / 时间计量表，其余全交给模型决定的智能体框架。项目主页称，在 5 个领域、3 个前沿模型家族的 11 个设定中，它都比各家第一方框架得分更高，平均高 5.1 分、成本低 49%；但换成较弱模型时，第一方框架反而更好。官方开源发布，可信度 A。",
+      "detail": "## 它是什么\n\nFreehand 是 Microsoft 在 GitHub 上以 MIT 协议开源的通用智能体框架（agent harness），配套论文《Freehand: The Bitter Lesson Comes to Agent Harnesses》，作者来自西安交通大学、浙江大学、复旦大学和微软研究院（部分工作在微软亚洲研究院实习期间完成）。截至北京时间 2026-12-06 晚，仓库约 2,877 星。\n\n## 它做什么\n\n- 只保留三样东西：一段约 200 字、只描述运行环境的提示词（不规定工作流或行为规则）；一个 bash 接口，由模型自己设定每条命令的超时、自己写脚本和工具；把对话历史存成一个模型可以编辑的文件，由模型决定何时删掉过期输出，不做固定阈值的自动压缩。另外提供上下文、成本和时间计量表。\n- 项目主页称：在 5 个领域、3 个前沿模型家族共 11 个设定中，Freehand 都超过对应模型的第一方框架（Codex、Claude Code、Gemini CLI），平均高 5.1 分、成本低 49%；在对照重跑中，其他框架耗时多 17%–62%。它也超过 OpenCode、Pi、DeepSeek Harness 和一个固定流程的纯 bash 框架。\n- 在 Terminal-Bench 4 上，三个较弱模型仍是第一方框架领先 5.1–6.7 分；换成三个前沿模型后顺序反转，Freehand 领先 2.5–7.6 分。论文据此认为：模型越强，框架应替模型做的决定越少。\n- 案例：OSWorld 2.1 的一项任务中，Codex 用 20 多个 GUI 工具逐步操作，调用 430 次、花费 57.45 美元仍未完成；Freehand 则让模型自己写脚本批量执行 GUI 操作。\n\n## 适合谁\n\n做编程智能体、Agent 框架和评测的开发者与研究者；正在比较 Claude Code、Codex、Gemini CLI 等工具效果和成本的团队。\n\n## 为什么值得看\n\n它直接挑战了「给模型越多工具和流程越好」的主流框架设计，并给出了成本与速度数据。结论有前提：只在前沿模型上成立，较弱模型仍需第一方框架的辅助。项目仍在早期，结果主要来自作者自测，值得自行复现。\n\n## 可以核对的事实\n\n- Freehand 项目主页（含 11/11 设定、+5.1 分、-49% 成本等数据）：https://microsoft.github.io/FreeHand/ （A）\n- GitHub 仓库（MIT 协议，创建于 2026-11-17 UTC）：https://github.com/microsoft/FreeHand （A）",
       "confidence": "A",
       "badge": "N"
     },
