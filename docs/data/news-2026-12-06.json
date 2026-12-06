@@ -1,0 +1,142 @@
+{
+  "asOf": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "preview": 10,
+  "empty": false,
+  "emptyMessage": "今日暂无重要资讯，晚间 19:30 起每日更新",
+  "note": "2026-12-06 早报（北京时间）整理：新录入 4 条（含 2 条补录）：OpenAI 与 Anthropic 联合声明称模型发现部分互联网密码学数学弱点（可信度 A）；Google Antigravity 周活破 500 万并重置 Gemini 额度（可信度 A）；补录 Andon Labs 真实商业评测 MMM-Bench（可信度 A）；补录 Google DeepMind 开源 Formal Papers 的 Lean 4 论文形式化（可信度 A）。",
+  "items": [
+    {
+      "id": "google-antigravity-5m-wau-gemini-quota-reset-2026-12-06",
+      "title": "Google Antigravity 周活跃用户突破 500 万，负责人 Varun Mohan 宣布为所有用户重置 Gemini 额度，皮查伊转发",
+      "publishedAt": "2026-12-06",
+      "sortAt": "2026-12-06T06:05:13+08:00",
+      "timeLabel": "2026-12-06 06:05",
+      "timePrecision": "datetime",
+      "timeNote": "Varun Mohan（X 简介：building @antigravity @GoogleDeepMind）本人 X 账号 @_mohansolo 发帖时间为 2026-12-05T22:05:13Z，即北京时间 2026-12-06 06:05；Google CEO Sundar Pichai 于 2026-12-05T22:23:17Z（北京时间 06:23）引用转发。因官方人员账号给出精确时刻，timeLabel 写到分钟。",
+      "source": "Varun Mohan（Google DeepMind Antigravity）X 账号；Sundar Pichai X 账号",
+      "url": "https://x.com/_mohansolo/status/2129336314948681895",
+      "links": [
+        {
+          "label": "@_mohansolo 原帖",
+          "url": "https://x.com/_mohansolo/status/2129336314948681895"
+        },
+        {
+          "label": "@sundarpichai 引用转发",
+          "url": "https://x.com/sundarpichai/status/2129340863381942277"
+        }
+      ],
+      "summary": "Google 智能体编程平台 Antigravity 的负责人 Varun Mohan 发帖称，Antigravity 周活跃用户已达 500 万，并宣布「为所有人重置 Gemini 额度」；Google CEO 皮查伊引用转发称自己也会享受这次重置。帖子未说明重置的具体范围和规则。官方人员发布，可信度 A。",
+      "detail": "## 它是什么\n\nGoogle DeepMind 旗下智能体编程平台 Antigravity 的负责人 Varun Mohan（X 简介写明 building @antigravity @GoogleDeepMind）在个人 X 账号发布的用户数据与额度调整，Google CEO Sundar Pichai 随后引用转发。这是官方人员在社交平台的披露，不是正式博客公告。\n\n## 它做什么\n\n- 披露 Antigravity「增长很快」，周活跃用户（WAU）达到 **500 万**。\n- 宣布为**所有用户重置 Gemini 额度**（Resetting Gemini quota for everyone），并感谢用户、欢迎继续反馈，称「还有更多要来」。\n- 皮查伊引用转发：「I will be enjoying my reset too!!!!」\n- 帖子没有说明重置覆盖哪些套餐、额度类型，也没有给出生效时间细节；以用户在产品内看到的实际额度为准。\n\n## 适合谁\n\n正在使用 Antigravity 或 Gemini 做智能体编程的开发者，尤其是近期遇到额度不足的用户。\n\n## 为什么值得看\n\n12 月 5 日皮查伊披露 Antigravity 日活增长超 60%（见当日条目），这次给出周活 500 万的绝对数字；同时 Antigravity 近期被用户抱怨额度紧张，此次统一重置额度，反映 Google 在用 Gemini 4 Neon 争夺开发者编程场景。数据为公司人员自报。\n\n## 可以核对的事实\n\n- @_mohansolo 原帖（北京时间 2026-12-06 06:05）：https://x.com/_mohansolo/status/2129336314948681895 （A）\n- @sundarpichai 引用转发（北京时间 2026-12-06 06:23）：https://x.com/sundarpichai/status/2129340863381942277 （A）",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "openai-anthropic-joint-statement-cryptography-2026-12-06",
+      "title": "OpenAI 与 Anthropic 发表联合声明：两家在测试未发布模型时分别发现部分互联网密码学存在数学弱点，已报告美国政府；NIST 后量子标准不受影响，两家将自身系统迁移提前到 2027 年上半年",
+      "publishedAt": "2026-12-06",
+      "sortAt": "2026-12-06T01:21:26+08:00",
+      "timeLabel": "2026-12-06 01:21",
+      "timePrecision": "datetime",
+      "timeNote": "两家官网页面标注 December 5, 2026 / Dec 5, 2026（美国时间）。Anthropic 官方 X 账号 @AnthropicAI 发帖时间为 2026-12-05T17:21:26Z，OpenAI 官方 X 账号 @OpenAI 为 2026-12-05T17:21:54Z，即北京时间 2026-12-06 01:21；因官方账号给出精确时刻，timeLabel 写到分钟。",
+      "source": "OpenAI、Anthropic 官方博客与官方 X 账号",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "links": [
+        {
+          "label": "OpenAI 官方联合声明",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        },
+        {
+          "label": "Anthropic 官方联合声明",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "label": "@AnthropicAI 原帖",
+          "url": "https://x.com/AnthropicAI/status/2129264898932899987"
+        },
+        {
+          "label": "@OpenAI 原帖",
+          "url": "https://x.com/OpenAI/status/2129265016436334731"
+        },
+        {
+          "label": "TechCrunch 报道",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        },
+        {
+          "label": "CoinDesk：比特币行情反应",
+          "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
+        },
+        {
+          "label": "The Block 报道",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+        },
+        {
+          "label": "Hacker News 讨论",
+          "url": "https://news.ycombinator.com/item?id=50775641"
+        }
+      ],
+      "summary": "OpenAI 与 Anthropic 同步发布联合声明：两家研究人员近几个月在测试未发布模型时，分别发现保护互联网的部分密码学存在底层数学弱点；称弱点一直存在、不影响 NIST 后量子标准、对公众不构成即时威胁，已第一时间报告美国政府，支持加速迁移到后量子密码，并把自身系统迁移从「数年后」提前到 2027 年上半年。官方声明，可信度 A。",
+      "detail": "## 它是什么\n\nOpenAI 与 Anthropic 两家官网同时发布、内容一致的联合声明（Joint statement on recent advances in cryptography），并由两家官方 X 账号同步转发。声明没有点名具体是哪些算法或系统存在弱点。\n\n## 它做什么\n\n- 两家研究人员在近几个月测试**未发布模型**时，各自独立发现了部分保护互联网的密码学存在弱点。声明称这些弱点在于底层数学、「一直存在」。\n- 声明写明：这些发现**不影响 NIST 的后量子密码标准**，对公众**不构成即时威胁**；也与 Anthropic 此前发表的格密码学论文无关。\n- 两家称已第一时间向美国政府报告，并就披露内容和时机与政府密切协商；美国政府 12 月 2 日的公告中提到了这些发现。\n- 两家「强烈支持」政府加速迁移到后量子密码的呼吁，称新标准基于不同的数学原理，不存在同类弱点；并把自身系统的迁移从「数年后」提前到 **2027 年上半年**，关键系统更早完成。\n- 两家表示已限制这些发现的访问范围、加强最强模型的安全防护，**不公开方法和确切发现时间线**，并在商用与内部模型上加强防护，防止模型被用来开发针对常用密码学的新攻击。声明还引用图灵奖得主密码学家 Shafi Goldwasser 本周的文章，称放慢正当研究并不能阻止对手做出类似发现。\n\n## 适合谁\n\n负责 TLS、SSH、证书、钱包签名等基础设施的安全与运维团队；加密货币从业者；关注 AI 安全与国家安全政策的研究者。\n\n## 为什么值得看\n\n这是两家头部实验室首次联合确认：前沿模型已能在密码分析上做出实质发现，并直接影响政府的后量子迁移节奏。市场已有反应：据 CoinDesk 报道，本周美国国家安全局（NSA）呼吁加快后量子迁移后，社交媒体上关于比特币钱包安全的担忧发酵，比特币一周下跌约 25%，一度跌至约 41,400 美元；联合声明发布后反弹至约 44,600 美元，CoinGlass 数据显示 24 小时内爆仓超过 44.8 亿美元。注意：声明本身没有提到比特币或其签名算法，市场解读不等于官方结论。实际建议是按 NSA / NIST 指引尽快盘点并规划迁移到后量子算法。\n\n## 可以核对的事实\n\n- OpenAI 官方声明（官网标注 2026-12-05）：https://openai.com/index/joint-statement-recent-advances-cryptography/ （A）\n- Anthropic 官方声明（官网标注 2026-12-05）：https://www.anthropic.com/news/joint-statement-cryptography （A）\n- @AnthropicAI 原帖（北京时间 2026-12-06 01:21）：https://x.com/AnthropicAI/status/2129264898932899987 （A）\n- @OpenAI 原帖（北京时间 2026-12-06 01:21）：https://x.com/OpenAI/status/2129265016436334731 （A）\n- TechCrunch：https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/ （B）\n- CoinDesk（比特币价格、爆仓数据）：https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat （B）\n- The Block：https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786 （B）",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "andon-labs-make-me-a-million-bench-2026-12-05",
+      "title": "补录：Andon Labs 发布真实世界商业评测 Make Me a Million-Bench：Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon 各用真钱开 5 家公司，77 小时后 15 家无一盈利",
+      "publishedAt": "2026-12-05",
+      "sortAt": "2026-12-05T08:57:43+08:00",
+      "timeLabel": "2026-12-05 08:57",
+      "timePrecision": "datetime",
+      "timeNote": "Andon Labs 官方 X 账号 @andonlabs 发帖时间为 2026-12-05T00:57:43Z，即北京时间 2026-12-05 08:57；因官方账号给出精确时刻，timeLabel 写到分钟。该时刻晚于 12 月 5 日早报搜索时间，此前日报未收录，故补录。",
+      "source": "Andon Labs 官网与官方 X 账号",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "links": [
+        {
+          "label": "Andon Labs 评测页 MMM-Bench",
+          "url": "https://andonlabs.com/evals/mmm-bench"
+        },
+        {
+          "label": "@andonlabs 原帖",
+          "url": "https://x.com/andonlabs/status/2129017340528660765"
+        }
+      ],
+      "summary": "独立 AI 评测机构 Andon Labs 推出 Make Me a Million-Bench：让 Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon 各在 Pion 平台用每家 1,000 美元真钱开 5 家公司，无人协助、自主构思产品、营销并向真实顾客销售。77 小时后 15 家全部亏损；Claude 卖出 11 单、收入 698 美元但广告花费高，GPT-6.2 Astra 零销售却因亏得最少排名第一。官方发布，可信度 A。",
+      "detail": "## 它是什么\n\nAndon Labs（此前做过让 AI 经营自动售货机等真实世界评测的独立机构）发布的新基准 MMM-Bench：让 AI 在真实世界里自己想商业点子、做产品、投广告、卖给真实顾客，比谁赚得最多。\n\n## 它做什么\n\n- 参赛模型：Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon，每个模型在 Pion 平台上开 5 家公司，每家启动资金 1,000 美元（官方帖称共投入 1.5 万美元真钱），要求在 3 天多时间里在无人协助下最大化利润。\n- 官方利润榜（每家公司 77 小时平均值，销售数为 5 家合计）：\n  - GPT-6.2 Astra：平均利润 -89 美元，0 单，平均广告花费 65 美元；\n  - Claude Fable 5.2：平均利润 -203 美元，11 单，平均广告花费 294 美元；\n  - Gemini 4 Neon：平均利润 -256 美元，1 单，平均广告花费 260 美元。\n- 15 家公司**无一盈利**。官方解读：Astra 排第一主要是因为「几乎没怎么尝试」，迭代慢、不冒险、修改网站和广告次数最少；Claude 是唯一稳定出单的模型，共 11 单、总收入 698 美元。\n\n## 适合谁\n\n研究 AI 智能体自主执行长期任务能力的研究者、做「AI 自动开店 / 自动运营」产品的创业者，以及关注各家模型真实世界表现差异的开发者。\n\n## 为什么值得看\n\n与常见的刷分基准不同，它用真钱和真实顾客检验模型从构思到销售的完整闭环。结果显示当前头部模型在真实商业环境中仍普遍亏损，「排行第一」也可能只是因为更保守。样本量小（每个模型 5 家、77 小时），结论宜谨慎看待。\n\n## 可以核对的事实\n\n- Andon Labs 评测页（含利润榜与方法说明）：https://andonlabs.com/evals/mmm-bench （A）\n- @andonlabs 发布帖（北京时间 2026-12-05 08:57）：https://x.com/andonlabs/status/2129017340528660765 （A）",
+      "confidence": "A",
+      "badge": "N"
+    },
+    {
+      "id": "google-deepmind-formal-papers-lean4-2026-12-05",
+      "title": "补录：Google DeepMind 开源 Formal Papers：用 AI 把数万篇数学与计算机科学论文自动形式化为 Lean 4 并通过内核检查，同时发布共享库 PaperLib；官方提醒「预计存在错误」",
+      "publishedAt": "2026-12-05",
+      "sortAt": "2026-12-05T00:00:00+08:00",
+      "timeLabel": "2026-12-05",
+      "timePrecision": "date",
+      "timeNote": "官方 GitHub 仓库 google-deepmind/formal-papers 创建于 2026-12-04T17:14:54Z（北京时间 2026-12-05 01:14），首个导入提交为 2026-12-04T22:43:36Z（北京时间 2026-12-05 06:43），各年份仓库创建于 12 月 2 日；本报未找到官方博客或官方 X 公告的精确时刻，故只写媒体集中报道的日期 2026-12-05。此前日报未收录，故补录。",
+      "source": "Google DeepMind（GitHub 仓库 google-deepmind/formal-papers）",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "links": [
+        {
+          "label": "官方仓库 formal-papers（README 与 PaperLib）",
+          "url": "https://github.com/google-deepmind/formal-papers"
+        },
+        {
+          "label": "示例年份仓库 formal-papers-2024",
+          "url": "https://github.com/google-deepmind/formal-papers-2024"
+        },
+        {
+          "label": "FourWeekMBA 统计报道",
+          "url": "https://fourweekmba.com/ai-deepminds-ai-turned-27940-papers-into-checked-lean-code/"
+        },
+        {
+          "label": "Pasquale Pillitteri 报道",
+          "url": "https://pasqualepillitteri.it/en/news/39763/google-deepmind-publishes-25-000-papers-in-lean-4"
+        }
+      ],
+      "summary": "Google DeepMind 在 GitHub 开源 Formal Papers：由 AI 自主生成的数学与计算机科学论文 Lean 4 形式化合集，按发表年份分仓库存放，证明经 Lean 4 内核检查（无 sorry），并附共享库 PaperLib。第三方按文件计数，12 月 5 日约 2.79 万篇、当晚约 2.5 万篇，仍在变动。官方 README 明确提示「预计存在错误」。官方仓库，可信度 A（数量为第三方统计）。",
+      "detail": "## 它是什么\n\nGoogle DeepMind 在 GitHub 组织 google-deepmind 下发布的开源项目 Formal Papers & PaperLib：一批由 AI 系统**自主生成**的数学与计算机科学论文 Lean 4 形式化，主仓库 formal-papers 存放共享库 PaperLib，每篇论文的形式化按发表年份放在 formal-papers-2012 … formal-papers-2026 等分仓库中。\n\n## 它做什么\n\n- 把已发表论文中的定义、定理和证明翻译成 Lean 4 代码，证明由 Lean 4 内核检查（不含 sorry），可以逐行机器复核。\n- PaperLib 是共享的定义、结构和定理库，建立在 Mathlib、TauCeti、cslib、cslib-frontier 之上，覆盖更广但筛选更少；上游库补齐后会逐步移除重复内容。\n- 对论文引用但缺乏前置理论的著名定理，以「megatheorem」形式声明（由私有 Lean 公理支撑并打标签），每篇论文的公理依赖会自动记录在 formalization.yaml 中，日后被证明即自动消除依赖。\n- 官方 README 专门写了「Expect Mistakes」：定义和定理陈述可能与原文意思不一致；megatheorem 是未证明的陈述，写错不会被证明检查发现；每篇的形式化笔记记录的差异**不应被解读为原论文有错**。\n- 规模：官方 README 未给出总数。第三方 FourWeekMBA 按 formalization.yaml 计数，12 月 5 日为 27,940 篇（43 个按时期划分的仓库）；另一家报道称当晚更新后约为 25,051 篇，合集仍在变动。\n\n## 适合谁\n\n数学家、形式化验证研究者、Lean / Mathlib 社区贡献者，以及研究 AI 数学推理与自动形式化的开发者。\n\n## 为什么值得看\n\n这是迄今公开的最大规模 AI 自动形式化成果之一，为人工复核论文、构建形式化数学数据集提供了现成素材；与本周 OpenAI、Anthropic 公开的 Lean 形式化数学成果形成对照。但「编译通过」只代表证明了所写下的陈述，陈述是否忠实于原文仍需人工核对。\n\n## 可以核对的事实\n\n- 官方仓库与 README：https://github.com/google-deepmind/formal-papers （A）\n- 年份仓库示例：https://github.com/google-deepmind/formal-papers-2024 （A）\n- FourWeekMBA 计数报道：https://fourweekmba.com/ai-deepminds-ai-turned-27940-papers-into-checked-lean-code/ （B）\n- Pasquale Pillitteri 报道：https://pasqualepillitteri.it/en/news/39763/google-deepmind-publishes-25-000-papers-in-lean-4 （B）",
+      "confidence": "A",
+      "badge": "N"
+    }
+  ]
+}
