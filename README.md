@@ -107,6 +107,12 @@
 - 截止：新建工作区窗口至 2026-12-07（官方未写具体时刻与时区，今天内开通、不要拖到晚间）；2 倍用量与 Fast mode 不加价持续至 2026-12-31
 - 可达性：需海外账号 / 地区受限（需海外网络与支付环境；中国大陆不在 ChatGPT 支持地区）
 
+#### Fireworks · Muse Glimmer 30B 训练限免延期至今日截止（2026-12-07 14:00 新增，官方已核实）
+- 内容：Muse Glimmer 30B 的 SFT、DPO 与 RL 训练免费，原定至 2026-11-30、已按到期归档，现官方博客与文档均已改为 through December 7，今天是最后一天，恢复收录。官方博客原文：“Muse Glimmer 30B, with SFT, DPO, and RL training free through December 7”；“no credit card required”。官方博客：https://fireworks.ai/blog/train-muse-glimmer-for-free ；官方文档：https://docs.fireworks.ai/fine-tuning/finetuning-intro
+- 额度：训练算力免费（Fireworks UI / Managed Training / Serverless Training API），无需绑卡；属训练免费，不是推理免费用量，推理与评估调用另行计费；官方未公布单账号训练量上限，以平台实际限额为准
+- 截止：2026-12-07（官方未写具体时刻与时区，今天内启动训练、不要拖到晚间）
+- 可达性：需海外账号 / 地区受限（需 Fireworks 账号；中国大陆注册与使用以实际为准）
+
 <a name="direct"></a>
 ### 进行中：能直接领
 
@@ -1329,7 +1335,7 @@
 
 #### Fireworks · Muse Glimmer 30B 训练限免（SFT / DPO / RL）
 - 内容：在 Fireworks UI 与 Serverless Training API 上对 Muse Glimmer 30B 做 SFT、DPO 与 RL 训练免费；属训练算力免费，不是推理免费用量。官方博客：https://fireworks.ai/blog/train-muse-glimmer-for-free
-- 截止：官方博客写 through November 30；cookbook 以北京时间 2026-12-01 16:00 为拒绝新启动 LoRA SFT 任务的时间点，已到期；2026-12-01 20:30 晚间汇总时移入归档
+- 截止：原定 through November 30，后延期至 2026-12-07；2026-12-07 14:00 已恢复收录至「今日急报」区，今天是最后一天
 
 #### Perch AI · DeepSeek V4.1 Flash 1017 奖励 PT
 - 内容：Pro 额外得 50,000 PT、Ultra 额外得 150,000 PT 的 DeepSeek V4.1 Flash 1017 奖励额度，在套餐额度之外、优先消耗。官方公告页：https://www.perchai.app/announcements
