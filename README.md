@@ -14,10 +14,10 @@
 - [已过期归档](#archived)
 - [说明](#notes)
 
-## 今日版：2026-12-12
+## 今日版：2026-12-13
 
-- 核实时间：2026-12-12 20:30（北京时间）
-- 新增：1 条；补录：3 条；急报：3 条；过期：2 条
+- 核实时间：2026-12-13 20:30（北京时间）
+- 新增：1 条；补录：2 条；急报：3 条；过期：1 条
 - 历史版本见 [`archive/`](archive/)。
 
 <a name="urgent"></a>
@@ -441,11 +441,6 @@
 - 额度：限时免费调用；限流 100 RPM；需注册云知声 MaaS 账号并创建 API Key；实名要求各来源说法不一（有称要实名），以注册页为准；绑卡要求未见说明
 - 截止：限时免费，未公布结束日，以官方模型页实时价格为准
 
-#### 阿里 Qoder / Qoder CN · MiniMax M4 每日免费额度（2026-12-08 20:30 新增，官方文档已核实）
-- 内容：2026-12-08 01:00 至 12-12 24:00（北京时间），MiniMax M4 在 Qoder 与 Qoder CN 限时免费：新注册用户与个人版付费老用户（含会员卡用户）每天有专属免费额度，额度内调用按 0× 计费、不消耗 Credits，余额为零也能用；更新到最新版、在模型选择器选 MiniMax M4 自动生效，无需兑换。官方文档：https://docs.qoder.cn/en/events/minimax-m4-discount
-- 额度：每日免费额度官方未公布具体数值（因账号类型而异，以产品内提示为准），次日 00:00 重置、不用作废，同账号跨产品共享一份；额度用完后可按限时 8 折（0.16×）继续用；试用期外免费用户与团队 / 企业版不在免费额度范围，仅享 8 折
-- 截止：2026-12-12 24:00（北京时间）
-
 #### 云知声 U Plan · Free 档每周 2,500 积分（2026-12-08 20:30 补录，多源交叉、官方未核实）
 - 内容：云知声 MaaS 的 U Plan 免费档（¥0）每周发放积分，可调 U2-Flash、U2-Med 等 U 系列模型 API，另含语音识别、语音合成与 OCR 专项赠额。多个独立渠道口径一致转述官方套餐页，本次未直读官方页原文，以控制台为准。官方平台：https://maas.unisound.com/token-plan
 - 额度：每周 2,500 积分（每 7 天刷新，另有每 5 小时滚动 500 积分口径）；专项赠额含语音转写 8 小时、语音合成 4 万字、两款文档识别模型各 737.5 万 Token；需手机号注册并完成实名认证，Free 档需手动点击领取、不自动发放；免费期时长口径不一（有称长期、有称免费一个月）
@@ -465,6 +460,11 @@
 - 内容：Pika 站内上线阿里 HappyWan（单条最长 45 秒、最多 70 个参考），官方横幅与定价页口径经多家独立渠道一致转述：至 12 月 20 日按订阅档位给免费生成次数。本次直读 Pika 首页未见该横幅原文，以登录后账号内显示为准。官方站：https://pika.art/
 - 额度：Free 档 1 次、Starter / Creator 档 5 次、Fancy 档每天 10 次（均至 12 月 20 日）；需注册登录 Pika 账号，在站内视频生成入口选 HappyWan；官方未写需绑卡；付费订阅请提前取消自动续费
 - 截止：2026-12-20（官方原文「through 12.20」，未写精确时刻与时区）
+
+#### MOSS API · MOSS-VL 两款视觉模型限时 0 Credits（2026-12-13 20:30 补录，多源交叉、官方未核实）
+- 内容：MOSS API 两款 Beta 视觉模型限时免费：MOSS-VL-1.0（图片 / 视频理解、OCR、文档解析、视觉问答，走 Responses 接口）与 MOSS-VL-Realtime-1.0（WebSocket 实时读摄像头 / 屏幕帧）；注册并创建 API Key 后每次调用 0 Credits。多个独立渠道口径一致转述官方模型文档，本次未直读官方定价页原文，官方页核实后去掉未核实标注。官方平台：https://platform.moss.cn/
+- 额度：限时 0 Credits/次；与平台多数模型共享限流（70 次/分钟、30,000 次/天，多源口径）；实名、绑卡要求各来源未写明，以注册页为准
+- 截止：限时免费，官方未公布结束日（有聚合站称至 12 月 14 日，未核实，不要按该日期规划）；恢复计费后按平台当期定价扣费，调用前先确认控制台显示
 
 <a name="overseas"></a>
 ### 进行中：需要海外账号 / 地区受限
@@ -667,8 +667,8 @@
 - 截止：自注册起 90 天；90 天后不绑卡则无法继续使用 Express Mode，30 天后数据标记删除
 - 限制：仅限 Google Cloud 新用户与 @gmail.com 账号；需海外 Google 服务，中国大陆可达性以实际为准
 
-#### OpenCode Zen · 新一批免费模型（2026-11-10 20:30 新增，官方 Zen 文档已核实；2026-11-20 20:30 更新：M3.1 Flash Free、Nemotron 3 Ultra Free 已下线；2026-11-23 20:30 更新：LongCat 2.5 Free 已下线、Tidepool Alpha Free 新上架；2026-11-28 20:30 更新：Seaglass Alpha Free 新上架，Hy4 flash Free 今日复核仍免费）
-- 内容：Flint 40B Free、MiMo-V2.6-Flash Free、Nemotron 3.5 Lightning Free、Nemotron 3.5 Super VL Free、Jev 1.13 Free、Hy4 flash Free（2026-11-16 20:30 复核官方文档新增）、Tidepool Alpha Free（2026-11-23 20:30 复核官方文档新增）、Seaglass Alpha Free（2026-11-28 20:30 复核官方文档新增）、Iceman Free、Big Pickle（隐身模型）输入、输出、缓存读取均为 Free，仅限 OpenCode 内使用；MiniMax M3.1 Flash Free 已于 2026-11-17 弃用、Nemotron 3 Ultra Free 已从免费表移除（弃用日未知）、GLM-5.3-Flash Free 已于 2026-11-18 弃用、LongCat 2.5 Free 已于 2026-11-23 下线、Beam Free 已于 2026-12-02 20:30 复核时从官方模型页移除，五者不再免费调用。官方文档：https://opencode.ai/docs/console/models/
+#### OpenCode Zen · 新一批免费模型（2026-11-10 20:30 新增，官方 Zen 文档已核实；2026-11-20 20:30 更新：M3.1 Flash Free、Nemotron 3 Ultra Free 已下线；2026-11-23 20:30 更新：LongCat 2.5 Free 已下线、Tidepool Alpha Free 新上架；2026-11-28 20:30 更新：Seaglass Alpha Free 新上架，Hy4 flash Free 今日复核仍免费；2026-12-13 20:30 更新：Seaglass Alpha Free 已从官方免费名单移除，Muse Ember 1.1 Free 在列）
+- 内容：Flint 40B Free、MiMo-V2.6-Flash Free、Nemotron 3.5 Lightning Free、Nemotron 3.5 Super VL Free、Jev 1.13 Free、Hy4 flash Free（2026-11-16 20:30 复核官方文档新增）、Tidepool Alpha Free（2026-11-23 20:30 复核官方文档新增）、Muse Ember 1.1 Free（2026-12-13 20:30 复核官方文档在列）、Iceman Free、Big Pickle（隐身模型）输入、输出、缓存读取均为 Free，仅限 OpenCode 内使用；MiniMax M3.1 Flash Free 已于 2026-11-17 弃用、Nemotron 3 Ultra Free 已从免费表移除（弃用日未知）、GLM-5.3-Flash Free 已于 2026-11-18 弃用、LongCat 2.5 Free 已于 2026-11-23 下线、Beam Free 已于 2026-12-02 20:30 复核时从官方模型页移除、Seaglass Alpha Free 已于 2026-12-13 20:30 复核时从官方免费名单移除，六者不再免费调用。官方文档：https://opencode.ai/docs/console/models/
 - 额度：限时免费；DeepSeek V4.1 Flash Free 的提供方为零保留、不用于训练；Beam Free、Flint 40B Free、MiMo-V2.6-Flash Free、Nemotron 系列免费期内数据保留政策见官方文档，机密内容勿用
 - 截止：限时免费，官方未公布结束日；Hy4 flash Free：OpenCode 官方 X 称 11 月 18 日起约免费 10 天（约至 11 月 29 日），2026-11-29 20:30 与 2026-12-02 20:30 两次复核官方模型页仍列出 Hy4 flash Free、仍标免费，见“即将到期”区
 - 限制：Beam Free 不含中国（含港澳）等地区；其余免费模型地区限制见官方文档；需海外账号（OpenCode），大陆可达性以账号实际为准
@@ -1273,15 +1273,27 @@
 - 截止：官方未公布结束日，以 dearCC 平台展示为准
 - 限制：地区与人群受限（仅限美国、年满 18 岁、2022 年及以后毕业的求职者；中国大陆用户不符合资格）
 
+#### fal · Seedance 2.5 付费订阅赠送最多 1250 条免费视频（2026-12-13 20:30 新增，官方页已核实）
+- 内容：fal 官方 Seedance 2.5 页今日横幅标「Up to 1250 free videos when you subscribe」，付费订阅赠送上限由此前口径的 250 条提高到 1250 条；赠送视频在 fal 站内 / MCP 使用，API 调用照常按量计费。官方页：https://fal.ai/seedance-2.5
+- 额度：按订阅档位赠送（聚合站转述官方规则：$20 档 20 条、$50 档 50 条、$200 档 300 条、$1000 档 1250 条，最高两档另带订阅起始时间条件，官方页正文未逐档列明，以账号内显示为准）；须付费订阅，订阅自动续费、不想续费请提前取消自动续费
+- 截止：官方页未写活动截止日与赠送视频使用截止，以账号内显示为准
+- 限制：需海外账号与海外支付（付费订阅）；中国大陆可达性未核实
+
+#### LangChain LangSmith · 新订阅用户 Plus 免费至 2026 年底（2026-12-13 20:30 补录，官方博客已核实）
+- 内容：LangChain 12 月 9 日发布 LangSmith Managed Agents，官方博客写明新订阅用户 LangSmith Plus 免费至 2026 年底（through the end of 2026），可在 LangSmith Studio 用自然语言搭建持久化 Agent；老订阅用户不在免费范围。官方博客：https://www.langchain.com/blog/langsmith-managed-agents
+- 额度：免费的是 Plus 订阅席位（原价 $39/席位/月，第三方转述官方定价页）；Agent Server 计算、沙盒、数据库与追踪等按量消费另计，不是全用量免费；官方博客未写绑卡要求与年底后自动续费细则，开通前先看结算页、不用请提前取消自动续费
+- 截止：免费至 2026 年底（官方未写精确时刻与时区）
+- 限制：仅限新订阅用户；需海外账号，大陆可达性未核实
+
 <a name="expiring"></a>
 ### 即将到期：3–5 天内
 
 - fal · HappyWan 首周免费 2 段、付费套餐赠段资格至 12 月 14 日。
-- 阿里 Qoder / Qoder CN · MiniMax M4 每日免费额度至 12 月 12 日 24:00。
 - 腾讯 WorkBuddy · DeepSeek V4.1 Flash 免费至 12 月 14 日。
 - 字节 扣子 Coze · 每日登录积分翻倍 120 积分至 12 月 15 日 24:00。
 - Perplexity Orchestrator API · DeepSeek V4.1 Flash / GLM-5.3 Flash $0 费率至 12 月 15 日。
 - packet.ai Token Factory · 开放权重模型免费至 12 月 16 日。
+- 阿里 Qoder · QBot 1000 Credits 领取与使用至 12 月 17 日 23:59。
 - OpenCode · Hy4 flash Free 约至 11 月 29 日（OpenCode X 口径；2026-12-02 20:30 再次复核官方模型页仍标免费，继续观察）。
 - Perplexity Decider v1.3 / Decider Flash v1.3 `:free` 约至 11 月 19 日（2026-11-21 20:30 复核官方模型页仍标免费、仍可免费调用，估计未兑现，继续观察）。
 
@@ -1381,6 +1393,10 @@
 
 <a name="archived"></a>
 ### 已过期归档
+
+#### 阿里 Qoder / Qoder CN · MiniMax M4 每日免费额度
+- 内容：2026-12-08 01:00 至 12-12 24:00（北京时间），MiniMax M4 在 Qoder 与 Qoder CN 限时免费：新注册用户与个人版付费老用户（含会员卡用户）每天有专属免费额度，额度内调用按 0× 计费、不消耗 Credits。官方文档：https://docs.qoder.cn/en/events/minimax-m4-discount
+- 截止：2026-12-12 24:00（北京时间）已到期；2026-12-13 20:30 晚间汇总时移入归档
 
 #### Manus Slides · 每天免费生成 1 套幻灯片
 - 内容：Manus Slides 72 小时限时免费，活动期内登录用户每天可免费生成 1 套完整幻灯片（须从 Slides 首页新建任务，免费账号选 Lite 模式）。官方博客：https://manus.im/blog/manus-design-arena-slides
