@@ -14,10 +14,10 @@
 - [已过期归档](#archived)
 - [说明](#notes)
 
-## 今日版：2026-12-13
+## 今日版：2026-12-14
 
-- 核实时间：2026-12-13 20:30（北京时间）
-- 新增：1 条；补录：2 条；急报：3 条；过期：1 条
+- 核实时间：2026-12-14 20:30（北京时间）
+- 新增：0 条；补录：3 条；急报：0 条；过期：2 条
 - 历史版本见 [`archive/`](archive/)。
 
 <a name="urgent"></a>
@@ -1105,12 +1105,6 @@
 - 截止：官方按 UTC、含最后一个免费日：DeepSeek-V4.1-Flash-1017-Free 至 2027-01-31；Inkling-2-Mini-Uncensored-Free 至 2026-12-31；Qwen4-35B-A3B-Uncensored-Free 已于 2026-12-11（UTC，含最后一个免费日）结束，2026-12-12 20:30 移入归档；GLM-5.3-Flash-Free 已于 2026-12-04 结束
 - 限制：需海外账号；英文站点、美元计价；无套餐须先准备至少 $1 余额；大陆注册与支付可达性以实际为准
 
-#### 腾讯 WorkBuddy · DeepSeek V4.1 Flash 免费 12 月 1–14 日（2026-12-01 20:30 新增，官方账号已核实）
-- 内容：WorkBuddy 官方 Instagram 账号 2026-12-01 帖文：DeepSeek V4.1 Flash 在 WorkBuddy 免费使用，12 月 1–14 日。官方帖文：https://www.instagram.com/p/DgZngIPgzli/
-- 额度：官方图未写具体额度与每日限额；第三方称客户端内标 0.00×、有每日限额，未见官方原文，不作承诺；额度机制以客户端内显示为准
-- 截止：2026-12-01 至 2026-12-14（官方图只写“Dec 1-14”，未写具体时刻与时区）
-- 限制：据社区反馈为国际版（workbuddy.ai），国内版 CodeBuddy 是否同享未见官方确认；需 WorkBuddy 账号
-
 #### Firmable for developers · 新账号 $250 免费 credits（2026-12-01 20:30 新增，官方产品页与新闻稿已核实）
 - 内容：B2B 数据 API 与 MCP（查 2100 万+公司、1.41 亿决策者数据）：新账号注册即得 $250 免费 credits；官方新闻稿写发布周内 $250，之后新账号降为 $100。官方产品页：https://developer.firmable.ai/products/decisions ；官方新闻稿：https://firmable.ai/resources/news/firmable-launches-b2b-data-api-for-developers-and-ai-agents/
 - 额度：新账号 $250（启动周），之后新账号 $100；按问答 $0.01/次、带推理 $0.02/次计费；无需绑卡；每账号另有每月 top-up
@@ -1207,12 +1201,6 @@
 - 截止：长期免费档口径，官方未公布结束日
 - 限制：需海外账号 / 海外网络环境，中国大陆可达性以实际注册为准
 
-#### fal · HappyWan 首周免费 2 段（2026-12-09 20:30 补录，官方页已核实）
-- 内容：fal 上线阿里 HappyWan（单次最长 45 秒、最多 70 个参考）：首发周登录免费账号可在 fal Agent 内免费生成 2 段 480p 视频；12 月 14 日前开通任一付费套餐另得 720p 免费段数（Starter 5、Standard 15、Pro 100、Max 250），须在 1 月 31 日前用完；API 本身首周 5 折、非免费。官方页：https://fal.ai/happy-wan
-- 额度：免费账号 2 段 480p（fal Agent 内使用）；付费套餐用户另得最高 250 段 720p；官方页未写免费账号需绑卡；付费套餐请提前取消自动续费
-- 截止：免费 2 段为首发周（12 月 7 日起，官方页未写精确结束时刻）；付费套餐资格须在 12 月 14 日前开通，赠段 2027-01-31 前用完
-- 限制：需注册 fal 账号登录；需海外账号，大陆可达性未知
-
 #### Wiro for Startups · 创业团队最高 $5,000 API 额度（2026-12-09 20:30 补录，官方页已核实）
 - 内容：Wiro 面向 AI 创业团队的申请制计划：一个 API 调 1000+ 图像、视频、音频、3D 与语言模型，审核通过按阶段给额度。官方页：https://wiro.ai/startups
 - 额度：Ignition（未营收 / 个人项目）$200、Velocity（已融资、已上线）$1,000、Hyperdrive（有真实月度 AI 支出）$5,000；申请无需绑卡，用完不自动扣费；须提供公司、注册地、官网与 LinkedIn 等信息人工审核，官方称 24 小时内回复
@@ -1285,11 +1273,29 @@
 - 截止：免费至 2026 年底（官方未写精确时刻与时区）
 - 限制：仅限新订阅用户；需海外账号，大陆可达性未核实
 
+#### Meta Muse Ember 1.1 · 免费至 12 月 15 日（2026-12-14 20:30 补录，多源交叉、官方未核实）
+- 内容：Meta 12 月 8 日发布小模型 Muse Ember 1.1（模型 ID `muse-ember-1.1`，约 100 万 Token 上下文），在 Muse Code 与 Meta Model API 上限时免费，OpenCode、OpenRouter、Vercel、Google Cloud、Oracle 等合作平台同在免费窗口内（OpenCode 免费名单 12 月 13 日复核在列，见本区 OpenCode Zen 条目）。多家独立渠道一致转述 Meta 官方定价页与发布帖，本次未直读 Meta 官方页原文，官方页核实后去掉未核实标注；个别聚合站写免费至 12 月 14 日为误读，以太平洋时间 12 月 15 日 23:59 为准
+- 额度：免费窗口内调用不计费，Meta Model API 限速 150 请求/分钟、每团队 300 万 Token/分钟；窗口后输入 $0.07 / 输出 $0.35 / 缓存读取 $0.002 每百万 Token（较 Ember 1.0 低 30%，无长提示词加价），继续调用会按量扣费，先确认余额；无需绑卡口径各来源未统一，以账号开通页为准
+- 截止：太平洋时间 2026-12-15 23:59（北京时间 2026-12-16 15:59）
+- 限制：需海外账号 / 海外网络环境；中国大陆可达性未核实
+
+#### freecode · Muse Ember 1.1 不限量免费至 12 月 15 日 08:00（2026-12-14 20:30 补录，官方博客已核实）
+- 内容：freecode 12 月 10 日起在站内不限量开放 Meta Muse Ember 1.1：登录后在网页或桌面端模型选择器选 Muse Ember 1.1 即可，不占共享每日额度；与 Meta 官方免费窗口是两条独立通道。官方博客：https://freecode.sh/blog/muse-ember-1-1
+- 额度：活动期内不限量使用（官方口径），无需绑卡、无需 Meta API Key；活动结束后 Ember 回到免费默认模型、改占共享每日额度，不是转付费
+- 截止：2026-12-15 00:00 UTC（北京时间 2026-12-15 08:00，官方博客原文）
+- 限制：需 freecode 账号；可用性受 Meta 地理使用政策与服务容量限制，中国大陆可达性未核实
+
+#### AMD AI 开发者计划 · $100 Instinct Developer Cloud 云额度（2026-12-14 20:30 补录，官方页已核实）
+- 内容：加入免费的 AMD AI 开发者计划后，可申请入门云额度三选一（官方页口径：选一项、账号核实后邮件发激活说明）：AMD Instinct Developer Cloud 直接 GPU 访问、Fireworks AI 托管端点、或 Token Lab API（Token Lab 已单独收录，见本区 AMD Token Lab 条目，不要重复领同一口径）。官方页：https://developer.amd.com/cloud-credit/
+- 额度：Developer Cloud 为 $100 赠送额度（约 50 小时 Instinct MI300X），激活后 30 天过期，须填申请表、经 AMD 审核后发放，不是注册自动到账；无有效付款方式时额度过期后 GPU 虚拟机将被销毁、数据不保留，重要数据先备份；绑卡要求官方页未写明，以申请与激活邮件为准
+- 截止：长期申请制，官方页未公布申请截止；额度自激活起 30 天有效
+- 限制：需海外账号（全球版计划）并通过审核；中国大陆可达性未核实
+
 <a name="expiring"></a>
 ### 即将到期：3–5 天内
 
-- fal · HappyWan 首周免费 2 段、付费套餐赠段资格至 12 月 14 日。
-- 腾讯 WorkBuddy · DeepSeek V4.1 Flash 免费至 12 月 14 日。
+- freecode · Muse Ember 1.1 不限量免费至 12 月 15 日 08:00（北京时间）。
+- Meta Muse Ember 1.1 · 免费至太平洋时间 12 月 15 日 23:59（北京时间 12 月 16 日 15:59）。
 - 字节 扣子 Coze · 每日登录积分翻倍 120 积分至 12 月 15 日 24:00。
 - Perplexity Orchestrator API · DeepSeek V4.1 Flash / GLM-5.3 Flash $0 费率至 12 月 15 日。
 - packet.ai Token Factory · 开放权重模型免费至 12 月 16 日。
@@ -1393,6 +1399,14 @@
 
 <a name="archived"></a>
 ### 已过期归档
+
+#### 腾讯 WorkBuddy · DeepSeek V4.1 Flash 免费 12 月 1–14 日
+- 内容：WorkBuddy 国际版 DeepSeek V4.1 Flash 免费使用，官方 Instagram 账号 2026-12-01 帖文口径。官方帖文：https://www.instagram.com/p/DgZngIPgzli/
+- 截止：2026-12-01 至 2026-12-14 已到期；2026-12-14 20:30 晚间汇总时移入归档
+
+#### fal · HappyWan 首周免费 2 段
+- 内容：fal 上线阿里 HappyWan 首发周：登录免费账号可在 fal Agent 内免费生成 2 段 480p 视频；12 月 14 日前开通任一付费套餐另得 720p 免费段数（Starter 5、Standard 15、Pro 100、Max 250）。官方页：https://fal.ai/happy-wan
+- 截止：免费 2 段首发周与付费套餐赠段资格至 2026-12-14 已到期；已获得的赠段须在 2027-01-31 前用完；2026-12-14 20:30 晚间汇总时移入归档
 
 #### 阿里 Qoder / Qoder CN · MiniMax M4 每日免费额度
 - 内容：2026-12-08 01:00 至 12-12 24:00（北京时间），MiniMax M4 在 Qoder 与 Qoder CN 限时免费：新注册用户与个人版付费老用户（含会员卡用户）每天有专属免费额度，额度内调用按 0× 计费、不消耗 Credits。官方文档：https://docs.qoder.cn/en/events/minimax-m4-discount
