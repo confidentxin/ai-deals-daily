@@ -14,10 +14,10 @@
 - [已过期归档](#archived)
 - [说明](#notes)
 
-## 今日版：2026-12-14
+## 今日版：2026-12-15
 
-- 核实时间：2026-12-14 20:30（北京时间）
-- 新增：0 条；补录：3 条；急报：0 条；过期：2 条
+- 核实时间：2026-12-15 20:30（北京时间）
+- 新增：2 条；补录：0 条；急报：0 条；过期：1 条
 - 历史版本见 [`archive/`](archive/)。
 
 <a name="urgent"></a>
@@ -1279,27 +1279,33 @@
 - 截止：太平洋时间 2026-12-15 23:59（北京时间 2026-12-16 15:59）
 - 限制：需海外账号 / 海外网络环境；中国大陆可达性未核实
 
-#### freecode · Muse Ember 1.1 不限量免费至 12 月 15 日 08:00（2026-12-14 20:30 补录，官方博客已核实）
-- 内容：freecode 12 月 10 日起在站内不限量开放 Meta Muse Ember 1.1：登录后在网页或桌面端模型选择器选 Muse Ember 1.1 即可，不占共享每日额度；与 Meta 官方免费窗口是两条独立通道。官方博客：https://freecode.sh/blog/muse-ember-1-1
-- 额度：活动期内不限量使用（官方口径），无需绑卡、无需 Meta API Key；活动结束后 Ember 回到免费默认模型、改占共享每日额度，不是转付费
-- 截止：2026-12-15 00:00 UTC（北京时间 2026-12-15 08:00，官方博客原文）
-- 限制：需 freecode 账号；可用性受 Meta 地理使用政策与服务容量限制，中国大陆可达性未核实
-
 #### AMD AI 开发者计划 · $100 Instinct Developer Cloud 云额度（2026-12-14 20:30 补录，官方页已核实）
 - 内容：加入免费的 AMD AI 开发者计划后，可申请入门云额度三选一（官方页口径：选一项、账号核实后邮件发激活说明）：AMD Instinct Developer Cloud 直接 GPU 访问、Fireworks AI 托管端点、或 Token Lab API（Token Lab 已单独收录，见本区 AMD Token Lab 条目，不要重复领同一口径）。官方页：https://developer.amd.com/cloud-credit/
 - 额度：Developer Cloud 为 $100 赠送额度（约 50 小时 Instinct MI300X），激活后 30 天过期，须填申请表、经 AMD 审核后发放，不是注册自动到账；无有效付款方式时额度过期后 GPU 虚拟机将被销毁、数据不保留，重要数据先备份；绑卡要求官方页未写明，以申请与激活邮件为准
 - 截止：长期申请制，官方页未公布申请截止；额度自激活起 30 天有效
 - 限制：需海外账号（全球版计划）并通过审核；中国大陆可达性未核实
 
+#### Sakana AI Sakana Code · 上线送 $10 额度（前 5,000 名）（2026-12-15 20:30 新增，官方页已核实）
+- 内容：Sakana AI 今日发布开源编程智能体 Sakana Code（macOS 桌面端、macOS / Linux CLI，暂无 Windows 版，默认模型 Fugu Max v2）；在 Sakana Code 内登录 Sakana API Platform 账号，符合条件的账号得 $10 上线额度，新老账号均可、每账号一次。官方页：https://sakana.ai/code/
+- 额度：$10 额度，发放后 1 个月内有效，记在 console.sakana.ai 账号余额；应用与 CLI 本身免费，模型按量计费（Fugu Max v2 输入 $1 / 输出 $4.5 / 缓存输入 $0.1 每百万 Token），额度用完继续调用会扣费，先确认余额；资格由 Sakana AI 判定、标准未公布；绑卡要求官方页未写
+- 截止：2026-12-15 至 2027-01-31 23:59（日本时间，北京时间 22:59），前 5,000 个账号、满额提前结束
+- 限制：需海外账号（日本厂商、美元计价）；中国大陆可达性未核实
+
+#### Z.ai GLM Coding Plan · 7 天体验卡第三轮 2,000 credits（2026-12-15 20:30 新增，官方领取页已核实）
+- 内容：Z.ai 国际版 GLM Coding Plan 免费体验卡第三轮发放中：官方 Discord 公告经媒体转述称连续 5 个工作日每天发放、名额有限先到先得，LINUX DO 今日有用户分享体验卡、几分钟领完；官方领取页已直读核实卡面细则。注意与国内智谱「7 天优享体验卡」不是同一产品，国内版为付费购买（见已过期归档区更正条目）。官方领取页：https://z.ai/landing-page/coding-plan/trial-card/C1I3FQ646F
+- 额度：2,000 trial credits，领取后 7 天有效、未用自动过期；仅限首次使用 GLM Coding Plan 的用户、每账号一张；只适用于支持的 Coding Plan 工具与模型（ZCode、Claude Code、Codex、Cursor 等），不能用于标准 API 调用；领取页未写绑卡要求，但有 Discord 用户称领取时被要求填卡或账单地址，以领取页实际流程为准
+- 截止：第三轮连续 5 个工作日每日发放（自 2026-12-15 起，官方未公布每轮具体时刻与总量），当天名额领完即止
+- 限制：需海外账号（Z.ai 国际版）；中国大陆可达性未核实
+
 <a name="expiring"></a>
 ### 即将到期：3–5 天内
 
-- freecode · Muse Ember 1.1 不限量免费至 12 月 15 日 08:00（北京时间）。
 - Meta Muse Ember 1.1 · 免费至太平洋时间 12 月 15 日 23:59（北京时间 12 月 16 日 15:59）。
 - 字节 扣子 Coze · 每日登录积分翻倍 120 积分至 12 月 15 日 24:00。
 - Perplexity Orchestrator API · DeepSeek V4.1 Flash / GLM-5.3 Flash $0 费率至 12 月 15 日。
 - packet.ai Token Factory · 开放权重模型免费至 12 月 16 日。
 - 阿里 Qoder · QBot 1000 Credits 领取与使用至 12 月 17 日 23:59。
+- 字节 TRAE 中国版 · 匿名模型 Kuka-T 限免至 12 月 17 日 12:00。
 - OpenCode · Hy4 flash Free 约至 11 月 29 日（OpenCode X 口径；2026-12-02 20:30 再次复核官方模型页仍标免费，继续观察）。
 - Perplexity Decider v1.3 / Decider Flash v1.3 `:free` 约至 11 月 19 日（2026-11-21 20:30 复核官方模型页仍标免费、仍可免费调用，估计未兑现，继续观察）。
 
@@ -1399,6 +1405,10 @@
 
 <a name="archived"></a>
 ### 已过期归档
+
+#### freecode · Muse Ember 1.1 不限量免费
+- 内容：freecode 12 月 10 日起在站内不限量开放 Meta Muse Ember 1.1，登录后在模型选择器选用即可、不占共享每日额度。官方博客：https://freecode.sh/blog/muse-ember-1-1
+- 截止：2026-12-15 00:00 UTC（北京时间 2026-12-15 08:00）已到期；2026-12-15 20:30 晚间汇总时移入归档；活动结束后 Ember 回到免费默认模型、改占共享每日额度
 
 #### 腾讯 WorkBuddy · DeepSeek V4.1 Flash 免费 12 月 1–14 日
 - 内容：WorkBuddy 国际版 DeepSeek V4.1 Flash 免费使用，官方 Instagram 账号 2026-12-01 帖文口径。官方帖文：https://www.instagram.com/p/DgZngIPgzli/
