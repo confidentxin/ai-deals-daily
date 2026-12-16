@@ -14,10 +14,10 @@
 - [已过期归档](#archived)
 - [说明](#notes)
 
-## 今日版：2026-12-15
+## 今日版：2026-12-16
 
-- 核实时间：2026-12-15 20:30（北京时间）
-- 新增：2 条；补录：0 条；急报：0 条；过期：1 条
+- 核实时间：2026-12-16 20:30（北京时间）
+- 新增：2 条；补录：0 条；急报：2 条；过期：6 条
 - 历史版本见 [`archive/`](archive/)。
 
 <a name="urgent"></a>
@@ -132,12 +132,6 @@
 - 额度：新注册用户限时免费使用 MiniMax-M4；官方公告未写具体额度、次数上限与绑卡要求，以客户端内显示为准；模型资源有限，高峰期可能需要排队
 - 截止：2026-12-16 23:59（北京时间），窗口内新注册才符合资格，错过不补
 - 可达性：能直接领（国内产品，仅限窗口内新注册用户，须登录 TRAE 中国版桌面端使用）
-
-#### Linen · 全站免费今日 16:00 截止（2026-12-16 14:00 新增，官方已核实）
-- 内容：AI 界面设计工具 Linen 官方更新日志 12 月 9 日条目写明：全站免费使用至 12 月 15 日，太平洋时间 12 月 16 日零点结束，即北京时间今日（12 月 16 日）16:00 截止，只剩约 2 小时；ChatGPT 插件内免费至 1 月 1 日，是另一条窗口。官方更新日志：https://linen.ai/changelog
-- 额度：免费窗口内全站使用不扣钱包余额（官方未写次数上限，以站内显示为准）；绑卡要求官方更新日志未写；窗口结束后恢复按设计计费，先确认钱包余额再继续生成
-- 截止：北京时间 2026-12-16 16:00（太平洋时间 12 月 16 日 00:00），错过不补
-- 可达性：需海外账号 / 地区受限（英文产品、美元计价；大陆网络可达性未知，以实际注册 / 使用为准）
 
 <a name="direct"></a>
 ### 进行中：能直接领
@@ -432,11 +426,6 @@
 - 内容：AI 工作台 Runable：免费档每天给 1,500 credits，可做网站与应用搭建、幻灯片、图片、文档与研究，含 Notetaker 与 Flow 工具、3000+ 插件。官方定价页：https://runable.com/pricing
 - 额度：免费档每天 1,500 credits，当日重置、不结转；每月免费上限 15,000 credits（官方 FAQ 口径，经聚合站转述）；视频生成不在免费档，需 Pro / Max 付费档；免费档官方定价页写明“无需订阅”，绑卡要求官方定价页未提
 - 截止：长期免费档（官方未写结束日）；每日额度当日有效
-
-#### 字节 扣子 Coze · 品牌升级期每日登录积分翻倍 120 积分（2026-12-06 20:30 新增，官方文档已核实）
-- 内容：扣子 12 月 11 日起升级为 TRAE 轻量版（coze.cn → lite.trae.cn，过渡期至 2027-01-07）；品牌升级期间个人版（含免费版）每日登录积分限时翻倍，每天登录可领 120 积分，每账号每天限领 1 次。官方公告：https://docs.coze.cn/coze-brand-upgrade-for-personal
-- 额度：每天登录领 120 积分；与本页已有「个人免费版每日登录领 1500 积分」口径不同（积分体系随 TRAE 对齐调整），实际到账以扣子控制台展示为准
-- 截止：2026-12-04 14:00 至 2026-12-15 24:00（北京时间）
 
 #### 阿里云双十二 · 千问 AI 会场新用户超 7000 万免费 Token（2026-12-07 20:30 新增，多源交叉、官方未核实）
 - 内容：阿里云双十二（12 月 1 日至 12 月 30 日 24:00）期间，新用户首次进入千问 AI 会场可申领累计超 7000 万免费 Token；完成企业认证的用户可领累计 1 亿以上；另有口径称千问 AI 平台新用户注册即赠 1 亿+ Token。两篇 12 月 7 日阿里云开发者社区攻略口径一致，但均为用户自发贡献、非官方公告，官方活动页本次未直读到免费 Token 原文，额度与有效期以会场页面实际展示为准；与已归档的双十一百炼新客免费额度是不同一轮活动。攻略来源：https://developer.aliyun.com/article/1795077 ；免费试用入口：https://free.aliyun.com/product/ai
@@ -859,12 +848,6 @@
 - 截止：长期按月额度（官方文档未写截止日期）
 - 限制：需海外账号（Anthropic API / Claude Console）；大陆可达性按 Anthropic 地区政策
 
-#### packet.ai Token Factory · 开放权重模型免费至 12-16（2026-11-21 20:30 新增，官方已核实）
-- 内容：Token Factory 经 OpenAI 兼容 API 免费调用开放权重模型，输入、输出 Token 均 $0 至 2026 年 12 月 16 日；新老账号均可。官方页：https://packet.ai/token-factory-free
-- 额度：输入、输出均 $0；模型 DeepSeek V4.1 Flash、MiniMax M3.1 Flash、Qwen2.5-1.5B-Instruct；注册需邮箱 + 手机短信验证；无需信用卡；12 月 16 日后按量计费（输入 $0.10–0.23 / 输出 $0.10–0.85 每百万 Token），请提前确认
-- 截止：免费至 2026-12-16（官方未注时刻与时区）；2026-12-16 12:00 复核官方页写「The meter starts December 16」，计费今日已启动，继续调用按量扣费，不想付费的停用 / 删除 Key
-- 限制：需海外账号；大陆可达性未知
-
 #### Google Gemma 4 `:free`（OpenRouter）（2026-11-21 20:30 补录，官方模型接口已核实）
 - 内容：OpenRouter 上线 `google/gemma-4-26b-a4b-it:free` 与 `google/gemma-4-31b-it:free`，输入、输出均 $0；26B 为 MoE（25.2B 总参 / 3.8B 激活），31B 为 dense 多模态模型（图文输入、文本输出），均为 262,144 上下文。官方模型页：https://openrouter.ai/google/gemma-4-26b-a4b-it:free ；https://openrouter.ai/google/gemma-4-31b-it:free
 - 额度：输入、输出定价均为 $0；OpenRouter 免费模型通用限流（免费档约 20 请求/分钟、每天 50 请求）；无需绑卡
@@ -1087,12 +1070,6 @@
 - 截止：官方首页未写领取截止日与 Tokens 有效期，以官网与客户端实际显示为准
 - 可达性：能直接领（国内产品，需 AutoClaw 账号；仅限新用户）
 
-#### 中国电信·天翼 AI 开放平台 · Xing4.1-Preview 10 亿 Tokens 资源包券（2026-11-29 20:30 新增；2026-11-30 09:00 更新，官方已核实）
-- 内容：天翼 AI 开放平台发放 Xing4.1-Preview 10 亿 Tokens 资源包核销券：领取后在星辰 MaaS 开通管理页下单价值 999 元的 10 亿 Tokens 资源包、用券核销后 0 元开通；额度仅用于 Xing4.1-Preview（285B 总参 / 17B 激活 MoE，原生 1M 上下文）；需注册并完成实名认证，据网友反馈调用前还需刷脸；领券与核销建议用 PC 端操作，移动端页面显示不全。2026-11-30 09:00 直读天翼 AI 开放平台官网首页，首张横幅链接原文即“免费领取10亿Tokens · 限时福利 · 2026/11/27-2026/12/15”，与三家独立渠道（主机镇、Jay's 折腾笔记、AI 羊毛情报站）口径一致；官网首页下发的券对象字段 receiveEndTime 为 2026-12-27 23:59:59，与横幅 12-15 口径不一致，截止以横幅与领取页届时展示为准。官方站：https://www.teleai.com.cn/ ；另一条免费路：硅基流动模型页显示 Xing4.1-Preview 输入、输出与缓存命中均免费，模型 ID `XingChenAGI/Xing4.1-Preview`，免费体验至 12 月 15 日（多家独立渠道一致口径）
-- 额度：10 亿 Tokens（原价 999 元的资源包，核销后 0 元）；每账号限领一次；领券后 10 日内须完成核销，逾期作废；额度仅限 Xing4.1-Preview 调用
-- 截止：领券窗口 2026-11-27 00:00 至 2026-12-15 23:59；券自领取起 10 日内有效；硅基流动免费调用同至 12 月 15 日
-- 可达性：能直接领（国内平台，需天翼 AI 开放平台账号并实名认证）
-
 #### Articul8 Bivia · 前 1 万名 10 亿 Token（2026-11-30 20:30 补录，官方产品页已核实）
 - 内容：Articul8 10 月 28 日发布的决策模型 Bivia（多模态、只返回结构化判定、不生成文本，9 种判定类型、Fast / Deep / Abstain 三档）：上线优惠前 1 万名早期用户各得 10 亿 Token 免费额度，无需订阅。官方产品页：https://www.articul8.ai/bivia
 - 额度：前 1 万名早期用户 10 亿 Token；常规价输入 $0.042/百万 Token、输出 $0；需注册 Articul8 平台账号并创建 API Key；官方产品页未写需绑卡
@@ -1152,12 +1129,6 @@
 - 额度：12 月内 5 款模型 API / Playground 免费调用；官方原帖未写每账号每日限额，以控制台实际为准；无需信用卡；无兑换码
 - 截止：整个 12 月免费（官方未写精确时刻与时区，按 12 月结束理解，精确日末以官方后续说明或控制台为准）
 - 可达性：需海外账号（美元计价的英文产品；大陆网络可达性未知，以实际注册 / 调用为准）
-
-#### Perplexity Orchestrator API · DeepSeek V4.1 Flash / GLM-5.3 Flash 限时 $0 至 12-15（2026-12-03 20:30 新增，官方已核实）
-- 内容：Perplexity Orchestrator API（统一路由 API）中 `perplexity/deepseek-v4.1-flash` 与 `perplexity/glm-5.3-flash` 按 $0 计费至 2026-12-15；官方 Changelog 与 Orchestrator 模型定价页口径一致。官方定价页：https://docs.perplexity.ai/docs/orchestrator/models ；官方 Changelog：https://docs.perplexity.ai/docs/resources/changelog
-- 额度：两模型输入、缓存输入、输出均 $0；每组织每模型限流 100 万 Token/分钟、500 万 Token/小时，超限返回 429 且不计费；两模型均为 Usage Tier 0；重要限制：注册赠金不能单独解锁 Orchestrator API，须向账户添加自行购买的 API credits 才能使用
-- 截止：$0 费率至 2026-12-15 之后结束（官方写 rates apply through December 15, 2026，未写精确时刻与时区）；结束后 glm-5.3-flash 恢复为输入 $0.15 / 输出 $0.50 / 缓存读取 $0.03（每百万 Token）
-- 限制：需海外账号（Perplexity API）；大陆可达性未知
 
 #### SubQ Savant · 新用户 $15 免费额度（前 10,000 名）（2026-12-03 20:30 新增，官方已核实）
 - 内容：Subquadratic 12 月 2 日发布的超长上下文推理模型 SubQ Savant 1.4（单请求最长 400 万 Token）：公司创始人 Alexander Whedon 在官方账号发帖写明，前 10,000 名注册者可获 $15 免费 Token（按官方换算约 1.5 亿输入或 3000 万输出 Token）；注册后在控制台创建 API Key、经 OpenAI 兼容接口（api.subq.ai/v1）调用 `subq-savant-1.4`（或别名 `subq-savant-latest`）。官方 FAQ 只写促销额度可能按发放时条款过期。官方发布帖：https://x.com/alex_whedon/status/2128158992551587996 （北京时间 2026-12-03 00:06）；官方站：https://subq.ai/ ；官方 FAQ：https://docs.subq.ai/using-the-api/savant-faq/
@@ -1285,12 +1256,6 @@
 - 截止：免费至 2026 年底（官方未写精确时刻与时区）
 - 限制：仅限新订阅用户；需海外账号，大陆可达性未核实
 
-#### Meta Muse Ember 1.1 · 免费至 12 月 15 日（2026-12-14 20:30 补录，多源交叉、官方未核实）
-- 内容：Meta 12 月 8 日发布小模型 Muse Ember 1.1（模型 ID `muse-ember-1.1`，约 100 万 Token 上下文），在 Muse Code 与 Meta Model API 上限时免费，OpenCode、OpenRouter、Vercel、Google Cloud、Oracle 等合作平台同在免费窗口内（OpenCode 免费名单 12 月 13 日复核在列，见本区 OpenCode Zen 条目）。多家独立渠道一致转述 Meta 官方定价页与发布帖，本次未直读 Meta 官方页原文，官方页核实后去掉未核实标注；个别聚合站写免费至 12 月 14 日为误读，以太平洋时间 12 月 15 日 23:59 为准
-- 额度：免费窗口内调用不计费，Meta Model API 限速 150 请求/分钟、每团队 300 万 Token/分钟；窗口后输入 $0.07 / 输出 $0.35 / 缓存读取 $0.002 每百万 Token（较 Ember 1.0 低 30%，无长提示词加价），继续调用会按量扣费，先确认余额；无需绑卡口径各来源未统一，以账号开通页为准
-- 截止：太平洋时间 2026-12-15 23:59（北京时间 2026-12-16 15:59）
-- 限制：需海外账号 / 海外网络环境；中国大陆可达性未核实
-
 #### AMD AI 开发者计划 · $100 Instinct Developer Cloud 云额度（2026-12-14 20:30 补录，官方页已核实）
 - 内容：加入免费的 AMD AI 开发者计划后，可申请入门云额度三选一（官方页口径：选一项、账号核实后邮件发激活说明）：AMD Instinct Developer Cloud 直接 GPU 访问、Fireworks AI 托管端点、或 Token Lab API（Token Lab 已单独收录，见本区 AMD Token Lab 条目，不要重复领同一口径）。官方页：https://developer.amd.com/cloud-credit/
 - 额度：Developer Cloud 为 $100 赠送额度（约 50 小时 Instinct MI300X），激活后 30 天过期，须填申请表、经 AMD 审核后发放，不是注册自动到账；无有效付款方式时额度过期后 GPU 虚拟机将被销毁、数据不保留，重要数据先备份；绑卡要求官方页未写明，以申请与激活邮件为准
@@ -1309,15 +1274,24 @@
 - 截止：第三轮连续 5 个工作日每日发放（自 2026-12-15 起，官方未公布每轮具体时刻与总量），当天名额领完即止
 - 限制：需海外账号（Z.ai 国际版）；中国大陆可达性未核实
 
+#### 阿里 Qoder 国际版 · 「极致」Ultimate 档位每日免费额度（2026-12-16 20:30 新增，官方已核实）
+- 内容：Qoder 国际版 12 月 16 日至 21 日开放「极致」（Ultimate）档位限时免费与 4 折：个人版付费用户（Pro、Pro+、Ultra，不包括 Lite）每日自动享有专属免费额度，额度内按 0× 计费、不消耗 Credits，Credits 余额为 0 也可用；免费额度用尽后所有个人用户可按 0.8×（原价 2×，即 4 折）继续使用。自动生效、无需报名领取，适用于 Qoder、Qoder IDE、JetBrains 插件与 CLI，同一账号共享一份每日额度。官方文档：https://docs.qoder.com/zh/events/ultimatefreedec
+- 额度：每日专属免费额度具体数字官方未公布，以产品内提示为准；每日零时（UTC+8）重置、未用不结转；仅限「极致」档位调用，部分功能调用的特定模型按对应规则计费、不计入免费额度；免费用户、Lite、团队版与企业版不参与每日限免；若为参与而开通付费订阅，请提前取消自动续费
+- 截止：2026-12-16 至 2026-12-21 23:59（新加坡时间，UTC+8，与北京时间相同）
+- 限制：需海外账号（Qoder 国际版个人付费订阅）；中国大陆可达性以实际登录为准
+
+#### CelcomDigi × AWS Quick Plus · 免费 3 个月（2026-12-16 20:30 新增，官方已核实）
+- 内容：马来西亚运营商 CelcomDigi 12 月 16 日起向其客户提供 AWS AI 助手 Quick Plus 免费 3 个月，在 CelcomDigi App 内注册激活；马来西亚专属权益为每日提示额度翻倍、20GB 存储，个人与企业客户均可。官方新闻稿：https://corporate.celcomdigi.com/news/celcomdigi-brings-the-power-of-ai-to-20-million-customers-in-collaboration-with-aws ；详情：https://cdlink.net/awsquick
+- 额度：Quick Plus 付费档免费 3 个月（每日提示为标准档 2 倍、20GB 存储）；免费期后 RM39.90/月、计入 CelcomDigi 账单，是否自动续费官方新闻稿未写，激活前先看 App 内条款、不用请提前取消
+- 截止：2026-12-16 起开放注册（官方新闻稿未写注册截止日）；免费期自激活起 3 个月
+- 限制：地区受限（仅限马来西亚 CelcomDigi 客户，中国大陆用户领不了，不要为代领付费）
+
 <a name="expiring"></a>
 ### 即将到期：3–5 天内
 
-- Meta Muse Ember 1.1 · 免费至太平洋时间 12 月 15 日 23:59（北京时间 12 月 16 日 15:59）。
-- 字节 扣子 Coze · 每日登录积分翻倍 120 积分至 12 月 15 日 24:00。
-- Perplexity Orchestrator API · DeepSeek V4.1 Flash / GLM-5.3 Flash $0 费率至 12 月 15 日。
-- packet.ai Token Factory · 开放权重模型免费至 12 月 16 日。
 - 阿里 Qoder · QBot 1000 Credits 领取与使用至 12 月 17 日 23:59。
 - 字节 TRAE 中国版 · 匿名模型 Kuka-T 限免至 12 月 17 日 12:00。
+- 阿里 Qoder 国际版 · 「极致」Ultimate 每日免费额度至 12 月 21 日 23:59。
 - OpenCode · Hy4 flash Free 约至 11 月 29 日（OpenCode X 口径；2026-12-02 20:30 再次复核官方模型页仍标免费，继续观察）。
 - Perplexity Decider v1.3 / Decider Flash v1.3 `:free` 约至 11 月 19 日（2026-11-21 20:30 复核官方模型页仍标免费、仍可免费调用，估计未兑现，继续观察）。
 
@@ -1417,6 +1391,30 @@
 
 <a name="archived"></a>
 ### 已过期归档
+
+#### Linen · 全站免费
+- 内容：AI 界面设计工具 Linen 全站免费使用窗口，ChatGPT 插件内免费至 1 月 1 日是另一条窗口。官方更新日志：https://linen.ai/changelog
+- 截止：北京时间 2026-12-16 16:00 已到期；2026-12-16 20:30 晚间汇总时移入归档
+
+#### packet.ai Token Factory · 开放权重模型免费
+- 内容：Token Factory 经 OpenAI 兼容 API 免费调用 DeepSeek V4.1 Flash、MiniMax M3.1 Flash、Qwen2.5-1.5B-Instruct，输入、输出 Token 均 $0。官方页：https://packet.ai/token-factory-free
+- 截止：免费至 2026-12-16，计费已于 12 月 16 日启动，继续调用按量扣费（输入 $0.10–0.23 / 输出 $0.10–0.85 每百万 Token），不想付费的停用 / 删除 Key；2026-12-16 20:30 晚间汇总时移入归档
+
+#### Meta Muse Ember 1.1 · 限时免费
+- 内容：Meta 小模型 Muse Ember 1.1 在 Muse Code、Meta Model API 及合作平台限时免费。 
+- 截止：太平洋时间 2026-12-15 23:59（北京时间 2026-12-16 15:59）已到期，之后输入 $0.07 / 输出 $0.35 / 缓存读取 $0.002 每百万 Token；2026-12-16 20:30 晚间汇总时移入归档
+
+#### 字节 扣子 Coze · 每日登录积分翻倍 120 积分
+- 内容：品牌升级期间个人版（含免费版）每日登录积分限时翻倍，每天登录领 120 积分。官方公告：https://docs.coze.cn/coze-brand-upgrade-for-personal
+- 截止：2026-12-15 24:00（北京时间）已到期；2026-12-16 20:30 晚间汇总时移入归档
+
+#### 中国电信·天翼 AI 开放平台 · Xing4.1-Preview 10 亿 Tokens 资源包券
+- 内容：发放 Xing4.1-Preview 10 亿 Tokens 资源包核销券，核销后 0 元开通价值 999 元资源包；硅基流动同模型免费调用同至 12 月 15 日。官方站：https://www.teleai.com.cn/
+- 截止：领券窗口至 2026-12-15 23:59 已关闭；已领券自领取起 10 日内须核销，逾期作废；2026-12-16 20:30 晚间汇总时移入归档
+
+#### Perplexity Orchestrator API · DeepSeek V4.1 Flash / GLM-5.3 Flash 限时 $0
+- 内容：Orchestrator API 中两模型按 $0 计费。官方定价页：https://docs.perplexity.ai/docs/orchestrator/models
+- 截止：$0 费率至 2026-12-15 已结束，之后按官方定价计费；2026-12-16 20:30 晚间汇总时移入归档
 
 #### freecode · Muse Ember 1.1 不限量免费
 - 内容：freecode 12 月 10 日起在站内不限量开放 Meta Muse Ember 1.1，登录后在模型选择器选用即可、不占共享每日额度。官方博客：https://freecode.sh/blog/muse-ember-1-1
