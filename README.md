@@ -109,6 +109,12 @@
 - 截止：第二轮北京时间 2026-12-13 00:00 开领，约 00:25 已领完（社区实测）；已领取的额度使用截止以客户端内卡面为准
 - 可达性：能直接领（国内可下载，智谱账号登录；**仅限客户端内使用，不能导出为接口密钥**）
 
+#### Vercel AI Gateway · QuiverAI Arrow 2.5 免费至今日 12 月 18 日（2026-12-18 09:00 新增，官方已核实）
+- 内容：QuiverAI 预览模型 Arrow 2.5 已上架 Vercel AI Gateway，可由文本、图片或已有 SVG 代码生成、编辑、矢量化与动画化 SVG；模型 ID 为 `quiverai/arrow-2.5`，131K 上下文、单次最高输出 65,536 Token，支持工具调用、提示缓存与推理。同期上架的 Arrow 2.5 Telos 不在本次免费范围，官方模型页标价为输入 $6/百万 Token、输出 $30/百万 Token，不要混用。官方 changelog：https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free ；官方模型页：https://vercel.com/ai-gateway/models/quiverai/arrow-2.5
+- 额度：免费期内 Arrow 2.5 在 AI Gateway 上输入、输出均无用量费；需 Vercel / AI Gateway API Key，官方未写每人额度数字与绑卡要求
+- 截止：免费至 2026-12-18（官方原文“free through Friday, December 18, 2026”，未写精确时刻与时区，今天内用完，不要按北京时间午夜推定关窗时刻）
+- 可达性：需海外账号 / 地区受限（需 Vercel 账号；大陆可达性以实际为准）
+
 <a name="direct"></a>
 ### 进行中：能直接领
 
