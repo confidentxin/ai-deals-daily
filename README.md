@@ -558,6 +558,12 @@
 - 截止：限时免费，官方未公布结束日（自 2026-11-03 起）
 - 限制：海外产品，大陆可达性未知
 
+#### Perch AI · DeepSeek V4.1 Flash 1214 全档位不限量（2026-12-21 09:00 新增，官方公告页已核实）
+- 内容：DeepSeek V4.1 Flash 1214 在 Perch 全档位（含免费 Starter）不限量免费调用。官方公告页：https://www.perchai.app/announcements
+- 额度：全档位不限量，免费 Starter 可用
+- 截止：北京时间 2026-12-22 12:59
+- 限制：海外产品，大陆可达性未知
+
 #### Maritaca AI · S5-free（2026-11-07 20:30 新增，官方 GitHub 定价文档已核实）
 - 内容：巴西 Maritaca 新一代 S5 上线附带限时免费 API 模型 `S5-free`：不收 Token 费用；仅文本；不含 Batch API、Flex 与内置工具。官方定价文档：https://github.com/maritaca-ai/maritalk-api/blob/main/documentation/docs/pt/precos.md
 - 额度：注册平台账号并创建 API Key；base_url `https://chat.maritaca.ai/api`；速率见官方 Rate Limits（聚合站称约 60 次/分钟）；绑卡要求官方定价页未写
