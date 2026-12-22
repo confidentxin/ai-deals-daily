@@ -14,10 +14,10 @@
 - [已过期归档](#archived)
 - [说明](#notes)
 
-## 今日版：2026-12-21
+## 今日版：2026-12-22
 
-- 核实时间：2026-12-21 20:30（北京时间）
-- 新增：2 条；补录：2 条；急报：1 条；过期：3 条
+- 核实时间：2026-12-22 20:30（北京时间）
+- 新增：2 条；补录：0 条；急报：2 条；过期：5 条
 - 历史版本见 [`archive/`](archive/)。
 
 <a name="urgent"></a>
@@ -483,6 +483,11 @@
 - 额度：2000 Credits，面向符合活动条件的新客、每人限领 1 份，具体资格以页面核验结果为准；领取成功当日生效、开通后 1 个月有效（具体有效期以领取后额度详情为准），到期未用失效不顺延；官方页写明额度包不支持自动续费，绑卡要求官方页未提
 - 截止：冬促活动，官方活动页未显示具体领取截止日，以支付宝冬促页面实际展示为准
 
+#### 阿里 千问办公 · 黄龙岛「Token 自由岛」登岛领一年会员（2026-12-22 20:30 新增，多源交叉、官方未核实）
+- 内容：12 月 22 日浙江嵊泗县与阿里公益、千问办公联合宣布在黄龙岛打造「Token 自由岛」：游客按规则预约登岛即可免费申领千问办公一年会员；长期旅居创业者申请「数字游民 Token 支持计划」专项权益，个人全年可免费申领约 10 亿千问办公 Token；参与海岛共建任务另有 Token 奖励。IT之家、新浪科技、快科技、爱范儿等多家媒体与 LINUX DO 社区同日口径一致，本次未直读到官方活动页原文，预约入口、赠送会员档位与截止官方均未公布，以现场规则为准，不要轻信第三方代领链接。官方站：https://qwenwork.cn
+- 额度：普通游客一年千问办公会员（档位未公布）；长期旅居 / 一人公司创业者专项权益约 10 亿 Token/年（申请制，不是登岛即到账）；绑卡要求各来源未提
+- 截止：官方未公布活动截止与名额上限；须真人预约登岛申领，无线上领取入口
+
 <a name="overseas"></a>
 ### 进行中：需要海外账号 / 地区受限
 
@@ -568,12 +573,6 @@
 - 内容：隐身推理模型 Crouton Alpha，1M 上下文，图/文输入，面向 Agent 子任务、工具调用与文档分析；Starter（含免费档）至 Ultra 全档位可用，Starter 计入免费档额度、Pro / Ultra 不计入手动模型额度。官方公告页：https://www.perchai.app/announcements
 - 额度：限时免费，无需绑卡（Starter 免费档可用）；提示词与输出可能被提供方保留、不用于训练，机密内容勿用
 - 截止：限时免费，官方未公布结束日（自 2026-11-03 起）
-- 限制：海外产品，大陆可达性未知
-
-#### Perch AI · DeepSeek V4.1 Flash 1214 全档位不限量（2026-12-21 09:00 新增，官方公告页已核实）
-- 内容：DeepSeek V4.1 Flash 1214 在 Perch 全档位（含免费 Starter）不限量免费调用。官方公告页：https://www.perchai.app/announcements
-- 额度：全档位不限量，免费 Starter 可用
-- 截止：北京时间 2026-12-22 12:59
 - 限制：海外产品，大陆可达性未知
 
 #### Maritaca AI · S5-free（2026-11-07 20:30 新增，官方 GitHub 定价文档已核实）
@@ -1290,12 +1289,6 @@
 - 截止：第三轮连续 5 个工作日每日发放（自 2026-12-15 起，官方未公布每轮具体时刻与总量），当天名额领完即止
 - 限制：需海外账号（Z.ai 国际版）；中国大陆可达性未核实
 
-#### 阿里 Qoder 国际版 · 「极致」Ultimate 档位每日免费额度（2026-12-16 20:30 新增，官方已核实）
-- 内容：Qoder 国际版 12 月 16 日至 21 日开放「极致」（Ultimate）档位限时免费与 4 折：个人版付费用户（Pro、Pro+、Ultra，不包括 Lite）每日自动享有专属免费额度，额度内按 0× 计费、不消耗 Credits，Credits 余额为 0 也可用；免费额度用尽后所有个人用户可按 0.8×（原价 2×，即 4 折）继续使用。自动生效、无需报名领取，适用于 Qoder、Qoder IDE、JetBrains 插件与 CLI，同一账号共享一份每日额度。官方文档：https://docs.qoder.com/zh/events/ultimatefreedec
-- 额度：每日专属免费额度具体数字官方未公布，以产品内提示为准；每日零时（UTC+8）重置、未用不结转；仅限「极致」档位调用，部分功能调用的特定模型按对应规则计费、不计入免费额度；免费用户、Lite、团队版与企业版不参与每日限免；若为参与而开通付费订阅，请提前取消自动续费
-- 截止：2026-12-16 至 2026-12-21 23:59（新加坡时间，UTC+8，与北京时间相同）
-- 限制：需海外账号（Qoder 国际版个人付费订阅）；中国大陆可达性以实际登录为准
-
 #### CelcomDigi × AWS Quick Plus · 免费 3 个月（2026-12-16 20:30 新增，官方已核实）
 - 内容：马来西亚运营商 CelcomDigi 12 月 16 日起向其客户提供 AWS AI 助手 Quick Plus 免费 3 个月，在 CelcomDigi App 内注册激活；马来西亚专属权益为每日提示额度翻倍、20GB 存储，个人与企业客户均可。官方新闻稿：https://corporate.celcomdigi.com/news/celcomdigi-brings-the-power-of-ai-to-20-million-customers-in-collaboration-with-aws ；详情：https://cdlink.net/awsquick
 - 额度：Quick Plus 付费档免费 3 个月（每日提示为标准档 2 倍、20GB 存储）；免费期后 RM39.90/月、计入 CelcomDigi 账单，是否自动续费官方新闻稿未写，激活前先看 App 内条款、不用请提前取消
@@ -1333,12 +1326,6 @@
 - 截止：长期免费档口径，官方未公布结束日
 - 限制：需海外账号；中国大陆可达性未核实；上传公司数据前先看其数据政策
 
-#### Kilo · Upstage Solar Mini 4.5 免费至 12 月 21 日（2026-12-18 20:30 补录，官方已核实）
-- 内容：Kilo 官方博客 12 月 14 日宣布 Upstage Solar Mini 4.5（34B MoE、3B 激活、512K 上下文）在 Kilo 内限时全免一周：在 Kilo Desktop / VS Code / JetBrains / CLI 的模型选择器选 Kilo Gateway，再选 `upstage/solar-mini-4-5` 的免费版。官方博客：https://blog.kilo.ai/p/solar-mini-45-is-free-in-kilo-for
-- 额度：免费期内使用 100% 免费，官方未写次数上限；免费周后 Kilo Gateway 价为输入 $0.10 / 输出 $0.40 每百万 Token，选模型时认准免费版、别选到付费路由
-- 截止：2026-12-14 至 2026-12-21（官方未写精确时刻与时区）
-- 限制：需海外账号（Kilo 账号）；中国大陆可达性未核实
-
 #### LangChain raven-1 · OpenRouter 免费至 12 月 31 日（2026-12-18 20:30 补录，官方已核实）
 - 内容：LangChain 12 月 16 日发布轨迹评估模型 raven-1（给 Agent 运行轨迹打分贴标签、不生成文本，5M Token 上下文），在 OpenRouter 以 `langchain/raven-1:free` 免费开放，经 Decisions API 调用（不是聊天补全接口）。官方文档：https://docs.langchain.com/langsmith/trajectory-model-openrouter ；官方博客：https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories
 - 额度：免费期内输入、输出均 $0（免费端点有限流）；免费期后 $0.00075/请求 + 输入 $0.0025/百万 Token，调用前确认选的是 `:free` 变体
@@ -1351,23 +1338,11 @@
 - 截止：官方模型页未写免费结束日，免费端点随时可能下线，调用前确认选的是 `:free` 变体、别选到付费路由
 - 限制：需海外账号（OpenRouter 账号）；中国大陆可达性未核实
 
-#### Arena · GPT-6.3 Astra (Medium) Direct Mode 72 小时免费直聊（2026-12-20 20:30 补录，多源交叉、官方未核实）
-- 内容：Arena 12 月 18 日起在 Direct Mode 限时开放 OpenAI GPT-6.3 Astra (Medium) 直接对话，无需付费 ChatGPT 订阅，在模型下拉菜单选该模型即可；窗口结束后该模型仍留在 Battle 与 Agent 模式，仅 Direct Mode 直聊结束。本次未直读 Arena 官方 X 原帖，时间与方式来自多家独立资讯站与视频渠道一致转述，官方页核实后去掉未核实标注。官方站：https://arena.ai
-- 额度：72 小时内免费直聊，官方未公布每人次数上限（有实测称存在每日用量限制），以站内显示为准；绑卡要求各来源未提
-- 截止：2026-12-18 10:00 PT 至 2026-12-21 10:00 PT（北京时间 2026-12-22 02:00）
-- 限制：需海外账号（Arena 账号）；中国大陆可达性未核实
-
 #### OpenRouter · Prime Intellect INTELLECT-4 免费端点 `prime-intellect/intellect-4:free`（2026-12-20 20:30 新增，官方模型页已核实）
 - 内容：Prime Intellect 的 INTELLECT-4（284B MoE、13B 激活，基于 DeepSeek-V4-Flash-Base 后训练，面向长程 Agent 任务）12 月 19 日在 OpenRouter 上线 `:free` 免费端点，官方模型页标价 Free，1,048,576 Token 上下文、单次输出上限 131,072 Token，支持工具调用。免费选项会保留数据用于改进模型（多源转述官方上线公告），勿传敏感或私有代码。官方模型页：https://openrouter.ai/prime-intellect/intellect-4-20261218:free
 - 额度：输入、输出均 $0/百万 Token；免费端点共享限流（20 次/分钟，历史充值少于 $10 的账号 50 次/天、满 $10 后 1,000 次/天）；需 OpenRouter 账号与 API Key，绑卡要求官方页未提
 - 截止：官方模型页未写免费结束日，免费端点随时可能下线，调用前确认选的是 `:free` 变体、别选到付费路由（付费版输入 $0.10 / 输出 $0.40 每百万 Token）
 - 限制：需海外账号（OpenRouter 账号）；中国大陆可达性未核实
-
-#### Command Code · Crux Alpha 每日 500 次免费至 12 月 22 日 08:00（2026-12-21 20:30 补录，官方定价文档已核实）
-- 内容：匿名推理模型 Crux Alpha（1M 上下文）在 Command Code 内选 `crux-alpha:free` 免费调用，输入、输出与缓存读取均 $0、不耗 credits；12 月 7 日上线、免费期已延长一轮，本次为补录。官方定价文档：https://commandcode.ai/docs/resources/pricing-limits
-- 额度：每账号每日 500 次，UTC 零点（北京时间 08:00）重置；仅限付费档（Go $1/月起、GOAT、Pro、Max、Ultra、Team Pro），且账号须有至少 $1 credits 才能开会话，免费账号领不了；订阅自动续费，不想续请提前取消自动续费；提供方可能保留提示词与输出用于训练，机密内容勿用，零数据保留会话不可用
-- 截止：北京时间 2026-12-22 08:00（UTC 12-22 00:00）
-- 限制：需海外账号与海外支付（官方称支持支付宝、微信支付，以结账页为准）；中国大陆可达性未核实
 
 #### OpenAI Skydive · Plus / Business Standard 每周免费 1 小时至 2027-01-02（2026-12-21 20:30 补录，多源交叉、官方未核实）
 - 内容：OpenAI 12 月 18 日把实时操控电脑功能 Skydive 带上 Windows 版 ChatGPT 桌面端，并开假期活动：符合条件的 Plus 与 Business Standard 席位每周可免费试用 Skydive 最多 60 分钟（Default 速度），自动开通、无需报名，逐步放量、没看到入口可能是还没轮到。本次未直读 OpenAI 帮助中心原文，细则来自多家独立资讯站与中文汇总一致转述，官方页核实后去掉未核实标注。官方站：https://openai.com
@@ -1375,14 +1350,16 @@
 - 截止：2027-01-02 10:00 PT（北京时间 2027-01-03 02:00），到期未用分钟作废
 - 限制：需海外账号（Plus 仅限欧洲经济区、英国、瑞士以外地区；中国大陆不在 ChatGPT 服务地区，不要为此付费代充）
 
+#### Anthropic Claude · 假日活动用量翻倍 + 老用户 1 次重置（2026-12-22 20:30 新增，官方已核实）
+- 内容：Claude 假日活动：北京时间 12 月 22 日 03:00 至 2027 年 1 月 4 日 08:00，Pro、Max、Ultra、Team 与按席位计费 Enterprise 订阅用量按一半计入 5 小时与周限额（等于额度翻倍），自动生效、无需领取；覆盖网页、桌面、移动端与 Claude Code，不含 API 与额外用量抵用金。账号或组织须在北京时间 12 月 22 日 02:00 前已创建（活动期内新订阅也可享翻倍）；该时刻前已开通的套餐另得 1 次限额重置，在 Settings > Usage 手动使用。官方帮助中心：https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion
+- 额度：活动期用量计数减半；老用户另有 1 次重置（清 5 小时与周用量，须在北京时间 12 月 25 日 15:59 前用掉，过期作废）；订阅满 31 天、网页付费的 Max 另得 1 张、Ultra 2 张 Guest Pass，可送从未付费的好友 7 天 Pro，试用后自动按 Pro 价格续费、请提醒好友提前取消自动续费；免费版不在范围，若为活动新开订阅请提前取消自动续费
+- 截止：翻倍至北京时间 2027-01-04 08:00（1 月 3 日 16:00 PT）；重置卡须在北京时间 2026-12-25 15:59（12 月 24 日 23:59 PT）前使用
+- 限制：需海外账号与海外支付（Claude 付费订阅）；中国大陆不在 Claude 服务地区，不要为此付费代充
+
 <a name="expiring"></a>
 ### 即将到期：3–5 天内
 
-- Arena · GPT-6.3 Astra (Medium) Direct Mode 免费直聊至北京时间 12 月 22 日 02:00。
-- 阿里 Qoder 国际版 · 「极致」Ultimate 每日免费额度至 12 月 21 日 23:59。
-- Kilo · Upstage Solar Mini 4.5 免费至 12 月 21 日。
-- Command Code · Crux Alpha 每日 500 次免费至北京时间 12 月 22 日 08:00。
-- Perch AI · DeepSeek V4.1 Flash 1214 全档位不限量至北京时间 12 月 22 日 12:59。
+- Anthropic Claude · 假日活动老用户重置卡须在北京时间 12 月 25 日 15:59 前使用。
 - OpenCode · Hy4 flash Free 约至 11 月 29 日（OpenCode X 口径；2026-12-02 20:30 再次复核官方模型页仍标免费，继续观察）。
 - Perplexity Decider v1.3 / Decider Flash v1.3 `:free` 约至 11 月 19 日（2026-11-21 20:30 复核官方模型页仍标免费、仍可免费调用，估计未兑现，继续观察）。
 
@@ -2084,6 +2061,26 @@
 #### Subquadratic SubQ Savant 1.4 / Snap 1.3 · 免费试用
 - 内容：SubQ Savant 1.4 与 Snap 1.3 免费试用延期后截止，之后转 5 折按量计费。官方页：https://subq.ai/snap
 - 截止：北京时间 2026-12-21 15:59 已到期；2026-12-21 20:30 晚间汇总时移入归档
+
+#### Perch AI · DeepSeek V4.1 Flash 1214 全档位不限量
+- 内容：DeepSeek V4.1 Flash 1214 在 Perch 全档位（含免费 Starter）不限量免费调用。官方公告页：https://www.perchai.app/announcements
+- 截止：北京时间 2026-12-22 12:59 已到期；2026-12-22 20:30 晚间汇总时移入归档
+
+#### 阿里 Qoder 国际版 · 「极致」Ultimate 档位每日免费额度
+- 内容：Qoder 国际版个人付费用户（Pro、Pro+、Ultra）每日自动享有「极致」档位专属免费额度，额度内 0× 计费。官方文档：https://docs.qoder.com/zh/events/ultimatefreedec
+- 截止：2026-12-16 至 2026-12-21 23:59（UTC+8）已到期；2026-12-22 20:30 晚间汇总时移入归档
+
+#### Kilo · Upstage Solar Mini 4.5 限时免费
+- 内容：Upstage Solar Mini 4.5 在 Kilo 内限时全免一周，选 Kilo Gateway 的 `upstage/solar-mini-4-5` 免费版。官方博客：https://blog.kilo.ai/p/solar-mini-45-is-free-in-kilo-for
+- 截止：2026-12-14 至 2026-12-21 已到期；2026-12-22 20:30 晚间汇总时移入归档
+
+#### Arena · GPT-6.3 Astra (Medium) Direct Mode 72 小时免费直聊
+- 内容：Arena Direct Mode 限时开放 GPT-6.3 Astra (Medium) 直接对话，无需付费 ChatGPT 订阅。官方站：https://arena.ai
+- 截止：2026-12-18 10:00 PT 至 2026-12-21 10:00 PT（北京时间 2026-12-22 02:00）已到期；2026-12-22 20:30 晚间汇总时移入归档
+
+#### Command Code · Crux Alpha 每日 500 次免费
+- 内容：匿名推理模型 Crux Alpha 在 Command Code 内选 `crux-alpha:free` 免费调用，每账号每日 500 次（仅限付费档）。官方定价文档：https://commandcode.ai/docs/resources/pricing-limits
+- 截止：北京时间 2026-12-22 08:00（UTC 12-22 00:00）已到期；2026-12-22 20:30 晚间汇总时移入归档
 
 <a name="notes"></a>
 ## 说明
